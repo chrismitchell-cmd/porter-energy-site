@@ -1423,26 +1423,131 @@ def write_preview(path, title, sections):
     print("wrote", path.relative_to(ROOT.parent))
 
 
-def write_site_css():
-    """dist/pes-site.css – the stylesheet for Elementor > Site Settings > Custom CSS.
-    Elementor puts its own styles first in that file, so an @import there would be
-    ignored; the fonts are loaded by setting them as Global Fonts instead."""
-    css = re.sub(r'@import url\([^)]*\);\n*', "", CSS_FILE.read_text())
-    css = css.replace("This CSS already ships inside", "Site-wide copy. The same CSS also ships inside", 1)
-    (DIST / "pes-site.css").write_text(
-        "/* PES site-wide styles – paste ALL of this into Elementor > Site Settings > Custom CSS.\n"
-        "   Fonts (Saira, Poppins, Inter, Rajdhani) load from Site Settings > Global Fonts. */\n\n" + css)
-    print("wrote", (DIST / "pes-site.css").relative_to(ROOT.parent))
+# Templates whose styles are only needed on their own page(s). Their rules go into a
+# page-level stylesheet (Page Settings > Advanced > Custom CSS) instead of Site Settings.
+PAGE_CSS_GROUPS = {
+    "pes-home": "home",
+    "pes-contact-us": "contact",
+    "pes-about-us": "about", "pes-open-positions": "about",
+    "pes-projects": "projects",
+    "pes-blog": "blog", "pes-single-post": "blog",
+}
+PAGE_CSS_WHERE = {
+    "home": "the Home page",
+    "contact": "the Contact Us page",
+    "about": "the About Us page AND the Open Positions page",
+    "projects": "the Projects page",
+    "blog": "the Blog page AND the Single Post template (Theme Builder)",
+}
+HEADER_ONLY = {"pes-header", "pes-header-cta", "pes-header-styles", "pes-logo", "pes-mega", "pes-nav", "pes-nav-col"}
 
-    # compact copy (no comments / blank lines) that is easier to copy and paste in one go
-    small = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
-    small = "\n".join(l.strip() for l in small.splitlines() if l.strip())
-    small = re.sub(r"\{\n", " { ", small)
-    small = re.sub(r";\n(?=[^}])", "; ", small)
-    small = re.sub(r"\n\}", " }", small)
-    (DIST / "pes-site.min.css").write_text(
-        "/* PES site-wide styles – paste into Elementor > Site Settings > Custom CSS */\n" + small + "\n")
-    print("wrote", (DIST / "pes-site.min.css").relative_to(ROOT.parent))
+
+def css_rules(text):
+    """Split CSS into top-level chunks: (prelude, body) pairs."""
+    out, depth, start = [], 0, 0
+    for j, ch in enumerate(text):
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0:
+                chunk = text[start:j + 1].strip()
+                out.append((chunk[:chunk.index("{")].strip(), chunk[chunk.index("{") + 1:-1].strip()))
+                start = j + 1
+    return out
+
+
+def class_usage():
+    """pes- class -> set of stylesheet groups ("site" or a page group) that use it."""
+    use = {}
+    files = list(DIST.glob("pes-*.json")) + [DIST / "blocks" / "pes-header.json"]
+    for f in files:
+        group = PAGE_CSS_GROUPS.get(f.stem, "site")
+        for c in set(re.findall(r"\bpes-[a-z0-9-]+", f.read_text())):
+            use.setdefault(c, set()).add(group)
+    return use
+
+
+def rule_dest(selector, use):
+    """Where a rule belongs: "site", a page group, or None (header-only / unused)."""
+    classes = set(re.findall(r"\.(pes-[a-z0-9-]+)", selector))
+    if not classes:
+        return None if "elementor-location-header" in selector else "site"
+    if classes <= HEADER_ONLY:
+        return None  # the header template carries its own copy
+    groups = set().union(*(use.get(c, set()) for c in classes - HEADER_ONLY))
+    if not groups:
+        return None  # class no longer used by any template
+    return groups.pop() if len(groups) == 1 else "site"
+
+
+def format_rules(rules, indent=""):
+    lines = []
+    for sel, body in rules:
+        decls = [d.strip() for d in re.split(r";(?![^(]*\))", body) if d.strip()]
+        one = f"{indent}{sel} {{ {'; '.join(decls)}; }}"
+        lines.append(one if len(one) <= 140 else
+                     f"{indent}{sel} {{\n" + "".join(f"{indent}  {d};\n" for d in decls) + f"{indent}}}")
+    return "\n".join(lines)
+
+
+def write_site_css():
+    """dist/pes-site.css – the stylesheet for Elementor > Site Settings > Custom CSS – plus
+    dist/page-css/*.css for page-only styles. Header rules are left out (the header template
+    carries its own) and so are rules for classes no template uses any more.
+    Elementor puts its own styles first in Site Settings, so an @import there would be
+    ignored; the fonts are loaded by setting them as Global Fonts instead."""
+    css = re.sub(r"/\*.*?\*/", "", CSS_FILE.read_text(), flags=re.S)
+    css = re.sub(r"@import url\([^)]*\);", "", css)
+    use = class_usage()
+    out = {}  # dest -> list of (media or None, [rules])
+    dropped = 0
+
+    def add(dest, media, rule):
+        blocks = out.setdefault(dest, [])
+        if blocks and blocks[-1][0] == media:
+            blocks[-1][1].append(rule)
+        else:
+            blocks.append((media, [rule]))
+
+    for sel, body in css_rules(css):
+        if sel.startswith("@media"):
+            for isel, ibody in css_rules(body):
+                d = rule_dest(isel, use)
+                if d:
+                    add(d, sel, (isel, ibody))
+                else:
+                    dropped += 1
+        else:
+            d = rule_dest(sel, use)
+            if d:
+                add(d, None, (sel, body))
+            else:
+                dropped += 1
+
+    def render(blocks):
+        parts = []
+        for media, rules in blocks:
+            parts.append(format_rules(rules) if media is None else
+                         f"{media} {{\n{format_rules(rules, '  ')}\n}}")
+        return "\n".join(parts) + "\n"
+
+    site = ("/* PES site-wide styles – replace EVERYTHING in Elementor > Site Settings > Custom CSS with this.\n"
+            "   Page-only styles are in dist/page-css/. Fonts load from Site Settings > Global Fonts. */\n"
+            + render(out.pop("site")))
+    for name in ("pes-site.css", "pes-site.min.css", "pes-site-FULL-REPLACE.css"):
+        (DIST / name).write_text(site)
+    print("wrote", (DIST / "pes-site.css").relative_to(ROOT.parent), f"({len(site) // 1024} KB, {dropped} rules dropped)")
+
+    page_dir = DIST / "page-css"
+    page_dir.mkdir(exist_ok=True)
+    for old in page_dir.glob("*.css"):
+        old.unlink()
+    for group, blocks in sorted(out.items()):
+        text = (f"/* PES {group} styles – paste into Page Settings (gear icon) > Advanced > Custom CSS on\n"
+                f"   {PAGE_CSS_WHERE[group]}. */\n" + render(blocks))
+        (page_dir / f"pes-{group}.css").write_text(text)
+        print("wrote", (page_dir / f"pes-{group}.css").relative_to(ROOT.parent), f"({len(text) // 1024} KB)")
 
 
 def main(argv):

@@ -1,0 +1,117 @@
+/* PES about styles – paste into Page Settings (gear icon) > Advanced > Custom CSS on
+   the About Us page AND the Open Positions page. */
+.elementor .pes-why-card.elementor-widget { padding: 38px 24px; }
+.elementor .pes-why-card.elementor-widget-icon-box .elementor-icon { font-size: 42px; }
+.elementor .pes-why-card.elementor-widget-icon-box .elementor-icon-box-title { font-size: 24px; }
+.elementor .pes-why-card.elementor-widget-icon-box .elementor-icon-box-description { font-size: 15px; line-height: 1.65; }
+.elementor .pes-why-card .elementor-icon-box-icon { margin-bottom: 14px; }
+.elementor .pes-why-card .elementor-icon-box-icon::after {
+  content: "";
+  display: block;
+  width: 46px;
+  height: 3px;
+  margin: 14px auto 0;
+  background: var(--pes-gradient);
+}
+.elementor .pes-team-card .elementor-flip-box { height: 480px; }
+.elementor .pes-team-card .elementor-flip-box__layer {
+  --pes-cut: 20px;
+  clip-path: polygon(var(--pes-cut) 0, 100% 0, 100% calc(100% - var(--pes-cut)),
+    calc(100% - var(--pes-cut)) 100%, 0 100%, 0 var(--pes-cut));
+}
+.elementor .pes-team-card .elementor-flip-box__front { background: #232121; }
+.elementor .pes-team-card .elementor-flip-box__back { background: var(--pes-black); }
+.elementor .pes-team-card .elementor-flip-box__layer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--pes-gradient);
+  pointer-events: none;
+  clip-path: polygon(evenodd,
+    var(--pes-cut) 0, 100% 0, 100% calc(100% - var(--pes-cut)), calc(100% - var(--pes-cut)) 100%, 0 100%, 0 var(--pes-cut), var(--pes-cut) 0,
+    calc(var(--pes-cut) + 1px) 2px, calc(100% - 2px) 2px, calc(100% - 2px) calc(100% - var(--pes-cut) - 1px),
+    calc(100% - var(--pes-cut) - 1px) calc(100% - 2px), 2px calc(100% - 2px), 2px calc(var(--pes-cut) + 1px), calc(var(--pes-cut) + 1px) 2px);
+}
+.elementor .pes-team-card .elementor-flip-box__front .elementor-flip-box__layer__overlay { align-items: flex-start; padding: 16px; }
+.elementor .pes-team-card .elementor-flip-box__back .elementor-flip-box__layer__overlay { padding: 30px 24px; }
+.elementor .pes-team-card .elementor-flip-box__layer__inner { width: 100%; }
+.elementor .pes-team-card .elementor-flip-box__image { width: 100%; margin: 0 0 18px; }
+.elementor .pes-team-card .elementor-flip-box__image img {
+  --pes-cut: 14px;
+  display: block;
+  width: 100% !important;
+  height: 330px;
+  object-fit: cover;
+  object-position: center top;
+  clip-path: polygon(var(--pes-cut) 0, 100% 0, 100% calc(100% - var(--pes-cut)),
+    calc(100% - var(--pes-cut)) 100%, 0 100%, 0 var(--pes-cut));
+}
+.elementor .pes-team-card .elementor-flip-box__layer__title {
+  margin: 0 0 6px;
+  font-family: var(--pes-font-head);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--pes-white);
+}
+.elementor .pes-team-card .elementor-flip-box__front .elementor-flip-box__layer__description {
+  font-family: var(--pes-font-head);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--pes-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.elementor .pes-team-card .elementor-flip-box__back .elementor-flip-box__layer__title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  margin: 12px auto 14px;
+  background: var(--pes-gradient);
+}
+.elementor .pes-team-card .elementor-flip-box__back .elementor-flip-box__layer__description {
+  font-family: var(--pes-font-body);
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--pes-text);
+}
+.elementor .pes-team-card .elementor-flip-box__button {
+  margin-top: 18px;
+  padding: 10px 18px;
+  font-family: var(--pes-font-ui);
+  font-weight: 600;
+  color: var(--pes-white);
+  background: transparent;
+  border: 2px solid var(--pes-orange);
+  border-radius: 0;
+}
+.elementor .pes-card-list .elementor-icon-list-item {
+  align-items: flex-start;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.elementor .pes-card-list .elementor-icon-list-icon { padding-top: 4px; }
+.elementor .pes-area-list { margin-top: 30px; }
+.elementor .pes-area-list .elementor-icon-list-items { justify-content: center; gap: 12px; }
+.elementor .pes-area-list .elementor-icon-list-item {
+  margin: 0 !important;
+  padding: 10px 18px 10px 14px !important;
+  font-family: var(--pes-font-ui);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--pes-white);
+  background: #232121;
+  border: 1px solid rgba(234, 162, 78, 0.55);
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+.elementor .pes-area-list .elementor-icon-list-item::after { display: none; }
+.elementor .pes-area-list .elementor-icon-list-icon i { color: var(--pes-orange); font-size: 14px; }
+.elementor .pes-area-list .elementor-icon-list-icon svg { fill: var(--pes-orange); width: 14px; height: 14px; }
+.elementor .pes-area-list .elementor-icon-list-text { color: var(--pes-white); padding-left: 8px; }
+.elementor .pes-area-list + .elementor-widget-button { margin-top: 30px; }

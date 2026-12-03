@@ -220,8 +220,11 @@ calc(100% - var(--pes-cut)) 100%, 0 100%, 0 var(--pes-cut)); }
 .elementor .pes-title-circuit .elementor-heading-title::after { transform: scaleX(-1); }
 .elementor .pes-step-num .elementor-heading-title  { font-family: var(--pes-font-head); font-size: 92px; font-weight: 700; line-height: 0.8; color: var(--pes-white); text-shadow: 0 4px 10px rgba(0, 0, 0, 0.6); }
 .elementor .pes-step-num.elementor-widget  { position: relative; z-index: 2; margin-bottom: -26px; margin-block-end: -26px; text-align: center; }
-.elementor .pes-step-card.elementor-widget  { position: relative; padding: 30px 24px; background: var(--pes-white); box-shadow: 6px 6px 0 var(--pes-navy); }
-.elementor .pes-step-card.elementor-widget::before  { content: ""; position: absolute; top: 0; right: -6px; width: 36px; height: 36px; background: linear-gradient(to bottom left, var(--pes-bg) 50%, var(--pes-navy) 50%, var(--pes-navy) calc(50% + 4px), transparent calc(50% + 4px)); pointer-events: none; }
+.elementor .pes-step-card.elementor-widget  { position: relative; isolation: isolate; padding: 30px 24px; }
+.elementor .pes-step-card.elementor-widget::before,
+.elementor .pes-step-card.elementor-widget::after  { content: ""; position: absolute; inset: 0; clip-path: polygon(0 0, calc(100% - 36px) 0, 100% 36px, 100% 100%, 0 100%); pointer-events: none; }
+.elementor .pes-step-card.elementor-widget::before { z-index: -1; background: var(--pes-white); }
+.elementor .pes-step-card.elementor-widget::after { z-index: -2; background: var(--pes-navy); transform: translate(6px, 6px); }
 .elementor .pes-step-card .elementor-icon-box-icon { margin-bottom: 18px; }
 .elementor .pes-step-card.elementor-widget-icon-box .elementor-icon  { font-size: 64px; color: var(--pes-navy); fill: var(--pes-navy); }
 .elementor .pes-step-card.elementor-widget-icon-box .elementor-icon svg { fill: var(--pes-navy); }
@@ -697,7 +700,6 @@ body:not(.elementor-editor-active) .elementor .pes-proj-card { width: 100% !impo
 .elementor .pes-h4 .elementor-heading-title,
 .elementor .pes-subhead .elementor-heading-title,
 .elementor .pes-title-circuit .elementor-heading-title,
-.elementor .pes-step-num .elementor-heading-title,
 .elementor .pes-card-title .elementor-heading-title,
 .elementor .pes-card-text,
 .elementor .pes-faq.elementor-widget-accordion .elementor-accordion-title { color: var(--pes-white) !important; }
@@ -708,6 +710,7 @@ body:not(.elementor-editor-active) .elementor .pes-proj-card { width: 100% !impo
 .elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-title a,
 .elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-description { color: var(--pes-text-dark) !important; }
 .elementor .pes-step-card.elementor-widget-icon-box .elementor-icon { color: var(--pes-navy) !important; fill: var(--pes-navy) !important; }
+.elementor .pes-step-num .elementor-heading-title { color: var(--pes-orange) !important; }
 .elementor .pes-align-center .elementor-button-wrapper,
 .elementor .pes-hero-center .elementor-widget-button .elementor-button-wrapper { text-align: center !important; justify-content: center !important; }
 .elementor .pes-align-center.elementor-widget-button,

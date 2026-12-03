@@ -1,0 +1,1485 @@
+{
+  "version": "0.4",
+  "title": "PES – Schools & Universities",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_header_footer",
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#1B1A1A"
+  },
+  "content": [
+    {
+      "id": "6ef39bc",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-hero pes-hero-center",
+        "_title": "Hero",
+        "height": "min-height",
+        "custom_height": {
+          "unit": "px",
+          "size": 680,
+          "sizes": []
+        },
+        "custom_height_mobile": {
+          "unit": "px",
+          "size": 560,
+          "sizes": []
+        },
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(12,12,14,0.62)"
+      },
+      "elements": [
+        {
+          "id": "f33fbce",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "fc6d755",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Invest More in Education. Waste Less on Energy.",
+                "header_size": "h1",
+                "_css_classes": "pes-h1"
+              },
+              "elements": []
+            },
+            {
+              "id": "be6cfca",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Explore solar, storage, and electrical improvements that support campus operations and long-term stewardship.</p>",
+                "_css_classes": "pes-lead"
+              },
+              "elements": []
+            },
+            {
+              "id": "6d43b65",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Explore Campus Energy",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid pes-align-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7dba24",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature",
+        "_title": "Intro – What is it",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "626df10",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "dbe2303",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Schools & Universities",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "9345aaf",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "What Is Campus <span class=\"pes-accent\">Energy Management</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "38d99fb",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Schools & Universities brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "5624b63",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Common Misconceptions of Campus Energy Management",
+                "header_size": "h3",
+                "_css_classes": "pes-h4 pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "638302a",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "default",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-points",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "482bdc7",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "074620a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Campus solar is only an educational display",
+                        "header_size": "h3",
+                        "_css_classes": "pes-h4 pes-accent-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "ffd98fe",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>This isn’t true. It can also be an operating asset with measurable generation.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "a3fe032",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "804e3ce",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "All campus buildings need the same solution",
+                        "header_size": "h3",
+                        "_css_classes": "pes-h4 pes-accent-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d7fd015",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>This isn’t true. Different load profiles and infrastructure constraints call for tailored planning.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b6e2f42",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "b22a7fa",
+              "elType": "widget",
+              "widgetType": "video",
+              "isInner": false,
+              "settings": {
+                "video_type": "youtube",
+                "_css_classes": "pes-frame pes-frame-blue"
+              },
+              "elements": []
+            },
+            {
+              "id": "87fd253",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "More About Us",
+                "link": {
+                  "url": "/about/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn pes-align-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "659b370",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-band",
+        "_title": "Problem band – Why it matters",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.82)"
+      },
+      "elements": [
+        {
+          "id": "969db4f",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "a21a604",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Why Energy Management Matters For Schools",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "a9e0259",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Money lost to inefficient energy infrastructure <span class=\"pes-accent\">is money unavailable for education.</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "7f8c7fa",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c6e96b",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature pes-feature-reverse",
+        "_title": "Key benefits",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "ed44313",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 47,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "d630dad",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "_css_classes": "pes-frame"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "ef95001",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 53,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "e779fc6",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Key Benefits",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "9427bed",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Is This A Good Fit <span class=\"pes-accent\">For Your Campus</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "caf0a03",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Every project is different. These are the outcomes worth evaluating when deciding whether schools & universities fits your needs:</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "52828e5",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "How Campus Energy Management Can Help You:",
+                "header_size": "h3",
+                "_css_classes": "pes-subhead"
+              },
+              "elements": []
+            },
+            {
+              "id": "9c41ca7",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "isInner": false,
+              "settings": {
+                "icon_list": [
+                  {
+                    "_id": "fd627a0",
+                    "text": "Manage campus energy budgets",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "097687c",
+                    "text": "Create real-world learning opportunities",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "fd53514",
+                    "text": "Support campus resilience planning",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "45b2c6e",
+                    "text": "Upgrade electrical infrastructure",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "192f542",
+                    "text": "Demonstrate long-term stewardship",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "_css_classes": "pes-checklist"
+              },
+              "elements": []
+            },
+            {
+              "id": "7d35d8c",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Explore Campus Energy",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a768c4",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-process",
+        "_title": "Process – Doing business with us is easy",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "e886120",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "31f81ca",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Doing Business With Us Is Easy!",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "d3e0133",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "3f29f93",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-steps",
+                "structure": "40"
+              },
+              "elements": [
+                {
+                  "id": "dd3bc44",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 25.0,
+                    "css_classes": "pes-step"
+                  },
+                  "elements": [
+                    {
+                      "id": "016e4ad",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "1",
+                        "header_size": "h3",
+                        "_css_classes": "pes-step-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0890def",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-file-invoice-dollar",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Connect",
+                        "description_text": "Tell us about the site, system, priorities, and desired timeline.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-step-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "975f83c",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 25.0,
+                    "css_classes": "pes-step"
+                  },
+                  "elements": [
+                    {
+                      "id": "e451666",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "2",
+                        "header_size": "h3",
+                        "_css_classes": "pes-step-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "7a071b9",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-solar-panel",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Assess",
+                        "description_text": "Review available site information, equipment, and technical requirements.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-step-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "a10c626",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 25.0,
+                    "css_classes": "pes-step"
+                  },
+                  "elements": [
+                    {
+                      "id": "93b509c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "3",
+                        "header_size": "h3",
+                        "_css_classes": "pes-step-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "27f7f53",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "far fa-handshake",
+                          "library": "fa-regular"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Plan & Execute",
+                        "description_text": "Define the appropriate scope and carry out approved work with qualified electrical professionals.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-step-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "bd7fb71",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 25.0,
+                    "css_classes": "pes-step"
+                  },
+                  "elements": [
+                    {
+                      "id": "d2abfa9",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "4",
+                        "header_size": "h3",
+                        "_css_classes": "pes-step-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "30159d8",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "far fa-calendar-alt",
+                          "library": "fa-regular"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Verify & Support",
+                        "description_text": "Review outcomes, document next steps, and discuss ongoing support when appropriate.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-step-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "d81574c",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Schedule a Project Consultation",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid pes-align-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da6c7e6",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature",
+        "_title": "Punch line + video",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "d536d21",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 48,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "f86a45c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Invest More in Education. <span class=\"pes-accent\">Waste Less on Energy.</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "841fb11",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches schools & universities with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "64b2ef8",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 52,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "a74d15c",
+              "elType": "widget",
+              "widgetType": "video",
+              "isInner": false,
+              "settings": {
+                "video_type": "youtube",
+                "_css_classes": "pes-frame"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "574797f",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section",
+        "_title": "Who it's for",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "ba7620a",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "05e9eb7",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Who We Serve",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "9d61251",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Built for the People Who Depend on Power",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "00739a6",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "narrow",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-audience",
+                "structure": "50"
+              },
+              "elements": [
+                {
+                  "id": "280ba41",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "e9d821b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "K–12 districts",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4fecff2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of k–12 districts.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "5716230",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "e8f013c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Colleges",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "76e87fb",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of colleges.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "5939dfa",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "b228371",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Universities",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "a075ab2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of universities.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "dc0c8ab",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "bed2211",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Campus facilities teams",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "9844209",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of campus facilities teams.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "1897ef7",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "9293cf4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Independent schools",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0d5ca03",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of independent schools.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b286e76",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section",
+        "_title": "Testimonials",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "ab07306",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "23a06ea",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Hear From Our Customers",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "e098ff8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "What Our Customers Say About Us",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "c8645a9",
+              "elType": "widget",
+              "widgetType": "shortcode",
+              "isInner": false,
+              "settings": {
+                "shortcode": "[trustindex no-registration=google]",
+                "_css_classes": "pes-reviews"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1c9029",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 960,
+          "sizes": []
+        },
+        "css_classes": "pes-section",
+        "_title": "FAQs",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "120",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f306ae6",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "57371c4",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Frequently Asked Questions",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "9f8f3a2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "FAQs About Campus Energy Management",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "de0657c",
+              "elType": "widget",
+              "widgetType": "accordion",
+              "isInner": false,
+              "settings": {
+                "tabs": [
+                  {
+                    "_id": "53fdb66",
+                    "tab_title": "What does campus energy management involve?",
+                    "tab_content": "<p>Explore solar, storage, and electrical improvements that support campus operations and long-term stewardship.</p>"
+                  },
+                  {
+                    "_id": "dd96484",
+                    "tab_title": "Can this be designed for a larger facility?",
+                    "tab_content": "<p>Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements.</p>"
+                  },
+                  {
+                    "_id": "5103f3d",
+                    "tab_title": "How do we know whether this is right for our property or project?",
+                    "tab_content": "<p>We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows.</p>"
+                  },
+                  {
+                    "_id": "ecae9b1",
+                    "tab_title": "Can this work with existing equipment?",
+                    "tab_content": "<p>Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades.</p>"
+                  },
+                  {
+                    "_id": "c1bf543",
+                    "tab_title": "What affects project cost and schedule?",
+                    "tab_content": "<p>Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing.</p>"
+                  }
+                ],
+                "selected_icon": {
+                  "value": "fas fa-plus",
+                  "library": "fa-solid"
+                },
+                "selected_active_icon": {
+                  "value": "fas fa-minus",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "title_html_tag": "h3",
+                "faq_schema": "yes",
+                "_css_classes": "pes-faq"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "86c9d54",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-cta",
+        "_title": "CTA – Schedule a consultation",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "48",
+          "right": "0",
+          "bottom": "48",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "bd3bbea",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 70,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "0f065d7",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "far fa-calendar-alt",
+                  "library": "fa-regular"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Build a Better Energy Plan",
+                "description_text": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
+                "title_size": "h2",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-cta-box"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "345e38c",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 30,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "41d4a61",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Schedule Now",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-pill pes-align-right"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

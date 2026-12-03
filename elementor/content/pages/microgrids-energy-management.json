@@ -1,0 +1,184 @@
+{
+  "title": "PES – Microgrids & Energy Management",
+  "slug": "pes-microgrids-energy-management",
+  "blocks": [
+    {
+      "type": "hero",
+      "align": "center",
+      "title": "Stop Managing Energy Assets in Isolation.",
+      "text": "Bring solar, storage, electrical distribution, and intelligent controls into a more coordinated energy strategy.",
+      "button": {
+        "text": "Discuss an Energy Strategy",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid pes-align-center"
+      },
+      "image": "",
+      "video": ""
+    },
+    {
+      "type": "intro",
+      "kicker": "Microgrids & Energy Management",
+      "title": "What Are",
+      "accent": "Microgrids & Energy Management",
+      "text": "Microgrids & Energy Management brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
+      "points_title": "Common Misconceptions of Microgrids & Energy Management",
+      "points": [
+        {
+          "title": "Adding solar and batteries automatically creates a microgrid",
+          "text": "This isn’t true. A functioning microgrid requires appropriate controls, protection, and intentional islanding design."
+        },
+        {
+          "title": "Energy management is only about monitoring",
+          "text": "This isn’t true. A coordinated strategy can also influence when energy is generated, stored, and consumed."
+        }
+      ],
+      "video": "",
+      "button": {
+        "text": "More About Us",
+        "url": "/about/"
+      }
+    },
+    {
+      "type": "band",
+      "kicker": "Why Microgrids & Energy Management Matters",
+      "title": "Disconnected energy equipment can leave",
+      "accent": "savings and resilience opportunities on the table.",
+      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
+      "image": ""
+    },
+    {
+      "type": "benefits",
+      "kicker": "Key Benefits",
+      "title": "Is This A Good Fit",
+      "accent": "For Your Facility",
+      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether microgrids & energy management fits your needs:",
+      "list_title": "How Microgrids & Energy Management Can Help You:",
+      "items": [
+        "Coordinate generation and storage",
+        "Improve energy visibility",
+        "Explore controlled backup strategies",
+        "Reduce avoidable energy waste",
+        "Support long-term operational flexibility"
+      ],
+      "button": {
+        "text": "Discuss an Energy Strategy",
+        "url": "/contact-us/#book-appointment"
+      },
+      "frame": "orange",
+      "image": ""
+    },
+    {
+      "type": "process",
+      "label": "Process – Doing business with us is easy",
+      "title": "Doing Business With Us Is Easy!",
+      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
+      "steps": [
+        {
+          "icon": "fas fa-file-invoice-dollar",
+          "title": "Connect",
+          "text": "Tell us about the site, system, priorities, and desired timeline."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Assess",
+          "text": "Review available site information, equipment, and technical requirements."
+        },
+        {
+          "icon": "far fa-handshake",
+          "title": "Plan & Execute",
+          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
+        },
+        {
+          "icon": "far fa-calendar-alt",
+          "title": "Verify & Support",
+          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
+        }
+      ],
+      "button": {
+        "text": "Schedule a Project Consultation",
+        "url": "/contact-us/#book-appointment"
+      }
+    },
+    {
+      "type": "media",
+      "title": "Stop Managing Energy Assets",
+      "accent": "in Isolation.",
+      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches microgrids & energy management with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
+      "video": ""
+    },
+    {
+      "type": "audience",
+      "kicker": "Who We Serve",
+      "title": "Built for the People Who Depend on Power",
+      "cards": [
+        {
+          "title": "Industrial campuses",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of industrial campuses.",
+          "image": ""
+        },
+        {
+          "title": "Institutions",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of institutions.",
+          "image": ""
+        },
+        {
+          "title": "Critical facilities",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of critical facilities.",
+          "image": ""
+        },
+        {
+          "title": "Large property owners",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of large property owners.",
+          "image": ""
+        },
+        {
+          "title": "Energy-intensive businesses",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of energy-intensive businesses.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "kicker": "Hear From Our Customers",
+      "title": "What Our Customers Say About Us",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "type": "faq",
+      "kicker": "Frequently Asked Questions",
+      "title": "FAQs About Microgrids & Energy Management",
+      "items": [
+        {
+          "q": "What does microgrids & energy management involve?",
+          "a": "Bring solar, storage, electrical distribution, and intelligent controls into a more coordinated energy strategy."
+        },
+        {
+          "q": "Can this be designed for a larger facility?",
+          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
+        },
+        {
+          "q": "How do we know whether this is right for our property or project?",
+          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
+        },
+        {
+          "q": "Can this work with existing equipment?",
+          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
+        },
+        {
+          "q": "What affects project cost and schedule?",
+          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build a Better Energy Plan",
+      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
+      "button": {
+        "text": "Schedule Now",
+        "url": "/contact-us/#book-appointment"
+      }
+    }
+  ]
+}

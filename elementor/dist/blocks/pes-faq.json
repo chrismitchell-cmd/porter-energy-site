@@ -102,6 +102,7 @@
                   "value": "fas fa-minus",
                   "library": "fa-solid"
                 },
+                "icon_align": "right",
                 "title_html_tag": "h3",
                 "faq_schema": "yes",
                 "_css_classes": "pes-faq"

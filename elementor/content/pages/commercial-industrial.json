@@ -1,0 +1,184 @@
+{
+  "title": "PES – Commercial & Industrial",
+  "slug": "pes-commercial-industrial",
+  "blocks": [
+    {
+      "type": "hero",
+      "align": "center",
+      "title": "Energy Costs Should Not Control Your Competitive Edge.",
+      "text": "Build a smarter energy strategy for facilities that depend on predictable operating costs and reliable electrical systems.",
+      "button": {
+        "text": "Explore Commercial Solutions",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid pes-align-center"
+      },
+      "image": "",
+      "video": ""
+    },
+    {
+      "type": "intro",
+      "kicker": "Commercial & Industrial",
+      "title": "What Is Commercial & Industrial",
+      "accent": "Energy Management",
+      "text": "Commercial & Industrial brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
+      "points_title": "Common Misconceptions of Commercial & Industrial Energy Management",
+      "points": [
+        {
+          "title": "Energy projects are only sustainability initiatives",
+          "text": "This isn’t true. Well-designed projects may address operating costs, capacity, and resilience as well."
+        },
+        {
+          "title": "One technology solves every facility problem",
+          "text": "This isn’t true. Solar, storage, electrical upgrades, and controls address different needs."
+        }
+      ],
+      "video": "",
+      "button": {
+        "text": "More About Us",
+        "url": "/about/"
+      }
+    },
+    {
+      "type": "band",
+      "kicker": "Why Energy Management Matters For Businesses",
+      "title": "Unpredictable energy expenses can undermine margins",
+      "accent": "across an entire operation.",
+      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
+      "image": ""
+    },
+    {
+      "type": "benefits",
+      "kicker": "Key Benefits",
+      "title": "Is This A Good Fit",
+      "accent": "For Your Business",
+      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether commercial & industrial fits your needs:",
+      "list_title": "How Commercial & Industrial Energy Management Can Help You:",
+      "items": [
+        "Control operating-cost exposure",
+        "Support facility expansion",
+        "Explore demand-management options",
+        "Improve infrastructure reliability",
+        "Align energy with business objectives"
+      ],
+      "button": {
+        "text": "Explore Commercial Solutions",
+        "url": "/contact-us/#book-appointment"
+      },
+      "frame": "orange",
+      "image": ""
+    },
+    {
+      "type": "process",
+      "label": "Process – Doing business with us is easy",
+      "title": "Doing Business With Us Is Easy!",
+      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
+      "steps": [
+        {
+          "icon": "fas fa-file-invoice-dollar",
+          "title": "Connect",
+          "text": "Tell us about the site, system, priorities, and desired timeline."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Assess",
+          "text": "Review available site information, equipment, and technical requirements."
+        },
+        {
+          "icon": "far fa-handshake",
+          "title": "Plan & Execute",
+          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
+        },
+        {
+          "icon": "far fa-calendar-alt",
+          "title": "Verify & Support",
+          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
+        }
+      ],
+      "button": {
+        "text": "Schedule a Project Consultation",
+        "url": "/contact-us/#book-appointment"
+      }
+    },
+    {
+      "type": "media",
+      "title": "Energy Costs Should Not Control",
+      "accent": "Your Competitive Edge.",
+      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches commercial & industrial with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
+      "video": ""
+    },
+    {
+      "type": "audience",
+      "kicker": "Who We Serve",
+      "title": "Built for the People Who Depend on Power",
+      "cards": [
+        {
+          "title": "Manufacturers",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of manufacturers.",
+          "image": ""
+        },
+        {
+          "title": "Distribution centers",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of distribution centers.",
+          "image": ""
+        },
+        {
+          "title": "Warehouses",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of warehouses.",
+          "image": ""
+        },
+        {
+          "title": "Large retailers",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of large retailers.",
+          "image": ""
+        },
+        {
+          "title": "Industrial property owners",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of industrial property owners.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "kicker": "Hear From Our Customers",
+      "title": "What Our Customers Say About Us",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "type": "faq",
+      "kicker": "Frequently Asked Questions",
+      "title": "FAQs About Commercial & Industrial Energy Management",
+      "items": [
+        {
+          "q": "What does commercial & industrial energy management involve?",
+          "a": "Build a smarter energy strategy for facilities that depend on predictable operating costs and reliable electrical systems."
+        },
+        {
+          "q": "Can this be designed for a larger facility?",
+          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
+        },
+        {
+          "q": "How do we know whether this is right for our property or project?",
+          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
+        },
+        {
+          "q": "Can this work with existing equipment?",
+          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
+        },
+        {
+          "q": "What affects project cost and schedule?",
+          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build a Better Energy Plan",
+      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
+      "button": {
+        "text": "Schedule Now",
+        "url": "/contact-us/#book-appointment"
+      }
+    }
+  ]
+}

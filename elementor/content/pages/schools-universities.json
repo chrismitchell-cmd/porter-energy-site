@@ -1,0 +1,184 @@
+{
+  "title": "PES – Schools & Universities",
+  "slug": "pes-schools-universities",
+  "blocks": [
+    {
+      "type": "hero",
+      "align": "center",
+      "title": "Invest More in Education. Waste Less on Energy.",
+      "text": "Explore solar, storage, and electrical improvements that support campus operations and long-term stewardship.",
+      "button": {
+        "text": "Explore Campus Energy",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid pes-align-center"
+      },
+      "image": "",
+      "video": ""
+    },
+    {
+      "type": "intro",
+      "kicker": "Schools & Universities",
+      "title": "What Is Campus",
+      "accent": "Energy Management",
+      "text": "Schools & Universities brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
+      "points_title": "Common Misconceptions of Campus Energy Management",
+      "points": [
+        {
+          "title": "Campus solar is only an educational display",
+          "text": "This isn’t true. It can also be an operating asset with measurable generation."
+        },
+        {
+          "title": "All campus buildings need the same solution",
+          "text": "This isn’t true. Different load profiles and infrastructure constraints call for tailored planning."
+        }
+      ],
+      "video": "",
+      "button": {
+        "text": "More About Us",
+        "url": "/about/"
+      }
+    },
+    {
+      "type": "band",
+      "kicker": "Why Energy Management Matters For Schools",
+      "title": "Money lost to inefficient energy infrastructure",
+      "accent": "is money unavailable for education.",
+      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
+      "image": ""
+    },
+    {
+      "type": "benefits",
+      "kicker": "Key Benefits",
+      "title": "Is This A Good Fit",
+      "accent": "For Your Campus",
+      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether schools & universities fits your needs:",
+      "list_title": "How Campus Energy Management Can Help You:",
+      "items": [
+        "Manage campus energy budgets",
+        "Create real-world learning opportunities",
+        "Support campus resilience planning",
+        "Upgrade electrical infrastructure",
+        "Demonstrate long-term stewardship"
+      ],
+      "button": {
+        "text": "Explore Campus Energy",
+        "url": "/contact-us/#book-appointment"
+      },
+      "frame": "orange",
+      "image": ""
+    },
+    {
+      "type": "process",
+      "label": "Process – Doing business with us is easy",
+      "title": "Doing Business With Us Is Easy!",
+      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
+      "steps": [
+        {
+          "icon": "fas fa-file-invoice-dollar",
+          "title": "Connect",
+          "text": "Tell us about the site, system, priorities, and desired timeline."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Assess",
+          "text": "Review available site information, equipment, and technical requirements."
+        },
+        {
+          "icon": "far fa-handshake",
+          "title": "Plan & Execute",
+          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
+        },
+        {
+          "icon": "far fa-calendar-alt",
+          "title": "Verify & Support",
+          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
+        }
+      ],
+      "button": {
+        "text": "Schedule a Project Consultation",
+        "url": "/contact-us/#book-appointment"
+      }
+    },
+    {
+      "type": "media",
+      "title": "Invest More in Education.",
+      "accent": "Waste Less on Energy.",
+      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches schools & universities with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
+      "video": ""
+    },
+    {
+      "type": "audience",
+      "kicker": "Who We Serve",
+      "title": "Built for the People Who Depend on Power",
+      "cards": [
+        {
+          "title": "K–12 districts",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of k–12 districts.",
+          "image": ""
+        },
+        {
+          "title": "Colleges",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of colleges.",
+          "image": ""
+        },
+        {
+          "title": "Universities",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of universities.",
+          "image": ""
+        },
+        {
+          "title": "Campus facilities teams",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of campus facilities teams.",
+          "image": ""
+        },
+        {
+          "title": "Independent schools",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of independent schools.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "kicker": "Hear From Our Customers",
+      "title": "What Our Customers Say About Us",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "type": "faq",
+      "kicker": "Frequently Asked Questions",
+      "title": "FAQs About Campus Energy Management",
+      "items": [
+        {
+          "q": "What does campus energy management involve?",
+          "a": "Explore solar, storage, and electrical improvements that support campus operations and long-term stewardship."
+        },
+        {
+          "q": "Can this be designed for a larger facility?",
+          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
+        },
+        {
+          "q": "How do we know whether this is right for our property or project?",
+          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
+        },
+        {
+          "q": "Can this work with existing equipment?",
+          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
+        },
+        {
+          "q": "What affects project cost and schedule?",
+          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build a Better Energy Plan",
+      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
+      "button": {
+        "text": "Schedule Now",
+        "url": "/contact-us/#book-appointment"
+      }
+    }
+  ]
+}

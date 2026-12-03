@@ -123,7 +123,7 @@ def accordion(ids, items, classes):
     return widget(ids, "accordion", classes,
                   tabs=[{"_id": ids(), "tab_title": q["q"], "tab_content": f"<p>{q['a']}</p>"} for q in items],
                   selected_icon=fa("fas fa-plus"), selected_active_icon=fa("fas fa-minus"),
-                  title_html_tag="h3", faq_schema="yes")
+                  icon_align="right", title_html_tag="h3", faq_schema="yes")
 
 
 def bg_image(url, overlay="rgba(16,16,17,0.82)"):
@@ -275,7 +275,8 @@ def block_intro(ids, b):
         heading(ids, b["kicker"], "p", "pes-eyebrow"),
         heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2"),
         text(ids, b["text"]),
-    ] + ([points] if points else []), content_position="center")
+    ] + ([heading(ids, b["points_title"], "h3", "pes-h4 pes-center")] if b.get("points_title") else [])
+      + ([points] if points else []), content_position="center")
     media = column(ids, 45, [video(ids, b.get("video"), frame_classes(b, "blue"), "img/video.jpg")]
                    + ([button(ids, b["button"], "pes-btn pes-align-center")] if b.get("button") else []),
                    content_position="center")
@@ -1439,7 +1440,8 @@ def write_site_css():
 
 
 def main(argv):
-    files = argv[1:] or sorted(str(p) for p in (ROOT / "content").glob("*.json"))
+    # content/pages/ (generated from the copy doc) last, so the standalone blocks come from the templates
+    files = argv[1:] or [str(p) for d in ("", "pages") for p in sorted((ROOT / "content" / d).glob("*.json"))]
     seen = set()
     for f in files:
         build(f, seen)

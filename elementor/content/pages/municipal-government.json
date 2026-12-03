@@ -1,0 +1,184 @@
+{
+  "title": "PES – Municipal & Government",
+  "slug": "pes-municipal-government",
+  "blocks": [
+    {
+      "type": "hero",
+      "align": "center",
+      "title": "Public Budgets Are Tight. Energy Infrastructure Should Work Harder.",
+      "text": "Help public facilities evaluate long-term energy costs, resilience, and responsible infrastructure investments.",
+      "button": {
+        "text": "Discuss Municipal Energy",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid pes-align-center"
+      },
+      "image": "",
+      "video": ""
+    },
+    {
+      "type": "intro",
+      "kicker": "Municipal & Government",
+      "title": "What Is Municipal",
+      "accent": "Energy Management",
+      "text": "Municipal & Government brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
+      "points_title": "Common Misconceptions of Municipal Energy Management",
+      "points": [
+        {
+          "title": "Public facilities cannot benefit from solar",
+          "text": "This isn’t true. Project structures and applicable incentives vary, but public entities can evaluate solar and storage."
+        },
+        {
+          "title": "The lowest initial cost is always best",
+          "text": "This isn’t true. Lifecycle cost, reliability, and maintainability deserve consideration."
+        }
+      ],
+      "video": "",
+      "button": {
+        "text": "More About Us",
+        "url": "/about/"
+      }
+    },
+    {
+      "type": "band",
+      "kicker": "Why Energy Management Matters For Communities",
+      "title": "Every avoidable energy expense",
+      "accent": "competes with essential public priorities.",
+      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
+      "image": ""
+    },
+    {
+      "type": "benefits",
+      "kicker": "Key Benefits",
+      "title": "Is This A Good Fit",
+      "accent": "For Your Community",
+      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether municipal & government fits your needs:",
+      "list_title": "How Municipal Energy Management Can Help You:",
+      "items": [
+        "Evaluate lifecycle energy spending",
+        "Support essential public services",
+        "Explore resilience options",
+        "Modernize aging electrical assets",
+        "Advance community energy objectives"
+      ],
+      "button": {
+        "text": "Discuss Municipal Energy",
+        "url": "/contact-us/#book-appointment"
+      },
+      "frame": "orange",
+      "image": ""
+    },
+    {
+      "type": "process",
+      "label": "Process – Doing business with us is easy",
+      "title": "Doing Business With Us Is Easy!",
+      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
+      "steps": [
+        {
+          "icon": "fas fa-file-invoice-dollar",
+          "title": "Connect",
+          "text": "Tell us about the site, system, priorities, and desired timeline."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Assess",
+          "text": "Review available site information, equipment, and technical requirements."
+        },
+        {
+          "icon": "far fa-handshake",
+          "title": "Plan & Execute",
+          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
+        },
+        {
+          "icon": "far fa-calendar-alt",
+          "title": "Verify & Support",
+          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
+        }
+      ],
+      "button": {
+        "text": "Schedule a Project Consultation",
+        "url": "/contact-us/#book-appointment"
+      }
+    },
+    {
+      "type": "media",
+      "title": "Public Budgets Are Tight.",
+      "accent": "Energy Infrastructure Should Work Harder.",
+      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches municipal & government with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
+      "video": ""
+    },
+    {
+      "type": "audience",
+      "kicker": "Who We Serve",
+      "title": "Built for the People Who Depend on Power",
+      "cards": [
+        {
+          "title": "Town offices",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of town offices.",
+          "image": ""
+        },
+        {
+          "title": "Public works facilities",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of public works facilities.",
+          "image": ""
+        },
+        {
+          "title": "Emergency service buildings",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of emergency service buildings.",
+          "image": ""
+        },
+        {
+          "title": "Municipal utilities",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of municipal utilities.",
+          "image": ""
+        },
+        {
+          "title": "Government campuses",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of government campuses.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "kicker": "Hear From Our Customers",
+      "title": "What Our Customers Say About Us",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "type": "faq",
+      "kicker": "Frequently Asked Questions",
+      "title": "FAQs About Municipal Energy Management",
+      "items": [
+        {
+          "q": "What does municipal energy management involve?",
+          "a": "Help public facilities evaluate long-term energy costs, resilience, and responsible infrastructure investments."
+        },
+        {
+          "q": "Can this be designed for a larger facility?",
+          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
+        },
+        {
+          "q": "How do we know whether this is right for our property or project?",
+          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
+        },
+        {
+          "q": "Can this work with existing equipment?",
+          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
+        },
+        {
+          "q": "What affects project cost and schedule?",
+          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build a Better Energy Plan",
+      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
+      "button": {
+        "text": "Schedule Now",
+        "url": "/contact-us/#book-appointment"
+      }
+    }
+  ]
+}

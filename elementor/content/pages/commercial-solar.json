@@ -1,0 +1,184 @@
+{
+  "title": "PES – Commercial Solar",
+  "slug": "pes-commercial-solar",
+  "blocks": [
+    {
+      "type": "hero",
+      "align": "center",
+      "title": "Turn Your Roof Into a Long-Term Business Advantage.",
+      "text": "Commercial solar should do more than generate electricity. Put unused space to work, reduce exposure to rising utility costs, and invest in your facility’s future.",
+      "button": {
+        "text": "Explore Commercial Solar",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid pes-align-center"
+      },
+      "image": "",
+      "video": ""
+    },
+    {
+      "type": "intro",
+      "kicker": "Commercial Solar",
+      "title": "What Is",
+      "accent": "Commercial Solar",
+      "text": "Commercial Solar brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
+      "points_title": "Common Misconceptions of Commercial Solar",
+      "points": [
+        {
+          "title": "Solar only makes sense for small buildings",
+          "text": "This isn’t true. Commercial solar can be evaluated for warehouses, industrial campuses, offices, and other large facilities; suitability depends on load, site conditions, and economics."
+        },
+        {
+          "title": "Solar means going off-grid",
+          "text": "This isn’t true. Most commercial solar systems operate alongside utility service. Storage and backup are separate design decisions."
+        }
+      ],
+      "video": "",
+      "button": {
+        "text": "More About Us",
+        "url": "/about/"
+      }
+    },
+    {
+      "type": "band",
+      "kicker": "Why Commercial Solar Matters",
+      "title": "Every dollar spent on avoidable electricity costs",
+      "accent": "is a dollar unavailable for growth.",
+      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
+      "image": ""
+    },
+    {
+      "type": "benefits",
+      "kicker": "Key Benefits",
+      "title": "Is This A Good Fit",
+      "accent": "For Your Business",
+      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether commercial solar fits your needs:",
+      "list_title": "How Commercial Solar Can Help You:",
+      "items": [
+        "Reduce purchased electricity over time",
+        "Improve visibility into long-term energy spending",
+        "Put suitable rooftops or land to productive use",
+        "Pair generation with future storage strategies",
+        "Support measurable sustainability objectives"
+      ],
+      "button": {
+        "text": "Explore Commercial Solar",
+        "url": "/contact-us/#book-appointment"
+      },
+      "frame": "orange",
+      "image": ""
+    },
+    {
+      "type": "process",
+      "label": "Process – Doing business with us is easy",
+      "title": "Doing Business With Us Is Easy!",
+      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
+      "steps": [
+        {
+          "icon": "fas fa-file-invoice-dollar",
+          "title": "Connect",
+          "text": "Tell us about the site, system, priorities, and desired timeline."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Assess",
+          "text": "Review available site information, equipment, and technical requirements."
+        },
+        {
+          "icon": "far fa-handshake",
+          "title": "Plan & Execute",
+          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
+        },
+        {
+          "icon": "far fa-calendar-alt",
+          "title": "Verify & Support",
+          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
+        }
+      ],
+      "button": {
+        "text": "Schedule a Project Consultation",
+        "url": "/contact-us/#book-appointment"
+      }
+    },
+    {
+      "type": "media",
+      "title": "Turn Your Roof Into a",
+      "accent": "Long-Term Business Advantage.",
+      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches commercial solar with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
+      "video": ""
+    },
+    {
+      "type": "audience",
+      "kicker": "Who We Serve",
+      "title": "Built for the People Who Depend on Power",
+      "cards": [
+        {
+          "title": "Warehouses",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of warehouses.",
+          "image": ""
+        },
+        {
+          "title": "Manufacturing facilities",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of manufacturing facilities.",
+          "image": ""
+        },
+        {
+          "title": "Office campuses",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of office campuses.",
+          "image": ""
+        },
+        {
+          "title": "Retail properties",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of retail properties.",
+          "image": ""
+        },
+        {
+          "title": "Commercial property owners",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of commercial property owners.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "kicker": "Hear From Our Customers",
+      "title": "What Our Customers Say About Us",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "type": "faq",
+      "kicker": "Frequently Asked Questions",
+      "title": "FAQs About Commercial Solar",
+      "items": [
+        {
+          "q": "What does commercial solar involve?",
+          "a": "Commercial solar should do more than generate electricity. Put unused space to work, reduce exposure to rising utility costs, and invest in your facility’s future."
+        },
+        {
+          "q": "Can this be designed for a larger facility?",
+          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
+        },
+        {
+          "q": "How do we know whether this is right for our property or project?",
+          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
+        },
+        {
+          "q": "Can this work with existing equipment?",
+          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
+        },
+        {
+          "q": "What affects project cost and schedule?",
+          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build a Better Energy Plan",
+      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
+      "button": {
+        "text": "Schedule Now",
+        "url": "/contact-us/#book-appointment"
+      }
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "title": "PES – Battery Service",
+  "slug": "pes-battery-service",
+  "blocks": [
+    {
+      "type": "hero",
+      "align": "center",
+      "title": "A Battery System Is Only Valuable When It Performs.",
+      "text": "Protect your energy storage investment with knowledgeable inspection, diagnostics, and service.",
+      "button": {
+        "text": "Request Battery Service",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid pes-align-center"
+      },
+      "image": "",
+      "video": ""
+    },
+    {
+      "type": "intro",
+      "kicker": "Battery Service",
+      "title": "What Is",
+      "accent": "Battery Service",
+      "text": "Battery Service brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
+      "points_title": "Common Misconceptions of Battery Service",
+      "points": [
+        {
+          "title": "A battery needs no attention after commissioning",
+          "text": "This isn’t true. Inspection, software status, alarms, and manufacturer guidance can remain important over time."
+        },
+        {
+          "title": "All battery faults require replacement",
+          "text": "This isn’t true. A qualified diagnosis can help determine whether repair, configuration, or replacement is appropriate."
+        }
+      ],
+      "video": "",
+      "button": {
+        "text": "More About Us",
+        "url": "/about/"
+      }
+    },
+    {
+      "type": "band",
+      "kicker": "Why Battery Service Matters",
+      "title": "Undetected battery faults can turn a valuable asset",
+      "accent": "into an operational liability.",
+      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
+      "image": ""
+    },
+    {
+      "type": "benefits",
+      "kicker": "Key Benefits",
+      "title": "Is This A Good Fit",
+      "accent": "For Your System",
+      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether battery service fits your needs:",
+      "list_title": "How Battery Service Can Help You:",
+      "items": [
+        "Identify developing issues",
+        "Address alarms and performance concerns",
+        "Support safe equipment operation",
+        "Protect the value of installed assets",
+        "Plan repairs with better information"
+      ],
+      "button": {
+        "text": "Request Battery Service",
+        "url": "/contact-us/#book-appointment"
+      },
+      "frame": "orange",
+      "image": ""
+    },
+    {
+      "type": "process",
+      "label": "Process – Doing business with us is easy",
+      "title": "Doing Business With Us Is Easy!",
+      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
+      "steps": [
+        {
+          "icon": "fas fa-file-invoice-dollar",
+          "title": "Connect",
+          "text": "Tell us about the site, system, priorities, and desired timeline."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Assess",
+          "text": "Review available site information, equipment, and technical requirements."
+        },
+        {
+          "icon": "far fa-handshake",
+          "title": "Plan & Execute",
+          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
+        },
+        {
+          "icon": "far fa-calendar-alt",
+          "title": "Verify & Support",
+          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
+        }
+      ],
+      "button": {
+        "text": "Schedule a Project Consultation",
+        "url": "/contact-us/#book-appointment"
+      }
+    },
+    {
+      "type": "media",
+      "title": "A Battery System Is Only Valuable",
+      "accent": "When It Performs.",
+      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches battery service with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
+      "video": ""
+    },
+    {
+      "type": "audience",
+      "kicker": "Who We Serve",
+      "title": "Built for the People Who Depend on Power",
+      "cards": [
+        {
+          "title": "Commercial storage owners",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of commercial storage owners.",
+          "image": ""
+        },
+        {
+          "title": "Facility managers",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of facility managers.",
+          "image": ""
+        },
+        {
+          "title": "Solar-plus-storage owners",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of solar-plus-storage owners.",
+          "image": ""
+        },
+        {
+          "title": "Property operators",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of property operators.",
+          "image": ""
+        },
+        {
+          "title": "Residential battery owners",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of residential battery owners.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "kicker": "Hear From Our Customers",
+      "title": "What Our Customers Say About Us",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "type": "faq",
+      "kicker": "Frequently Asked Questions",
+      "title": "FAQs About Battery Service",
+      "items": [
+        {
+          "q": "What does battery service involve?",
+          "a": "Protect your energy storage investment with knowledgeable inspection, diagnostics, and service."
+        },
+        {
+          "q": "Can this be designed for a larger facility?",
+          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
+        },
+        {
+          "q": "How do we know whether this is right for our property or project?",
+          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
+        },
+        {
+          "q": "Can this work with existing equipment?",
+          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
+        },
+        {
+          "q": "What affects project cost and schedule?",
+          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build a Better Energy Plan",
+      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
+      "button": {
+        "text": "Schedule Now",
+        "url": "/contact-us/#book-appointment"
+      }
+    }
+  ]
+}

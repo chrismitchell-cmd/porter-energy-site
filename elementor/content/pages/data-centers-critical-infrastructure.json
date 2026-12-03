@@ -1,0 +1,184 @@
+{
+  "title": "PES – Data Centers & Critical Infrastructure",
+  "slug": "pes-data-centers-critical-infrastructure",
+  "blocks": [
+    {
+      "type": "hero",
+      "align": "center",
+      "title": "For Critical Operations, Power Is Not Optional.",
+      "text": "Evaluate resilient electrical infrastructure, storage, and energy solutions designed around demanding uptime requirements.",
+      "button": {
+        "text": "Discuss Critical Power",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid pes-align-center"
+      },
+      "image": "",
+      "video": ""
+    },
+    {
+      "type": "intro",
+      "kicker": "Data Centers & Critical Infrastructure",
+      "title": "What Is Critical Infrastructure",
+      "accent": "Energy Management",
+      "text": "Data Centers & Critical Infrastructure brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
+      "points_title": "Common Misconceptions of Critical Infrastructure Energy Management",
+      "points": [
+        {
+          "title": "Solar alone can replace emergency power",
+          "text": "This isn’t true. Critical-load continuity requires engineered backup and protection strategies."
+        },
+        {
+          "title": "Resilience is only about adding batteries",
+          "text": "This isn’t true. Electrical distribution, controls, redundancy, and maintenance are also central."
+        }
+      ],
+      "video": "",
+      "button": {
+        "text": "More About Us",
+        "url": "/about/"
+      }
+    },
+    {
+      "type": "band",
+      "kicker": "Why Energy Management Matters For Critical Facilities",
+      "title": "For critical facilities, even brief power problems",
+      "accent": "can carry serious consequences.",
+      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
+      "image": ""
+    },
+    {
+      "type": "benefits",
+      "kicker": "Key Benefits",
+      "title": "Is This A Good Fit",
+      "accent": "For Your Facility",
+      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether data centers & critical infrastructure fits your needs:",
+      "list_title": "How Critical Infrastructure Energy Management Can Help You:",
+      "items": [
+        "Evaluate critical-load resilience",
+        "Strengthen electrical infrastructure",
+        "Integrate appropriate storage solutions",
+        "Support planned capacity growth",
+        "Coordinate energy and backup strategies"
+      ],
+      "button": {
+        "text": "Discuss Critical Power",
+        "url": "/contact-us/#book-appointment"
+      },
+      "frame": "orange",
+      "image": ""
+    },
+    {
+      "type": "process",
+      "label": "Process – Doing business with us is easy",
+      "title": "Doing Business With Us Is Easy!",
+      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
+      "steps": [
+        {
+          "icon": "fas fa-file-invoice-dollar",
+          "title": "Connect",
+          "text": "Tell us about the site, system, priorities, and desired timeline."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Assess",
+          "text": "Review available site information, equipment, and technical requirements."
+        },
+        {
+          "icon": "far fa-handshake",
+          "title": "Plan & Execute",
+          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
+        },
+        {
+          "icon": "far fa-calendar-alt",
+          "title": "Verify & Support",
+          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
+        }
+      ],
+      "button": {
+        "text": "Schedule a Project Consultation",
+        "url": "/contact-us/#book-appointment"
+      }
+    },
+    {
+      "type": "media",
+      "title": "For Critical Operations,",
+      "accent": "Power Is Not Optional.",
+      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches data centers & critical infrastructure with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
+      "video": ""
+    },
+    {
+      "type": "audience",
+      "kicker": "Who We Serve",
+      "title": "Built for the People Who Depend on Power",
+      "cards": [
+        {
+          "title": "Data centers",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of data centers.",
+          "image": ""
+        },
+        {
+          "title": "Communications facilities",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of communications facilities.",
+          "image": ""
+        },
+        {
+          "title": "Healthcare infrastructure",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of healthcare infrastructure.",
+          "image": ""
+        },
+        {
+          "title": "Water and wastewater facilities",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of water and wastewater facilities.",
+          "image": ""
+        },
+        {
+          "title": "Mission-critical campuses",
+          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of mission-critical campuses.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "kicker": "Hear From Our Customers",
+      "title": "What Our Customers Say About Us",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "type": "faq",
+      "kicker": "Frequently Asked Questions",
+      "title": "FAQs About Critical Infrastructure Energy Management",
+      "items": [
+        {
+          "q": "What does critical infrastructure energy management involve?",
+          "a": "Evaluate resilient electrical infrastructure, storage, and energy solutions designed around demanding uptime requirements."
+        },
+        {
+          "q": "Can this be designed for a larger facility?",
+          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
+        },
+        {
+          "q": "How do we know whether this is right for our property or project?",
+          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
+        },
+        {
+          "q": "Can this work with existing equipment?",
+          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
+        },
+        {
+          "q": "What affects project cost and schedule?",
+          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build a Better Energy Plan",
+      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
+      "button": {
+        "text": "Schedule Now",
+        "url": "/contact-us/#book-appointment"
+      }
+    }
+  ]
+}

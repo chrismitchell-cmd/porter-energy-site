@@ -121,6 +121,7 @@ PAGES = {
 }
 RESIDENTIAL = {"Residential Solar", "Residential Battery Energy Storage"}
 LARGER = {"Utility-Scale & Solar Farms": "project", "Solar Development & EPCs": "project"}
+Q1 = {"Utility-Scale & Solar Farms": "What does a utility-scale solar project involve?"}
 
 
 def split(s):
@@ -147,7 +148,7 @@ def build_page(p):
     pb_a, pb_b = split(problem)
     video_text = re.split(r"\s*Video production note:", s[6]["body"][0])[0].strip()
     faqs = [{"q": q, "a": a} for q, a in s[9]["subs"]]
-    faqs[0]["q"] = f"What does {lower(topic)} involve?"
+    faqs[0]["q"] = Q1.get(name, f"What does {lower(topic)} involve?")
     faqs[1]["q"] = ("Do you also handle larger commercial projects?" if name in RESIDENTIAL
                     else f"Can this be designed for a larger {LARGER.get(name, 'facility')}?")
     assert len(faqs) == 5 and len(s[4]["items"]) == 5 and len(s[7]["subs"]) == 5, name

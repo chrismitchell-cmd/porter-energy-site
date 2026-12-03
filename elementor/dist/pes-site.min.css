@@ -237,7 +237,7 @@ var(--pes-cut) 0, 100% 0, 100% calc(100% - var(--pes-cut)), calc(100% - var(--pe
 calc(var(--pes-cut) + 1px) 2px, calc(100% - 2px) 2px, calc(100% - 2px) calc(100% - var(--pes-cut) - 1px),
 calc(100% - var(--pes-cut) - 1px) calc(100% - 2px), 2px calc(100% - 2px), 2px calc(var(--pes-cut) + 1px), calc(var(--pes-cut) + 1px) 2px); }
 .elementor .pes-audience-card > .elementor-widget-wrap > .elementor-element { position: relative; z-index: 1; }
-.elementor .pes-card-title .elementor-heading-title  { font-family: var(--pes-font-head); font-size: 24px; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: var(--pes-white); overflow-wrap: break-word; hyphens: auto; }
+.elementor .pes-card-title .elementor-heading-title  { font-family: var(--pes-font-head); font-size: clamp(16px, 1.3vw, 22px); font-weight: 700; letter-spacing: 0.02em; line-height: 1.15; text-transform: uppercase; color: var(--pes-white); hyphens: manual; }
 .elementor .pes-card-title .elementor-heading-title::after  { content: ""; display: block; width: 0; height: 3px; margin-top: 12px; background: var(--pes-gradient); transition: width 0.35s; }
 .elementor .pes-card-text  { font-family: var(--pes-font-body); font-size: 15px; line-height: 1.6; color: var(--pes-white); opacity: 0; transform: translateY(12px); transition: opacity 0.35s, transform 0.35s; }
 .elementor .pes-audience-card:hover > .elementor-widget-wrap::before { background: rgba(10, 10, 12, 0.78); }
@@ -253,7 +253,7 @@ calc(100% - var(--pes-cut) - 1px) calc(100% - 2px), 2px calc(100% - 2px), 2px ca
 .elementor .pes-faq .elementor-accordion-item::before  { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 4px; background: var(--pes-gradient); }
 .elementor .pes-faq .elementor-tab-title  { display: flex; align-items: center; gap: 16px; padding: 20px 24px 20px 28px; border: 0 !important; cursor: pointer; }
 .elementor .pes-faq.elementor-widget-accordion .elementor-accordion-title  { font-family: var(--pes-font-ui); font-size: 17px; font-weight: 600; color: var(--pes-white); text-decoration: none; }
-.elementor .pes-faq .elementor-accordion-icon  { order: 2; display: grid; place-items: center; flex: none; width: 34px; height: 34px; margin-left: auto; float: none; text-align: center; font-size: 15px; border: 1px solid var(--pes-amber); border-radius: 50%; color: var(--pes-amber) !important; transition: background 0.25s, color 0.25s; }
+.elementor .pes-faq .elementor-accordion-icon  { order: 2; display: grid; place-items: center; flex: none; width: 34px; height: 34px; margin-left: auto; float: none; text-align: center; font-size: 15px; border: 1px solid var(--pes-amber); border-radius: 50%; color: var(--pes-white) !important; transition: background 0.25s, color 0.25s; }
 .elementor .pes-faq .elementor-accordion-icon i,
 .elementor .pes-faq .elementor-accordion-icon svg { color: inherit; fill: currentColor; }
 .elementor .pes-faq .elementor-tab-title:hover .elementor-accordion-icon,
@@ -692,3 +692,31 @@ body:not(.elementor-editor-active) .elementor .pes-proj-card { width: 100% !impo
 .elementor .pes-cta-box .elementor-icon-box-icon { padding-right: 16px; margin-right: 16px; }
 .elementor .pes-cta-box.elementor-widget-icon-box .elementor-icon { font-size: 42px; }
 .elementor .pes-align-right .elementor-button-wrapper { text-align: left; } }
+.elementor .pes-h1 .elementor-heading-title,
+.elementor .pes-h2 .elementor-heading-title,
+.elementor .pes-h4 .elementor-heading-title,
+.elementor .pes-subhead .elementor-heading-title,
+.elementor .pes-title-circuit .elementor-heading-title,
+.elementor .pes-step-num .elementor-heading-title,
+.elementor .pes-card-title .elementor-heading-title,
+.elementor .pes-card-text,
+.elementor .pes-faq.elementor-widget-accordion .elementor-accordion-title { color: var(--pes-white) !important; }
+.elementor .pes-lead,
+.elementor .pes-body,
+.elementor .pes-faq .elementor-tab-content { color: var(--pes-text) !important; }
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-title,
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-title a,
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-description { color: var(--pes-text-dark) !important; }
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon { color: var(--pes-navy) !important; fill: var(--pes-navy) !important; }
+.elementor .pes-align-center .elementor-button-wrapper,
+.elementor .pes-hero-center .elementor-widget-button .elementor-button-wrapper { text-align: center !important; justify-content: center !important; }
+.elementor .pes-align-center.elementor-widget-button,
+.elementor .pes-hero-center .elementor-widget-button { align-self: center; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon  { display: flex !important; align-items: center; justify-content: center; width: 36px !important; min-width: 36px; height: 36px !important; margin: 0 0 0 auto !important; padding: 0 !important; float: none !important; line-height: 1 !important; text-align: center !important; border-radius: 50%; box-sizing: border-box; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon span { line-height: 1; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon i,
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon i::before { color: var(--pes-white) !important; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon svg { fill: var(--pes-white) !important; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title.elementor-active .elementor-accordion-icon i,
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title.elementor-active .elementor-accordion-icon i::before { color: var(--pes-bg) !important; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title.elementor-active .elementor-accordion-icon svg { fill: var(--pes-bg) !important; }

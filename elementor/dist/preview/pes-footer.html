@@ -953,13 +953,13 @@ body:has(.elementor-location-header .pes-header) .elementor .pes-hero { margin-t
 .elementor .pes-audience-card > .elementor-widget-wrap > .elementor-element { position: relative; z-index: 1; }
 .elementor .pes-card-title .elementor-heading-title {
   font-family: var(--pes-font-head);
-  font-size: 24px;
+  font-size: clamp(16px, 1.3vw, 22px);
   font-weight: 700;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
   text-transform: uppercase;
   color: var(--pes-white);
-  overflow-wrap: break-word;
-  hyphens: auto;
+  hyphens: manual;
 }
 .elementor .pes-card-title .elementor-heading-title::after {
   content: "";
@@ -1037,7 +1037,7 @@ body:has(.elementor-location-header .pes-header) .elementor .pes-hero { margin-t
   font-size: 15px;
   border: 1px solid var(--pes-amber);
   border-radius: 50%;
-  color: var(--pes-amber) !important;
+  color: var(--pes-white) !important;
   transition: background 0.25s, color 0.25s;
 }
 .elementor .pes-faq .elementor-accordion-icon i,
@@ -2323,6 +2323,57 @@ body:not(.elementor-editor-active) .elementor .pes-proj-row > .elementor-contain
   .elementor .pes-cta-box.elementor-widget-icon-box .elementor-icon { font-size: 42px; }
   .elementor .pes-align-right .elementor-button-wrapper { text-align: left; }
 }
+
+/* --------------------------------------------------------------------------
+   Colour lock
+   Elementor can stamp the site's Global Colours (orange primary, grey text)
+   onto widgets when a template is inserted, and those per-element rules beat
+   the classes above. These !important rules keep the PES colours regardless.
+   -------------------------------------------------------------------------- */
+.elementor .pes-h1 .elementor-heading-title,
+.elementor .pes-h2 .elementor-heading-title,
+.elementor .pes-h4 .elementor-heading-title,
+.elementor .pes-subhead .elementor-heading-title,
+.elementor .pes-title-circuit .elementor-heading-title,
+.elementor .pes-step-num .elementor-heading-title,
+.elementor .pes-card-title .elementor-heading-title,
+.elementor .pes-card-text,
+.elementor .pes-faq.elementor-widget-accordion .elementor-accordion-title { color: var(--pes-white) !important; }
+.elementor .pes-lead,
+.elementor .pes-body,
+.elementor .pes-faq .elementor-tab-content { color: var(--pes-text) !important; }
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-title,
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-title a,
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-description { color: var(--pes-text-dark) !important; }
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon { color: var(--pes-navy) !important; fill: var(--pes-navy) !important; }
+.elementor .pes-align-center .elementor-button-wrapper,
+.elementor .pes-hero-center .elementor-widget-button .elementor-button-wrapper { text-align: center !important; justify-content: center !important; }
+.elementor .pes-align-center.elementor-widget-button,
+.elementor .pes-hero-center .elementor-widget-button { align-self: center; }
+
+/* FAQ plus / minus: a true circle on the right, white icon */
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 36px !important;
+  min-width: 36px;
+  height: 36px !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  float: none !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon span { line-height: 1; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon i,
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon i::before { color: var(--pes-white) !important; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon svg { fill: var(--pes-white) !important; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title.elementor-active .elementor-accordion-icon i,
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title.elementor-active .elementor-accordion-icon i::before { color: var(--pes-bg) !important; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title.elementor-active .elementor-accordion-icon svg { fill: var(--pes-bg) !important; }
 </style></div></div></div></div></div></section><section class="elementor-section elementor-element elementor-section-full_width pv-middle pes-header" style="padding:6px 40px 6px 40px"><div class="elementor-container elementor-column-gap-default" style=""><div class="elementor-column elementor-element pv-center " style="width:16%"><div class="elementor-widget-wrap elementor-element-populated"><div class="elementor-element elementor-widget elementor-widget-image pes-logo"><div class="elementor-widget-container"><img src="data:image/png;base64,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" alt=""></div></div><div class="elementor-element elementor-widget elementor-widget-html pes-header-styles"><div class="elementor-widget-container"><style>
 :root {
   

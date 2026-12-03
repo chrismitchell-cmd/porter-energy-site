@@ -883,13 +883,13 @@ body:has(.elementor-location-header .pes-header) .elementor .pes-hero { margin-t
 .elementor .pes-audience-card > .elementor-widget-wrap > .elementor-element { position: relative; z-index: 1; }
 .elementor .pes-card-title .elementor-heading-title {
   font-family: var(--pes-font-head);
-  font-size: 24px;
+  font-size: clamp(16px, 1.3vw, 22px);
   font-weight: 700;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
   text-transform: uppercase;
   color: var(--pes-white);
-  overflow-wrap: break-word;
-  hyphens: auto;
+  hyphens: manual;
 }
 .elementor .pes-card-title .elementor-heading-title::after {
   content: "";
@@ -967,7 +967,7 @@ body:has(.elementor-location-header .pes-header) .elementor .pes-hero { margin-t
   font-size: 15px;
   border: 1px solid var(--pes-amber);
   border-radius: 50%;
-  color: var(--pes-amber) !important;
+  color: var(--pes-white) !important;
   transition: background 0.25s, color 0.25s;
 }
 .elementor .pes-faq .elementor-accordion-icon i,
@@ -2253,3 +2253,54 @@ body:not(.elementor-editor-active) .elementor .pes-proj-row > .elementor-contain
   .elementor .pes-cta-box.elementor-widget-icon-box .elementor-icon { font-size: 42px; }
   .elementor .pes-align-right .elementor-button-wrapper { text-align: left; }
 }
+
+/* --------------------------------------------------------------------------
+   Colour lock
+   Elementor can stamp the site's Global Colours (orange primary, grey text)
+   onto widgets when a template is inserted, and those per-element rules beat
+   the classes above. These !important rules keep the PES colours regardless.
+   -------------------------------------------------------------------------- */
+.elementor .pes-h1 .elementor-heading-title,
+.elementor .pes-h2 .elementor-heading-title,
+.elementor .pes-h4 .elementor-heading-title,
+.elementor .pes-subhead .elementor-heading-title,
+.elementor .pes-title-circuit .elementor-heading-title,
+.elementor .pes-step-num .elementor-heading-title,
+.elementor .pes-card-title .elementor-heading-title,
+.elementor .pes-card-text,
+.elementor .pes-faq.elementor-widget-accordion .elementor-accordion-title { color: var(--pes-white) !important; }
+.elementor .pes-lead,
+.elementor .pes-body,
+.elementor .pes-faq .elementor-tab-content { color: var(--pes-text) !important; }
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-title,
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-title a,
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon-box-description { color: var(--pes-text-dark) !important; }
+.elementor .pes-step-card.elementor-widget-icon-box .elementor-icon { color: var(--pes-navy) !important; fill: var(--pes-navy) !important; }
+.elementor .pes-align-center .elementor-button-wrapper,
+.elementor .pes-hero-center .elementor-widget-button .elementor-button-wrapper { text-align: center !important; justify-content: center !important; }
+.elementor .pes-align-center.elementor-widget-button,
+.elementor .pes-hero-center .elementor-widget-button { align-self: center; }
+
+/* FAQ plus / minus: a true circle on the right, white icon */
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 36px !important;
+  min-width: 36px;
+  height: 36px !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  float: none !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon span { line-height: 1; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon i,
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon i::before { color: var(--pes-white) !important; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title .elementor-accordion-icon svg { fill: var(--pes-white) !important; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title.elementor-active .elementor-accordion-icon i,
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title.elementor-active .elementor-accordion-icon i::before { color: var(--pes-bg) !important; }
+.elementor .pes-faq.elementor-widget-accordion .elementor-tab-title.elementor-active .elementor-accordion-icon svg { fill: var(--pes-bg) !important; }

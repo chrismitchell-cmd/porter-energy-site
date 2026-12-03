@@ -156,6 +156,7 @@
               "isInner": false,
               "settings": {
                 "text": "Not Sure If We Serve You? Contact Us",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/",
                   "is_external": "",

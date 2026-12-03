@@ -509,16 +509,19 @@ body:has(.elementor-location-header .pes-header) .elementor .pes-hero { margin-t
 .elementor .pes-points .pes-body { font-size: 15px; }
 
 /* checklist (Icon List widget) */
+.elementor .pes-checklist { margin-bottom: 26px; }
 .elementor .pes-checklist .elementor-icon-list-item {
-  padding: 5px 0;
+  padding: 9px 0 !important;
   font-family: var(--pes-font-body);
-  font-size: 16px;
+  font-size: 19px !important;
+  line-height: 1.35;
   color: var(--pes-white);
 }
-.elementor .pes-checklist .elementor-icon-list-text { color: var(--pes-white); padding-left: 12px; }
+.elementor .pes-checklist .elementor-icon-list-text { color: var(--pes-white) !important; padding-left: 14px; }
 .elementor .pes-checklist .elementor-icon-list-icon { width: auto; }
-.elementor .pes-checklist .elementor-icon-list-icon i { color: var(--pes-amber); font-size: 15px; }
-.elementor .pes-checklist .elementor-icon-list-icon svg { fill: var(--pes-amber); width: 15px; height: 15px; }
+.elementor .pes-checklist .elementor-icon-list-icon i { color: var(--pes-orange) !important; font-size: 19px; }
+.elementor .pes-checklist .elementor-icon-list-icon svg { fill: var(--pes-orange) !important; width: 19px; height: 19px; }
+.elementor .pes-feature .pes-subhead .elementor-heading-title { font-size: 23px; font-weight: 600; margin-top: 6px; }
 
 /* --------------------------------------------------------------------------
    Buttons

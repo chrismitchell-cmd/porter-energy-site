@@ -13,7 +13,7 @@
         "style": "pes-btn-solid pes-align-center"
       },
       "image": "",
-      "video": ""
+      "video": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4"
     },
     {
       "type": "intro",
@@ -32,7 +32,8 @@
           "text": "This isn’t true. Renewable projects benefit from experience with solar-specific installation and commissioning requirements."
         }
       ],
-      "video": "",
+      "media": "image",
+      "image": "",
       "button": {
         "text": "More About Us",
         "url": "/about/"
@@ -44,7 +45,8 @@
       "title": "When electrical work slips,",
       "accent": "the entire project feels the impact.",
       "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
-      "image": ""
+      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+      "overlay": "rgba(16,16,17,0.72)"
     },
     {
       "type": "benefits",
@@ -97,7 +99,9 @@
       "button": {
         "text": "Schedule a Project Consultation",
         "url": "/contact-us/#book-appointment"
-      }
+      },
+      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+      "overlay": "rgba(16,16,17,0.4)"
     },
     {
       "type": "media",
@@ -142,7 +146,9 @@
       "type": "testimonials",
       "kicker": "Hear From Our Customers",
       "title": "What Our Customers Say About Us",
-      "shortcode": "[trustindex no-registration=google]"
+      "shortcode": "[trustindex no-registration=google]",
+      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+      "overlay": "rgba(16,16,17,0.7)"
     },
     {
       "type": "faq",

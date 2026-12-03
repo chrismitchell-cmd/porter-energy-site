@@ -98,6 +98,7 @@
               "isInner": false,
               "settings": {
                 "text": "Book An Appointment",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
@@ -452,6 +453,7 @@
               "isInner": false,
               "settings": {
                 "text": "Book An Appointment",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
@@ -826,6 +828,7 @@
               "isInner": false,
               "settings": {
                 "text": "View Open Positions",
+                "align": "center",
                 "link": {
                   "url": "/open-positions/",
                   "is_external": "",
@@ -1271,6 +1274,7 @@
               "isInner": false,
               "settings": {
                 "text": "Not Sure If We Serve You? Contact Us",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/",
                   "is_external": "",

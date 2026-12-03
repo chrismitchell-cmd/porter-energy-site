@@ -13,7 +13,7 @@
         "style": "pes-btn-solid pes-align-center"
       },
       "image": "",
-      "video": ""
+      "video": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4"
     },
     {
       "type": "intro",
@@ -31,11 +31,12 @@
           "text": "Supporting content that corrects the misconception."
         }
       ],
-      "video": "",
       "button": {
         "text": "More About Us",
         "url": "/about/"
-      }
+      },
+      "media": "image",
+      "image": ""
     },
     {
       "type": "band",
@@ -43,7 +44,8 @@
       "title": "Call Out The Main Problem Or Risk This Solves",
       "accent": "And Make Sure It Packs A Punch",
       "text": "Support the problem statement with one or two clear and concise sentences.",
-      "image": ""
+      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+      "overlay": "rgba(16,16,17,0.72)"
     },
     {
       "type": "benefits",
@@ -96,7 +98,9 @@
       "button": {
         "text": "Book An Appointment",
         "url": "/contact-us/#book-appointment"
-      }
+      },
+      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+      "overlay": "rgba(16,16,17,0.4)"
     },
     {
       "type": "media",
@@ -141,7 +145,9 @@
       "type": "testimonials",
       "kicker": "Hear From Our Customers",
       "title": "What Our Customers Say About Us",
-      "shortcode": "[trustindex no-registration=google]"
+      "shortcode": "[trustindex no-registration=google]",
+      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+      "overlay": "rgba(16,16,17,0.7)"
     },
     {
       "type": "faq",

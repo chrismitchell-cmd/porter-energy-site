@@ -101,6 +101,7 @@
               "isInner": false,
               "settings": {
                 "text": "Get Directions",
+                "align": "center",
                 "link": {
                   "url": "https://www.google.com/maps/dir/?api=1&destination=38A+North+Road+Deerfield+NH+03037",
                   "is_external": "",

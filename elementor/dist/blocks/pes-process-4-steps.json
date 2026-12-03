@@ -262,6 +262,7 @@
               "isInner": false,
               "settings": {
                 "text": "Book An Appointment",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",

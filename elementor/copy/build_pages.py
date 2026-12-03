@@ -22,6 +22,9 @@ BAND_TEXT = "We evaluate the underlying operating and electrical conditions befo
 PROCESS_SUB = "Our work starts with the site conditions and ends with verified results and a clear support plan."
 CTA_TEXT = ("Share your site, goals and current challenges. We will help identify the next practical step "
             "and the information needed to evaluate it.")
+UPLOADS = "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/"
+HERO_VIDEO = UPLOADS + "Porter-Electrical-Team-Video.mp4"
+SECTION_BG = UPLOADS + "qtq80-45vu5l.jpeg"  # band, process and reviews backgrounds
 STEP_ICONS = ["fas fa-file-invoice-dollar", "fas fa-solar-panel", "far fa-handshake", "far fa-calendar-alt"]
 
 # name: (slug, intro title, intro accent, topic, "for your …", band kicker, H1 split, problem split)
@@ -154,13 +157,13 @@ def build_page(p):
     assert len(faqs) == 5 and len(s[4]["items"]) == 5 and len(s[7]["subs"]) == 5, name
     blocks = [
         {"type": "hero", "align": "center", "title": hero_title, "text": hero_sub,
-         "button": dict(cta, style="pes-btn-solid pes-align-center"), "image": "", "video": ""},
+         "button": dict(cta, style="pes-btn-solid pes-align-center"), "image": "", "video": HERO_VIDEO},
         {"type": "intro", "kicker": name, "title": i_title, "accent": i_accent, "text": s[2]["body"][0],
          "points_title": f"Common Misconceptions of {topic}",
          "points": [{"title": t, "text": f"This isn’t true. {a}"} for t, a in s[2]["subs"]],
-         "video": "", "button": {"text": "More About Us", "url": "/about/"}},
+         "media": "image", "image": "", "button": {"text": "More About Us", "url": "/about/"}},
         {"type": "band", "kicker": band_kicker or f"Why {topic} Matters", "title": pb_a, "accent": pb_b,
-         "text": BAND_TEXT, "image": ""},
+         "text": BAND_TEXT, "image": SECTION_BG, "overlay": "rgba(16,16,17,0.72)"},
         {"type": "benefits", "kicker": "Key Benefits", "title": "Is This A Good Fit", "accent": f"For Your {fit}",
          "text": s[4]["body"][0], "list_title": f"How {topic} Can Help You:", "items": s[4]["items"],
          "button": cta, "frame": "orange", "image": ""},
@@ -168,12 +171,14 @@ def build_page(p):
          "title": "Doing Business With Us Is Easy!", "subtitle": PROCESS_SUB,
          "steps": [{"icon": STEP_ICONS[i], "title": re.sub(r"^\d+\.\s*", "", t), "text": d}
                    for i, (t, d) in enumerate(s[5]["subs"])],
-         "button": {"text": after_colon(s[5]["body"][-1]), "url": BOOK}},
+         "button": {"text": after_colon(s[5]["body"][-1]), "url": BOOK},
+         "image": SECTION_BG, "overlay": "rgba(16,16,17,0.4)"},
         {"type": "media", "title": h1_a, "accent": h1_b, "text": video_text, "video": ""},
         {"type": "audience", "kicker": "Who We Serve", "title": s[7]["heading"].split("—", 1)[1].strip(),
          "cards": [{"title": t, "text": d, "image": ""} for t, d in s[7]["subs"]]},
         {"type": "testimonials", "kicker": "Hear From Our Customers", "title": "What Our Customers Say About Us",
-         "shortcode": "[trustindex no-registration=google]"},
+         "shortcode": "[trustindex no-registration=google]", "image": SECTION_BG,
+         "overlay": "rgba(16,16,17,0.7)"},
         {"type": "faq", "kicker": "Frequently Asked Questions", "title": f"FAQs About {topic}", "items": faqs},
         {"type": "cta", "title": s[10]["heading"].split("—", 1)[1].strip(), "subtitle": CTA_TEXT,
          "button": {"text": "Schedule Now", "url": BOOK}},

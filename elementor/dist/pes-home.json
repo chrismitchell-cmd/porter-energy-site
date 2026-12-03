@@ -2097,6 +2097,7 @@
               "isInner": false,
               "settings": {
                 "text": "Book An Appointment",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
@@ -2382,6 +2383,7 @@
               "isInner": false,
               "settings": {
                 "text": "View All Projects",
+                "align": "center",
                 "link": {
                   "url": "/projects/",
                   "is_external": "",
@@ -2555,6 +2557,7 @@
               "isInner": false,
               "settings": {
                 "text": "View All Posts",
+                "align": "center",
                 "link": {
                   "url": "/blog/",
                   "is_external": "",

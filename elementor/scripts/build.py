@@ -89,7 +89,9 @@ def text(ids, body, classes="pes-body"):
 
 def button(ids, btn, classes="pes-btn"):
     classes = btn.get("style", classes)
-    return widget(ids, "button", classes, text=btn["text"],
+    # set Elementor's own alignment too, so centring does not depend on the site CSS
+    align = {"align": a} if (a := next((x for x in ("center",) if f"pes-align-{x}" in classes), None)) else {}
+    return widget(ids, "button", classes, text=btn["text"], **align,
                   link={"url": btn["url"], "is_external": "", "nofollow": "", "custom_attributes": ""})
 
 
@@ -261,7 +263,7 @@ def block_process(ids, b):
         "pes-section pes-process",
         title=b.get("label", "Our Process"),
         padding=box(80, 0, 110, 0),
-        **(bg_image(b["image"]) if b.get("image") else {}),
+        **(bg_image(b["image"], b.get("overlay", "rgba(16,16,17,0.82)")) if b.get("image") else {}),
     )
 
 
@@ -277,7 +279,10 @@ def block_intro(ids, b):
         text(ids, b["text"]),
     ] + ([heading(ids, b["points_title"], "h3", "pes-h4 pes-center")] if b.get("points_title") else [])
       + ([points] if points else []), content_position="center")
-    media = column(ids, 45, [video(ids, b.get("video"), frame_classes(b, "blue"), "img/video.jpg")]
+    frame = frame_classes(b, "blue")
+    shot = (image(ids, b.get("image"), frame, b["title"], "img/video.jpg") if b.get("media") == "image"
+            else video(ids, b.get("video"), frame, "img/video.jpg"))
+    media = column(ids, 45, [shot]
                    + ([button(ids, b["button"], "pes-btn pes-align-center")] if b.get("button") else []),
                    content_position="center")
     return section(ids, [copy, media], "pes-section pes-feature", title="Intro – What is it",
@@ -294,7 +299,7 @@ def block_band(ids, b):
     ] + ([button(ids, b["button"], "pes-btn-solid pes-align-center")] if b.get("button") else []))],
         "pes-section pes-band", title=b.get("label", "Problem band – Why it matters"),
         column_position="middle", padding=box(110, 0, 110, 0), padding_mobile=box(80, 0, 80, 0),
-        **bg_image(b.get("image")))
+        **bg_image(b.get("image"), b.get("overlay", "rgba(16,16,17,0.82)")))
 
 
 def block_benefits(ids, b):
@@ -834,7 +839,8 @@ def block_testimonials(ids, b):
         heading(ids, b["kicker"], "p", "pes-eyebrow pes-center"),
         heading(ids, b["title"], "h2", "pes-title-circuit"),
         widget(ids, "shortcode", "pes-reviews", shortcode=b["shortcode"]),
-    ])], "pes-section", title="Testimonials", padding=box(90, 0, 60, 0))
+    ])], "pes-section", title="Testimonials", padding=box(90, 0, 60, 0),
+        **(bg_image(b["image"], b.get("overlay", "rgba(16,16,17,0.82)")) if b.get("image") else {}))
 
 
 def block_faq(ids, b):

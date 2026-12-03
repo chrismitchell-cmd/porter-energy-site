@@ -98,6 +98,7 @@
               "isInner": false,
               "settings": {
                 "text": "See Open Positions",
+                "align": "center",
                 "link": {
                   "url": "#open-positions",
                   "is_external": "",

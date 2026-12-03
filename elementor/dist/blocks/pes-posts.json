@@ -91,6 +91,7 @@
               "isInner": false,
               "settings": {
                 "text": "View All Posts",
+                "align": "center",
                 "link": {
                   "url": "/blog/",
                   "is_external": "",

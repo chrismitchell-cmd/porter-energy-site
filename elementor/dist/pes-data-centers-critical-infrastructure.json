@@ -44,7 +44,10 @@
           "isLinked": false
         },
         "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(12,12,14,0.62)"
+        "background_overlay_color": "rgba(12,12,14,0.62)",
+        "background_background": "video",
+        "background_video_link": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4",
+        "background_play_on_mobile": "yes"
       },
       "elements": [
         {
@@ -86,6 +89,7 @@
               "isInner": false,
               "settings": {
                 "text": "Discuss Critical Power",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
@@ -292,10 +296,10 @@
             {
               "id": "ea3e8e4",
               "elType": "widget",
-              "widgetType": "video",
+              "widgetType": "image",
               "isInner": false,
               "settings": {
-                "video_type": "youtube",
+                "image_size": "full",
                 "_css_classes": "pes-frame pes-frame-blue"
               },
               "elements": []
@@ -307,6 +311,7 @@
               "isInner": false,
               "settings": {
                 "text": "More About Us",
+                "align": "center",
                 "link": {
                   "url": "/about/",
                   "is_external": "",
@@ -353,7 +358,15 @@
           "isLinked": false
         },
         "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.82)"
+        "background_overlay_color": "rgba(16,16,17,0.72)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
@@ -612,7 +625,17 @@
           "bottom": "110",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.4)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
@@ -849,6 +872,7 @@
               "isInner": false,
               "settings": {
                 "text": "Schedule a Project Consultation",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
@@ -1232,7 +1256,17 @@
           "bottom": "60",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.7)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {

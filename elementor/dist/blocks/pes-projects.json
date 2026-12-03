@@ -275,6 +275,7 @@
               "isInner": false,
               "settings": {
                 "text": "View All Projects",
+                "align": "center",
                 "link": {
                   "url": "/projects/",
                   "is_external": "",

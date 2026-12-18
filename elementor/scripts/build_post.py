@@ -34,9 +34,27 @@ def article_css():
         ".elementor .pes-article mark{padding:2px 6px;color:#111;background:var(--pes-gold);font-weight:600}",
         ".elementor .pes-article h2:first-child{margin-top:0}",
         ".elementor .pes-post-html{display:none}",
+        # Standalone (post editor, or no Single Post template): its own dark grid page and padding
+        ".elementor .elementor-section.pes-post-content{background-color:var(--pes-bg);"
+        "background-image:linear-gradient(var(--pes-bg-grid) 1px,transparent 1px),"
+        "linear-gradient(90deg,var(--pes-bg-grid) 1px,transparent 1px);background-size:96px 96px;"
+        "padding:70px 24px 90px}",
+        # Colour lock: Elementor's Global Colours can't grey out or recolour the article
+        ".elementor .pes-post-content .pes-article,.elementor .pes-post-content .pes-article p,"
+        ".elementor .pes-post-content .pes-article li{color:var(--pes-text)!important}",
+        ".elementor .pes-post-content .pes-article>.elementor-widget-container>p:first-child,"
+        ".elementor .pes-post-content .pes-article h2,.elementor .pes-post-content .pes-article h3,"
+        ".elementor .pes-post-content .pes-article strong{color:var(--pes-white)!important}",
+        ".elementor .pes-post-content .pes-article a{color:var(--pes-amber)!important}",
+        ".elementor .pes-post-content .pes-article a:hover{color:var(--pes-orange)!important}",
+        ".elementor .pes-post-content .pes-article mark{color:#111!important}",
+        # Inside the PES Single Post template the page is already dark: no extra box or padding
+        ".elementor .pes-article-col .elementor-section.pes-post-content{background:none;padding:0}",
         "@media (max-width:767px){.elementor .pes-article{font-size:17px}.elementor .pes-article h2{font-size:27px}}",
     ]
-    return "<style>" + vars_ + "\n".join(rules + extra) + "</style>"
+    font = re.search(r"@import url\([^)]*\);?", css)
+    font = (font.group(0).rstrip(";") + ";\n") if font else ""
+    return "<style>" + font + vars_ + "\n".join(rules + extra) + "</style>"
 
 
 def article_widget(ids, html):
@@ -63,12 +81,13 @@ def main(src):
     widgets.append(button(ids, {"text": "Book An Appointment", "url": "/contact-us/#book-appointment"},
                           "pes-btn-solid"))
     content = [section(ids, [column(ids, 100, widgets, padding=box(0, 0, 0, 0))],
-                       "pes-post-content", title="Post article", layout="full_width",
-                       gap="no", padding=box(0, 0, 0, 0))]
+                       "pes-post-content", title="Post article", gap="no",
+                       content_width=px(820))]
     title = "PES Post – " + meta.get("h1", slug)
     out = DIST / "posts" / f"pes-post-{slug}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    data = template(title, "page", content, {"hide_title": ""})
+    data = template(title, "page", content, {"hide_title": "yes", "background_background": "classic",
+                                             "background_color": "#1B1A1A"})
     out.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
     print(out.relative_to(DIST.parent), f"{len(parts)} text blocks")
 

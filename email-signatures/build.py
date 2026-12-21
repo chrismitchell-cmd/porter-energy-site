@@ -70,7 +70,7 @@ def signature(p):
 <tr><td style="padding:24px 26px 22px 26px;">
 <table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;">
 <tr>
-<td width="170" valign="middle" style="width:170px;vertical-align:middle;">{a(SITE, f'<img src="{IMG}logo.png" width="170" height="50" alt="Porter Energy Systems" style="display:block;width:170px;height:auto;border:0;">')}</td>
+<td width="170" valign="middle" style="width:170px;vertical-align:middle;">{a(SITE, f'<img src="{IMG}logo-animated.gif" width="170" height="50" alt="Porter Energy Systems" style="display:block;width:170px;height:auto;border:0;">')}</td>
 <td width="22" style="width:22px;font-size:0;line-height:0;">&nbsp;</td>
 <td width="2" bgcolor="{AMBER}" style="width:2px;background-color:{AMBER};background-image:linear-gradient(180deg,{ORANGE},{AMBER} 50%,#F8DA72);font-size:0;line-height:0;">&nbsp;</td>
 <td width="22" style="width:22px;font-size:0;line-height:0;">&nbsp;</td>

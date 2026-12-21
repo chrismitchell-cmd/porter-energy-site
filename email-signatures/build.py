@@ -25,10 +25,11 @@ MAPS = "https://www.google.com/maps/search/?api=1&query=38A+North+Road+Deerfield
 
 PEOPLE = [
     {"slug": "stephanie-andrews", "first": "Stephanie", "last": "Andrews", "title": "Sales &amp; Marketing",
-     "cell": "(603) 937-0646", "email": "sales@porter-electrical.com"},
+     "cell": "(603) 937-0646", "email": "sales@porterenergysystems.com"},
     {"slug": "tara-glasgow", "first": "Tara", "last": "Glasgow", "title": "Operations Manager",
-     "email": "tara@porter-electrical.com"},
-    {"slug": "chris-porter", "first": "Chris", "last": "Porter", "title": "Owner / Master Electrician"},
+     "email": "tara@porterenergysystems.com"},
+    {"slug": "chris-porter", "first": "Chris", "last": "Porter", "title": "Owner / Master Electrician",
+     "email": "chris@porterenergysystems.com"},
 ]
 
 BG, AMBER, ORANGE, WHITE, MUTED = "#1B1A1A", "#EAA24E", "#DD7033", "#FFFFFF", "#BDBDBD"

@@ -401,8 +401,6 @@ html:has(.pes-jump) { scroll-behavior: smooth; }
   color: transparent !important;
   -webkit-text-fill-color: transparent;
 }
-.elementor .pes-hero-split .pes-h1 .elementor-heading-title { font-size: clamp(40px, 4.6vw, 62px); }
-.elementor .pes-hero-split .pes-hero-photo img { aspect-ratio: 4 / 4.4; object-fit: cover; }
 .elementor .pes-hero-link { margin-top: 18px; }
 .elementor .pes-hero-link .elementor-heading-title { font: 500 15px/1.5 var(--pes-font-body); color: var(--pes-text) !important; }
 .elementor .pes-hero-link .elementor-heading-title a {
@@ -495,13 +493,13 @@ html:has(.pes-jump) { scroll-behavior: smooth; }
 .elementor .pes-peak { margin: 0; padding: 24px 24px 20px; background: #1f1d1d; border: 1px solid rgba(255, 255, 255, 0.08); }
 .elementor .pes-peak-title { text-align: center; font: 700 18px var(--pes-font-head); color: var(--pes-white); margin-bottom: 8px; }
 .elementor .pes-peak-svg { width: 100%; height: auto; display: block; }
-.elementor .pes-peak-svg text { fill: #a9a9ab; font: 12px var(--pes-font-body); }
+.elementor .pes-peak-svg text { fill: #c3c3c5; font: 13px var(--pes-font-body); }
 .elementor .pes-peak-svg .u { font-weight: 700; }
-.elementor .pes-peak-svg .g { stroke: rgba(255, 255, 255, 0.08); }
-.elementor .pes-peak-svg .orig { fill: none; stroke: url(#pkg); stroke-width: 3; }
-.elementor .pes-peak-svg .bat { fill: none; stroke: #6fd3a8; stroke-width: 3; }
-.elementor .pes-peak-svg .shave { fill: rgba(111, 211, 168, 0.22); }
-.elementor .pes-peak-svg .chg { fill: #6fd3a8; font-weight: 700; }
+.elementor .pes-peak-svg .g { stroke: rgba(255, 255, 255, 0.14); }
+.elementor .pes-peak-svg .orig { fill: none; stroke: #f0a85a; stroke-width: 3; stroke-linejoin: round; }
+.elementor .pes-peak-svg .bat { fill: none; stroke: #7fcfb0; stroke-width: 3; stroke-linejoin: round; }
+.elementor .pes-peak-svg .shave { fill: rgba(70, 120, 100, 0.6); }
+.elementor .pes-peak-svg .chg { fill: #7fcfb0; font: 700 14px var(--pes-font-head); }
 .elementor .pes-peak-svg .pk { fill: var(--pes-white); font: 700 13px var(--pes-font-head); }
 .elementor .pes-peak-legend { display: flex; justify-content: center; gap: 26px; font-size: 13px; color: var(--pes-text); margin-top: 6px; }
 .elementor .pes-peak-legend span::before {
@@ -512,8 +510,15 @@ html:has(.pes-jump) { scroll-behavior: smooth; }
   margin-right: 8px;
   vertical-align: middle;
 }
-.elementor .pes-peak-legend .o::before { background: var(--pes-gradient); }
-.elementor .pes-peak-legend .b::before { background: #6fd3a8; }
+.elementor .pes-peak-legend .o::before { background: #f0a85a; }
+.elementor .pes-peak-legend .b::before { background: #7fcfb0; }
+.elementor .pes-lead-stacked .pes-body p, .elementor .pes-lead-stacked .elementor-text-editor p {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.elementor .pes-lead-stacked .elementor-widget-button { margin-top: 14px; width: 100% !important; text-align: center !important; }
+.elementor .pes-lead-stacked .elementor-button-wrapper { text-align: center !important; display: flex; justify-content: center; }
 .elementor .pes-peak-result {
   margin: 14px 0 0;
   text-align: center;

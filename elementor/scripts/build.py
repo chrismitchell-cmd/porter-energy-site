@@ -1254,7 +1254,12 @@ def block_split(ids, b):
 
 
 def block_lead(ids, b):
-    """Statement – heading and paragraphs, a button on the right."""
+    """Statement – heading and paragraphs, a button on the right (or centred below with "stacked")."""
+    if b.get("stacked"):
+        body = head_widgets(ids, b, center=True) + buttons(ids, b, "center")
+        return section(ids, [column(ids, 100, body)], "pes-section pes-lead-section pes-lead-stacked",
+                       title=b.get("label", "Statement"),
+                       padding=box(90, 0, 80, 0), padding_mobile=box(60, 0, 50, 0))
     copy = head_widgets(ids, b, center=False)
     if b.get("list_title"):
         copy.append(heading(ids, b["list_title"], "p", "pes-list-title"))
@@ -1393,12 +1398,13 @@ def peak_svg():
     W, H, L, T, B, R = 560, 310, 44, 34, 262, 26
     x = lambda h: L + h / 24 * (W - L - R)
     y = lambda kw: B - kw / 200 * (B - T)
-    orig = [(0, 40), (3, 38), (6, 46), (8, 70), (10, 100), (12, 160), (13.5, 200), (15, 165), (17, 110),
-            (19, 70), (21, 52), (24, 45)]
-    bat = [(0, 40), (2, 40), (3, 58), (5.5, 62), (6.5, 50), (8, 70), (10, 100), (10.667, 120),
-           (16.64, 120), (17, 110), (19, 70), (21, 52), (24, 45)]
+    # traced from the client's chart: original demand peaks at 200 kW around noon; the battery
+    # charges overnight (~108 kW metered) and holds metered demand to 120 kW through the peak
+    orig = [(0, 55), (3, 55), (4.5, 60), (6, 70), (8, 90), (10, 130), (12, 200), (14, 175), (16.2, 120),
+            (18, 80), (20, 60), (22, 55), (24, 55)]
+    bat = [(0, 108), (6, 108), (8, 90), (10, 120), (16.2, 120), (18, 80), (20, 60), (22, 55), (24, 55)]
     path = lambda pts: " ".join(f"{'M' if i == 0 else 'L'}{x(h):.1f} {y(k):.1f}" for i, (h, k) in enumerate(pts))
-    clip = path([(10.667, 120), (12, 160), (13.5, 200), (15, 165), (16.64, 120)]) + " Z"
+    clip = path([(9.5, 120), (10, 130), (12, 200), (14, 175), (16.2, 120)]) + " Z"
     grid = "".join(f'<line x1="{L}" x2="{W - R}" y1="{y(k):.1f}" y2="{y(k):.1f}" class="g"/>'
                    f'<text x="{L - 8}" y="{y(k) + 4:.1f}" text-anchor="end">{k}</text>' for k in (0, 50, 100, 150, 200))
     xl = "".join(f'<text x="{x(h):.1f}" y="{B + 20}" text-anchor="middle">{t}</text>'
@@ -1409,10 +1415,8 @@ def peak_svg():
             f'<stop offset="1" stop-color="#f8da72"/></linearGradient></defs>{grid}{xl}'
             f'<text x="{L - 8}" y="{T - 18}" text-anchor="end" class="u">kW</text>'
             f'<path d="{clip}" class="shave"/>'
-            f'<path d="{path(orig)}" class="orig"/><path d="{path(bat)}" class="bat"/>'
-            f'<text x="{x(4.3):.1f}" y="{y(70):.1f}" class="chg">Charging</text>'
-            f'<text x="{x(13.5):.1f}" y="{y(200) - 8:.1f}" text-anchor="middle" class="pk">200 kW</text>'
-            f'<text x="{x(18.2):.1f}" y="{y(124):.1f}" class="pk">120 kW</text></svg>')
+            f'<path d="{path(bat)}" class="bat"/><path d="{path(orig)}" class="orig"/>'
+            f'<text x="{x(3):.1f}" y="{y(108) - 10:.1f}" text-anchor="middle" class="chg">Charging</text></svg>')
 
 
 def block_peak_chart(ids, b):

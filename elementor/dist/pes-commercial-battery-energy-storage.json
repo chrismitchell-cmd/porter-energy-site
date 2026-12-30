@@ -10,42 +10,44 @@
   },
   "content": [
     {
-      "id": "784ef95",
+      "id": "e7bb9f4",
       "elType": "section",
       "isInner": false,
       "settings": {
         "layout": "boxed",
-        "gap": "wider",
+        "gap": "default",
         "content_width": {
           "unit": "px",
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-hero pes-hero-split",
+        "css_classes": "pes-section pes-hero pes-hero-center",
         "_title": "Hero",
-        "structure": "20",
+        "height": "min-height",
+        "custom_height": {
+          "unit": "px",
+          "size": 620,
+          "sizes": []
+        },
+        "custom_height_mobile": {
+          "unit": "px",
+          "size": 560,
+          "sizes": []
+        },
         "column_position": "middle",
         "padding": {
           "unit": "px",
-          "top": "150",
+          "top": "80",
           "right": "0",
-          "bottom": "90",
-          "left": "0",
-          "isLinked": false
-        },
-        "padding_mobile": {
-          "unit": "px",
-          "top": "120",
-          "right": "0",
-          "bottom": "60",
+          "bottom": "80",
           "left": "0",
           "isLinked": false
         },
         "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.9)",
+        "background_overlay_color": "rgba(12,12,14,0.62)",
         "background_background": "classic",
         "background_image": {
-          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Modern-Factory-and-Battery-Energy-Storage.png",
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
           "id": "",
           "source": "library"
         },
@@ -54,13 +56,12 @@
       },
       "elements": [
         {
-          "id": "e7bb9f4",
+          "id": "f5a9f3b",
           "elType": "column",
           "isInner": false,
           "settings": {
-            "_column_size": 50,
-            "_inline_size": 55,
-            "content_position": "center"
+            "_column_size": 100,
+            "_inline_size": 100
           },
           "elements": [
             {
@@ -78,28 +79,16 @@
             {
               "id": "17ecad0",
               "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Reduce energy costs. Control your power.",
-                "header_size": "p",
-                "_css_classes": "pes-hero-tag"
-              },
-              "elements": []
-            },
-            {
-              "id": "283ae8a",
-              "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "editor": "<p>Advanced battery energy storage systems (BESS) for peak demand reduction, lower energy costs and critical power reliability.</p>",
+                "editor": "<p>Reduce energy costs. Control your power. Advanced battery energy storage systems (BESS) for peak demand reduction, lower energy costs and critical power reliability.</p>",
                 "_css_classes": "pes-lead"
               },
               "elements": []
             },
             {
-              "id": "f5a9f3b",
+              "id": "283ae8a",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -116,54 +105,23 @@
               "elements": []
             }
           ]
-        },
-        {
-          "id": "04b41f6",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 45,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "7589393",
-              "elType": "widget",
-              "widgetType": "image",
-              "isInner": false,
-              "settings": {
-                "image_size": "full",
-                "image": {
-                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
-                  "id": "",
-                  "alt": "Commercial battery energy storage cabinet protected by yellow bollards",
-                  "source": "library"
-                },
-                "_css_classes": "pes-frame pes-hero-photo"
-              },
-              "elements": []
-            }
-          ]
         }
       ]
     },
     {
-      "id": "2694021",
+      "id": "9c3eb87",
       "elType": "section",
       "isInner": false,
       "settings": {
         "layout": "boxed",
-        "gap": "wider",
+        "gap": "default",
         "content_width": {
           "unit": "px",
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-lead-section",
+        "css_classes": "pes-section pes-lead-section pes-lead-stacked",
         "_title": "Take control of your energy costs",
-        "structure": "20",
-        "column_position": "middle",
         "padding": {
           "unit": "px",
           "top": "90",
@@ -183,64 +141,50 @@
       },
       "elements": [
         {
-          "id": "7eea485",
+          "id": "a1cf983",
           "elType": "column",
           "isInner": false,
           "settings": {
-            "_column_size": 50,
-            "_inline_size": 72,
-            "content_position": "center"
+            "_column_size": 100,
+            "_inline_size": 100
           },
           "elements": [
             {
-              "id": "03a3ea3",
+              "id": "7589393",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
                 "title": "Take Control <span class=\"pes-accent\">Of Your Energy Costs</span>",
                 "header_size": "h2",
-                "_css_classes": "pes-h2"
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
               "elements": []
             },
             {
-              "id": "a1cf983",
+              "id": "04b41f6",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
                 "editor": "<p>Battery storage does more than provide backup power. It can help businesses manage when they buy electricity, reduce demand-related costs and protect critical operations.</p>",
-                "_css_classes": "pes-body"
+                "_css_classes": "pes-lead pes-center"
               },
               "elements": []
             },
             {
-              "id": "9c3eb87",
+              "id": "784ef95",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
                 "editor": "<p>We tailor storage to facility loads, utility rates and operating needs for commercial, industrial, institutional and municipal facilities throughout New England.</p>",
-                "_css_classes": "pes-body"
+                "_css_classes": "pes-lead pes-center"
               },
               "elements": []
-            }
-          ]
-        },
-        {
-          "id": "d0d99e7",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 28,
-            "css_classes": "pes-lead-side",
-            "content_position": "center"
-          },
-          "elements": [
+            },
             {
-              "id": "b4f8395",
+              "id": "03a3ea3",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -252,7 +196,7 @@
                   "nofollow": "",
                   "custom_attributes": ""
                 },
-                "_css_classes": "pes-btn pes-btn-more pes-align-right"
+                "_css_classes": "pes-btn pes-btn-more"
               },
               "elements": []
             }
@@ -261,7 +205,7 @@
       ]
     },
     {
-      "id": "fd3d48a",
+      "id": "557d6c6",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -295,7 +239,7 @@
       },
       "elements": [
         {
-          "id": "5ebe79d",
+          "id": "faa2891",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -305,7 +249,7 @@
           },
           "elements": [
             {
-              "id": "4722775",
+              "id": "7eea485",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -317,7 +261,7 @@
               "elements": []
             },
             {
-              "id": "faa2891",
+              "id": "b4f8395",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -329,7 +273,7 @@
               "elements": []
             },
             {
-              "id": "7bd101e",
+              "id": "d0d99e7",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -341,7 +285,7 @@
               "elements": []
             },
             {
-              "id": "72005de",
+              "id": "2694021",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -352,7 +296,7 @@
               "elements": []
             },
             {
-              "id": "557d6c6",
+              "id": "4722775",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -365,7 +309,7 @@
           ]
         },
         {
-          "id": "11e1384",
+          "id": "72005de",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -375,12 +319,12 @@
           },
           "elements": [
             {
-              "id": "3719bc2",
+              "id": "7bd101e",
               "elType": "widget",
               "widgetType": "html",
               "isInner": false,
               "settings": {
-                "html": "<figure class=\"pes-peak\"><figcaption class=\"pes-peak-title\">Illustrative peak shaving</figcaption><svg class=\"pes-peak-svg\" viewBox=\"0 0 560 310\" role=\"img\" aria-label=\"Illustrative peak shaving: original demand peaks at 200 kW; with a battery, metered demand is held to 120 kW\"><defs><linearGradient id=\"pkg\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#dd7033\"/><stop offset=\"1\" stop-color=\"#f8da72\"/></linearGradient></defs><line x1=\"44\" x2=\"534\" y1=\"262.0\" y2=\"262.0\" class=\"g\"/><text x=\"36\" y=\"266.0\" text-anchor=\"end\">0</text><line x1=\"44\" x2=\"534\" y1=\"205.0\" y2=\"205.0\" class=\"g\"/><text x=\"36\" y=\"209.0\" text-anchor=\"end\">50</text><line x1=\"44\" x2=\"534\" y1=\"148.0\" y2=\"148.0\" class=\"g\"/><text x=\"36\" y=\"152.0\" text-anchor=\"end\">100</text><line x1=\"44\" x2=\"534\" y1=\"91.0\" y2=\"91.0\" class=\"g\"/><text x=\"36\" y=\"95.0\" text-anchor=\"end\">150</text><line x1=\"44\" x2=\"534\" y1=\"34.0\" y2=\"34.0\" class=\"g\"/><text x=\"36\" y=\"38.0\" text-anchor=\"end\">200</text><text x=\"44.0\" y=\"282\" text-anchor=\"middle\">12 AM</text><text x=\"166.5\" y=\"282\" text-anchor=\"middle\">6 AM</text><text x=\"289.0\" y=\"282\" text-anchor=\"middle\">12 PM</text><text x=\"411.5\" y=\"282\" text-anchor=\"middle\">6 PM</text><text x=\"534.0\" y=\"282\" text-anchor=\"middle\">12 AM</text><text x=\"36\" y=\"16\" text-anchor=\"end\" class=\"u\">kW</text><path d=\"M261.8 125.2 L289.0 79.6 L319.6 34.0 L350.2 73.9 L383.7 125.2 Z\" class=\"shave\"/><path d=\"M44.0 216.4 L105.2 218.7 L166.5 209.6 L207.3 182.2 L248.2 148.0 L289.0 79.6 L319.6 34.0 L350.2 73.9 L391.1 136.6 L431.9 182.2 L472.8 202.7 L534.0 210.7\" class=\"orig\"/><path d=\"M44.0 216.4 L84.8 216.4 L105.2 195.9 L156.3 191.3 L176.7 205.0 L207.3 182.2 L248.2 148.0 L261.8 125.2 L383.7 125.2 L391.1 136.6 L431.9 182.2 L472.8 202.7 L534.0 210.7\" class=\"bat\"/><text x=\"131.8\" y=\"182.2\" class=\"chg\">Charging</text><text x=\"319.6\" y=\"26.0\" text-anchor=\"middle\" class=\"pk\">200 kW</text><text x=\"415.6\" y=\"120.6\" class=\"pk\">120 kW</text></svg><div class=\"pes-peak-legend\"><span class=\"o\">Original demand</span><span class=\"b\">Metered demand with battery</span></div><p class=\"pes-peak-result\">200 kW <span>to</span> 120 kW</p><p class=\"pes-peak-note\">40% illustrative peak reduction; not a savings guarantee.</p></figure>",
+                "html": "<figure class=\"pes-peak\"><figcaption class=\"pes-peak-title\">Illustrative peak shaving</figcaption><svg class=\"pes-peak-svg\" viewBox=\"0 0 560 310\" role=\"img\" aria-label=\"Illustrative peak shaving: original demand peaks at 200 kW; with a battery, metered demand is held to 120 kW\"><defs><linearGradient id=\"pkg\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#dd7033\"/><stop offset=\"1\" stop-color=\"#f8da72\"/></linearGradient></defs><line x1=\"44\" x2=\"534\" y1=\"262.0\" y2=\"262.0\" class=\"g\"/><text x=\"36\" y=\"266.0\" text-anchor=\"end\">0</text><line x1=\"44\" x2=\"534\" y1=\"205.0\" y2=\"205.0\" class=\"g\"/><text x=\"36\" y=\"209.0\" text-anchor=\"end\">50</text><line x1=\"44\" x2=\"534\" y1=\"148.0\" y2=\"148.0\" class=\"g\"/><text x=\"36\" y=\"152.0\" text-anchor=\"end\">100</text><line x1=\"44\" x2=\"534\" y1=\"91.0\" y2=\"91.0\" class=\"g\"/><text x=\"36\" y=\"95.0\" text-anchor=\"end\">150</text><line x1=\"44\" x2=\"534\" y1=\"34.0\" y2=\"34.0\" class=\"g\"/><text x=\"36\" y=\"38.0\" text-anchor=\"end\">200</text><text x=\"44.0\" y=\"282\" text-anchor=\"middle\">12 AM</text><text x=\"166.5\" y=\"282\" text-anchor=\"middle\">6 AM</text><text x=\"289.0\" y=\"282\" text-anchor=\"middle\">12 PM</text><text x=\"411.5\" y=\"282\" text-anchor=\"middle\">6 PM</text><text x=\"534.0\" y=\"282\" text-anchor=\"middle\">12 AM</text><text x=\"36\" y=\"16\" text-anchor=\"end\" class=\"u\">kW</text><path d=\"M238.0 125.2 L248.2 113.8 L289.0 34.0 L329.8 62.5 L374.7 125.2 Z\" class=\"shave\"/><path d=\"M44.0 138.9 L166.5 138.9 L207.3 159.4 L248.2 125.2 L374.7 125.2 L411.5 170.8 L452.3 193.6 L493.2 199.3 L534.0 199.3\" class=\"bat\"/><path d=\"M44.0 199.3 L105.2 199.3 L135.9 193.6 L166.5 182.2 L207.3 159.4 L248.2 113.8 L289.0 34.0 L329.8 62.5 L374.7 125.2 L411.5 170.8 L452.3 193.6 L493.2 199.3 L534.0 199.3\" class=\"orig\"/><text x=\"105.2\" y=\"128.9\" text-anchor=\"middle\" class=\"chg\">Charging</text></svg><div class=\"pes-peak-legend\"><span class=\"o\">Original demand</span><span class=\"b\">Metered demand with battery</span></div><p class=\"pes-peak-result\">200 kW <span>to</span> 120 kW</p><p class=\"pes-peak-note\">40% illustrative peak reduction; not a savings guarantee.</p></figure>",
                 "_css_classes": "pes-peak-widget"
               },
               "elements": []
@@ -390,7 +334,7 @@
       ]
     },
     {
-      "id": "6e72d70",
+      "id": "0b6c4ac",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -424,7 +368,7 @@
       },
       "elements": [
         {
-          "id": "29e42c8",
+          "id": "11e55a3",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -433,7 +377,7 @@
           },
           "elements": [
             {
-              "id": "11e55a3",
+              "id": "1182f55",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -445,7 +389,7 @@
               "elements": []
             },
             {
-              "id": "0b6c4ac",
+              "id": "822396d",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -456,7 +400,7 @@
               "elements": []
             },
             {
-              "id": "cdf0985",
+              "id": "37249b6",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -472,7 +416,7 @@
               },
               "elements": [
                 {
-                  "id": "fa69fcd",
+                  "id": "3719bc2",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -481,7 +425,7 @@
                   },
                   "elements": [
                     {
-                      "id": "5cebd8e",
+                      "id": "5ebe79d",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -503,7 +447,7 @@
                   ]
                 },
                 {
-                  "id": "ca540e4",
+                  "id": "fd3d48a",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -512,7 +456,7 @@
                   },
                   "elements": [
                     {
-                      "id": "9e69250",
+                      "id": "11e1384",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -534,7 +478,7 @@
                   ]
                 },
                 {
-                  "id": "40c566c",
+                  "id": "fa69fcd",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -543,7 +487,7 @@
                   },
                   "elements": [
                     {
-                      "id": "793feef",
+                      "id": "5cebd8e",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -567,7 +511,7 @@
               ]
             },
             {
-              "id": "fe6dc15",
+              "id": "e256460",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -583,7 +527,7 @@
               },
               "elements": [
                 {
-                  "id": "d9112fd",
+                  "id": "ca540e4",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -592,7 +536,7 @@
                   },
                   "elements": [
                     {
-                      "id": "d434591",
+                      "id": "9e69250",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -614,7 +558,7 @@
                   ]
                 },
                 {
-                  "id": "822396d",
+                  "id": "40c566c",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -623,7 +567,7 @@
                   },
                   "elements": [
                     {
-                      "id": "1182f55",
+                      "id": "793feef",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -651,7 +595,7 @@
                   ]
                 },
                 {
-                  "id": "e256460",
+                  "id": "d9112fd",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -660,7 +604,7 @@
                   },
                   "elements": [
                     {
-                      "id": "37249b6",
+                      "id": "d434591",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -688,7 +632,7 @@
       ]
     },
     {
-      "id": "56bc62b",
+      "id": "5273eea",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -722,7 +666,7 @@
       },
       "elements": [
         {
-          "id": "8e10037",
+          "id": "15acfa6",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -732,7 +676,7 @@
           },
           "elements": [
             {
-              "id": "90831e1",
+              "id": "0eebe93",
               "elType": "widget",
               "widgetType": "image",
               "isInner": false,
@@ -751,7 +695,7 @@
           ]
         },
         {
-          "id": "ca6c99f",
+          "id": "5f4d13c",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -761,7 +705,7 @@
           },
           "elements": [
             {
-              "id": "0eebe93",
+              "id": "cdf0985",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -773,7 +717,7 @@
               "elements": []
             },
             {
-              "id": "15acfa6",
+              "id": "fe6dc15",
               "elType": "widget",
               "widgetType": "icon-box",
               "isInner": false,
@@ -793,7 +737,7 @@
               "elements": []
             },
             {
-              "id": "5f4d13c",
+              "id": "29e42c8",
               "elType": "widget",
               "widgetType": "icon-box",
               "isInner": false,
@@ -813,7 +757,7 @@
               "elements": []
             },
             {
-              "id": "5273eea",
+              "id": "6e72d70",
               "elType": "widget",
               "widgetType": "icon-box",
               "isInner": false,
@@ -837,7 +781,7 @@
       ]
     },
     {
-      "id": "a4fe3c3",
+      "id": "b363d73",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -871,7 +815,7 @@
       },
       "elements": [
         {
-          "id": "718872e",
+          "id": "c852e8c",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -880,7 +824,7 @@
           },
           "elements": [
             {
-              "id": "0ef8fb0",
+              "id": "063b9c5",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -892,7 +836,7 @@
               "elements": []
             },
             {
-              "id": "77512a5",
+              "id": "ba29904",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -907,6 +851,45 @@
                 "structure": "30"
               },
               "elements": [
+                {
+                  "id": "56bc62b",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "ca6c99f",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "isInner": false,
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "_id": "90831e1",
+                            "text": "Manufacturing &amp; industrial",
+                            "selected_icon": {
+                              "value": "fas fa-check",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "8e10037",
+                            "text": "Schools &amp; universities",
+                            "selected_icon": {
+                              "value": "fas fa-check",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-chips"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
                 {
                   "id": "9ff0bf6",
                   "elType": "column",
@@ -925,7 +908,7 @@
                         "icon_list": [
                           {
                             "_id": "4a2c686",
-                            "text": "Manufacturing &amp; industrial",
+                            "text": "Warehousing &amp; distribution",
                             "selected_icon": {
                               "value": "fas fa-check",
                               "library": "fa-solid"
@@ -933,7 +916,7 @@
                           },
                           {
                             "_id": "471b9d6",
-                            "text": "Schools &amp; universities",
+                            "text": "Commercial property owners",
                             "selected_icon": {
                               "value": "fas fa-check",
                               "library": "fa-solid"
@@ -964,45 +947,6 @@
                         "icon_list": [
                           {
                             "_id": "0fbe3bc",
-                            "text": "Warehousing &amp; distribution",
-                            "selected_icon": {
-                              "value": "fas fa-check",
-                              "library": "fa-solid"
-                            }
-                          },
-                          {
-                            "_id": "4df743a",
-                            "text": "Commercial property owners",
-                            "selected_icon": {
-                              "value": "fas fa-check",
-                              "library": "fa-solid"
-                            }
-                          }
-                        ],
-                        "_css_classes": "pes-chips"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "b363d73",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 33.333
-                  },
-                  "elements": [
-                    {
-                      "id": "c852e8c",
-                      "elType": "widget",
-                      "widgetType": "icon-list",
-                      "isInner": false,
-                      "settings": {
-                        "icon_list": [
-                          {
-                            "_id": "063b9c5",
                             "text": "Municipal &amp; government",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1010,7 +954,7 @@
                             }
                           },
                           {
-                            "_id": "ba29904",
+                            "_id": "4df743a",
                             "text": "Energy-intensive businesses",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1031,7 +975,7 @@
       ]
     },
     {
-      "id": "dcb5a75",
+      "id": "1d3fb37",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1055,7 +999,7 @@
       },
       "elements": [
         {
-          "id": "ed1fa58",
+          "id": "0b9ccc7",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1064,7 +1008,7 @@
           },
           "elements": [
             {
-              "id": "53ada1a",
+              "id": "74a2538",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -1076,7 +1020,7 @@
               "elements": []
             },
             {
-              "id": "694a62c",
+              "id": "e5c510f",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -1087,7 +1031,7 @@
               "elements": []
             },
             {
-              "id": "1d3fb37",
+              "id": "c736470",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -1103,7 +1047,7 @@
               },
               "elements": [
                 {
-                  "id": "36b5a42",
+                  "id": "718872e",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1113,7 +1057,7 @@
                   },
                   "elements": [
                     {
-                      "id": "7870aff",
+                      "id": "0ef8fb0",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -1125,7 +1069,7 @@
                       "elements": []
                     },
                     {
-                      "id": "6f11128",
+                      "id": "77512a5",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -1147,7 +1091,7 @@
                   ]
                 },
                 {
-                  "id": "006eaa6",
+                  "id": "6f11128",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1157,7 +1101,7 @@
                   },
                   "elements": [
                     {
-                      "id": "d300655",
+                      "id": "a4fe3c3",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -1169,7 +1113,7 @@
                       "elements": []
                     },
                     {
-                      "id": "d5d7606",
+                      "id": "7870aff",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -1191,7 +1135,7 @@
                   ]
                 },
                 {
-                  "id": "c736470",
+                  "id": "d5d7606",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1201,7 +1145,7 @@
                   },
                   "elements": [
                     {
-                      "id": "bbc239c",
+                      "id": "36b5a42",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -1213,7 +1157,7 @@
                       "elements": []
                     },
                     {
-                      "id": "9cbc3ed",
+                      "id": "d300655",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -1235,7 +1179,7 @@
                   ]
                 },
                 {
-                  "id": "0b9ccc7",
+                  "id": "9cbc3ed",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1245,7 +1189,7 @@
                   },
                   "elements": [
                     {
-                      "id": "74a2538",
+                      "id": "006eaa6",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -1257,7 +1201,7 @@
                       "elements": []
                     },
                     {
-                      "id": "e5c510f",
+                      "id": "bbc239c",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -1285,7 +1229,7 @@
       ]
     },
     {
-      "id": "fa74d86",
+      "id": "c72ff28",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1319,7 +1263,7 @@
       },
       "elements": [
         {
-          "id": "80d10f8",
+          "id": "d6e67d1",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1328,7 +1272,7 @@
           },
           "elements": [
             {
-              "id": "d6e67d1",
+              "id": "b1e76de",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -1340,7 +1284,7 @@
               "elements": []
             },
             {
-              "id": "c72ff28",
+              "id": "a5ee135",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -1351,7 +1295,7 @@
               "elements": []
             },
             {
-              "id": "901e397",
+              "id": "45ea0b2",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -1367,7 +1311,7 @@
               },
               "elements": [
                 {
-                  "id": "467e1e0",
+                  "id": "4d06674",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1377,7 +1321,7 @@
                   },
                   "elements": [
                     {
-                      "id": "3572a7b",
+                      "id": "53ada1a",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -1397,14 +1341,14 @@
                       "elements": []
                     },
                     {
-                      "id": "617d2b1",
+                      "id": "14aae9e",
                       "elType": "widget",
                       "widgetType": "icon-list",
                       "isInner": false,
                       "settings": {
                         "icon_list": [
                           {
-                            "_id": "14aae9e",
+                            "_id": "694a62c",
                             "text": "12 months of utility bills",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1412,7 +1356,7 @@
                             }
                           },
                           {
-                            "_id": "4d06674",
+                            "_id": "ed1fa58",
                             "text": "15-minute interval usage data, if available",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1420,7 +1364,7 @@
                             }
                           },
                           {
-                            "_id": "421ed52",
+                            "_id": "dcb5a75",
                             "text": "Existing electrical / solar infrastructure",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1428,7 +1372,7 @@
                             }
                           },
                           {
-                            "_id": "6adcbfd",
+                            "_id": "3572a7b",
                             "text": "Backup goals and project requirements",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1443,7 +1387,7 @@
                   ]
                 },
                 {
-                  "id": "f620844",
+                  "id": "056cd53",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1453,7 +1397,7 @@
                   },
                   "elements": [
                     {
-                      "id": "93566c7",
+                      "id": "421ed52",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -1473,14 +1417,14 @@
                       "elements": []
                     },
                     {
-                      "id": "45ea0b2",
+                      "id": "15990b9",
                       "elType": "widget",
                       "widgetType": "icon-list",
                       "isInner": false,
                       "settings": {
                         "icon_list": [
                           {
-                            "_id": "15990b9",
+                            "_id": "6adcbfd",
                             "text": "Rate structures and demand-charge exposure",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1488,7 +1432,7 @@
                             }
                           },
                           {
-                            "_id": "056cd53",
+                            "_id": "617d2b1",
                             "text": "Peak demand reduction and sizing options",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1496,7 +1440,7 @@
                             }
                           },
                           {
-                            "_id": "b1e76de",
+                            "_id": "467e1e0",
                             "text": "Utility incentives and control strategies",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1504,7 +1448,7 @@
                             }
                           },
                           {
-                            "_id": "a5ee135",
+                            "_id": "93566c7",
                             "text": "Preliminary savings and financial feasibility",
                             "selected_icon": {
                               "value": "fas fa-check",
@@ -1521,7 +1465,7 @@
               ]
             },
             {
-              "id": "83db224",
+              "id": "f620844",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -1542,7 +1486,7 @@
       ]
     },
     {
-      "id": "5d087b3",
+      "id": "f5271ce",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1566,7 +1510,7 @@
       },
       "elements": [
         {
-          "id": "3322f66",
+          "id": "b11a25d",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1575,7 +1519,7 @@
           },
           "elements": [
             {
-              "id": "5ad293f",
+              "id": "901e397",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -1587,29 +1531,29 @@
               "elements": []
             },
             {
-              "id": "45f68a2",
+              "id": "793451c",
               "elType": "widget",
               "widgetType": "accordion",
               "isInner": false,
               "settings": {
                 "tabs": [
                   {
-                    "_id": "793451c",
+                    "_id": "83db224",
                     "tab_title": "Is solar required?",
                     "tab_content": "<p>No. A grid-connected battery can operate as a standalone demand-management system, subject to utility rules.</p>"
                   },
                   {
-                    "_id": "b11a25d",
+                    "_id": "80d10f8",
                     "tab_title": "How much can a battery save?",
                     "tab_content": "<p>Savings depend on the rate structure, interval load profile, battery sizing, controls and costs.</p>"
                   },
                   {
-                    "_id": "f5271ce",
+                    "_id": "fa74d86",
                     "tab_title": "Will a battery provide outage backup?",
                     "tab_content": "<p>Only if the system includes suitable backup / islanding equipment and controls for designated loads.</p>"
                   },
                   {
-                    "_id": "7b982a9",
+                    "_id": "5ad293f",
                     "tab_title": "What determines the right battery size?",
                     "tab_content": "<p>Peak power (kW), peak duration, usable energy (kWh), recharge opportunities and operating objectives.</p>"
                   }
@@ -1634,7 +1578,7 @@
       ]
     },
     {
-      "id": "01a8995",
+      "id": "5d087b3",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1658,7 +1602,7 @@
       },
       "elements": [
         {
-          "id": "f171c0d",
+          "id": "3322f66",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1667,7 +1611,7 @@
           },
           "elements": [
             {
-              "id": "162c033",
+              "id": "7b982a9",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -1679,7 +1623,7 @@
               "elements": []
             },
             {
-              "id": "a80b6aa",
+              "id": "45f68a2",
               "elType": "widget",
               "widgetType": "shortcode",
               "isInner": false,
@@ -1694,7 +1638,7 @@
       ]
     },
     {
-      "id": "a0a5d51",
+      "id": "c9aefbd",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1737,7 +1681,7 @@
       },
       "elements": [
         {
-          "id": "93a5192",
+          "id": "c3ea8aa",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1746,7 +1690,7 @@
           },
           "elements": [
             {
-              "id": "ad10ef7",
+              "id": "162c033",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -1758,7 +1702,7 @@
               "elements": []
             },
             {
-              "id": "c3ea8aa",
+              "id": "a80b6aa",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -1769,7 +1713,7 @@
               "elements": []
             },
             {
-              "id": "c9aefbd",
+              "id": "f171c0d",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -1788,7 +1732,7 @@
               "elements": []
             },
             {
-              "id": "5fb5867",
+              "id": "01a8995",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -1807,7 +1751,7 @@
               "elements": []
             },
             {
-              "id": "1c60b49",
+              "id": "ad10ef7",
               "elType": "widget",
               "widgetType": "html",
               "isInner": false,

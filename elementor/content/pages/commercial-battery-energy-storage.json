@@ -8,18 +8,18 @@
   },
   "blocks": [
     {
-      "type": "hero_split",
+      "type": "hero",
+      "align": "center",
       "title": "Commercial Battery",
       "accent": "Energy Storage",
-      "tagline": "Reduce energy costs. Control your power.",
-      "text": "Advanced battery energy storage systems (BESS) for peak demand reduction, lower energy costs and critical power reliability.",
+      "text": "Reduce energy costs. Control your power. Advanced battery energy storage systems (BESS) for peak demand reduction, lower energy costs and critical power reliability.",
       "button": {
         "text": "Request an Energy Assessment",
-        "url": "/contact-us/#book-appointment"
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid"
       },
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
-      "alt": "Commercial battery energy storage cabinet protected by yellow bollards",
-      "bg": "https://porterenergysystems.com/wp-content/uploads/2026/12/Modern-Factory-and-Battery-Energy-Storage.png"
+      "height": 620
     },
     {
       "type": "lead",
@@ -32,8 +32,10 @@
       ],
       "button": {
         "text": "More About Us",
-        "url": "/about-us/"
-      }
+        "url": "/about-us/",
+        "style": "pes-btn pes-btn-more"
+      },
+      "stacked": true
     },
     {
       "type": "peak_chart",

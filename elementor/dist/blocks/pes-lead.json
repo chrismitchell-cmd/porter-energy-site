@@ -5,21 +5,19 @@
   "page_settings": [],
   "content": [
     {
-      "id": "2fea9fc",
+      "id": "e668310",
       "elType": "section",
       "isInner": false,
       "settings": {
         "layout": "boxed",
-        "gap": "wider",
+        "gap": "default",
         "content_width": {
           "unit": "px",
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-lead-section",
+        "css_classes": "pes-section pes-lead-section pes-lead-stacked",
         "_title": "Take control of your energy costs",
-        "structure": "20",
-        "column_position": "middle",
         "padding": {
           "unit": "px",
           "top": "90",
@@ -39,13 +37,12 @@
       },
       "elements": [
         {
-          "id": "cb1bb43",
+          "id": "36a4118",
           "elType": "column",
           "isInner": false,
           "settings": {
-            "_column_size": 50,
-            "_inline_size": 72,
-            "content_position": "center"
+            "_column_size": 100,
+            "_inline_size": 100
           },
           "elements": [
             {
@@ -56,7 +53,7 @@
               "settings": {
                 "title": "Take Control <span class=\"pes-accent\">Of Your Energy Costs</span>",
                 "header_size": "h2",
-                "_css_classes": "pes-h2"
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
               "elements": []
             },
@@ -67,7 +64,7 @@
               "isInner": false,
               "settings": {
                 "editor": "<p>Battery storage does more than provide backup power. It can help businesses manage when they buy electricity, reduce demand-related costs and protect critical operations.</p>",
-                "_css_classes": "pes-body"
+                "_css_classes": "pes-lead pes-center"
               },
               "elements": []
             },
@@ -78,25 +75,12 @@
               "isInner": false,
               "settings": {
                 "editor": "<p>We tailor storage to facility loads, utility rates and operating needs for commercial, industrial, institutional and municipal facilities throughout New England.</p>",
-                "_css_classes": "pes-body"
+                "_css_classes": "pes-lead pes-center"
               },
               "elements": []
-            }
-          ]
-        },
-        {
-          "id": "e668310",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 28,
-            "css_classes": "pes-lead-side",
-            "content_position": "center"
-          },
-          "elements": [
+            },
             {
-              "id": "36a4118",
+              "id": "cb1bb43",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -108,7 +92,7 @@
                   "nofollow": "",
                   "custom_attributes": ""
                 },
-                "_css_classes": "pes-btn pes-btn-more pes-align-right"
+                "_css_classes": "pes-btn pes-btn-more"
               },
               "elements": []
             }

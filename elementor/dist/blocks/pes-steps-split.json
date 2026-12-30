@@ -1,0 +1,212 @@
+{
+  "version": "0.4",
+  "title": "PES – Steps Split",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "6f02aba",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature pes-feature-reverse",
+        "_title": "Steps + photo",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "042b9da",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "1df7a90",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/drone-resi.webp",
+                  "id": "",
+                  "alt": "Aerial view of a Porter residential solar installation",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame"
+              },
+              "elements": []
+            },
+            {
+              "id": "14d2937",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Electrical installation &amp; integration",
+                "header_size": "h3",
+                "_css_classes": "pes-h4 pes-accent-title pes-cap-title"
+              },
+              "elements": []
+            },
+            {
+              "id": "b90487c",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Licensed electrical professionals, from installation to monitoring and service.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "bd4fa38",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "css_classes": "pes-num-steps",
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "1973f5b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Your Project <span class=\"pes-accent\">From Start To Finish</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "e0e7837",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<span class=\"pes-num-steps-marker\"></span>",
+                "_css_classes": "pes-num-steps-start"
+              },
+              "elements": []
+            },
+            {
+              "id": "96be962",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-bolt",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Review your home",
+                "description_text": "Electric use, roof or site, existing equipment and backup needs.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-num-step"
+              },
+              "elements": []
+            },
+            {
+              "id": "f7110d9",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-bolt",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Design &amp; proposal",
+                "description_text": "System size, expected performance, project cost and options.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-num-step"
+              },
+              "elements": []
+            },
+            {
+              "id": "490508e",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-bolt",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Approvals &amp; installation",
+                "description_text": "Coordinate permitting, utility requirements and installation as scoped.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-num-step"
+              },
+              "elements": []
+            },
+            {
+              "id": "c882eee",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-bolt",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Inspection &amp; startup",
+                "description_text": "Commission the system, walk you through operation and arrange support.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-num-step"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

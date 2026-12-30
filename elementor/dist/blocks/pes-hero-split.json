@@ -1,0 +1,147 @@
+{
+  "version": "0.4",
+  "title": "PES – Hero Split",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "56645f9",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-hero pes-hero-split",
+        "_title": "Hero",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "150",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "120",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.9)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Modern-Factory-and-Battery-Energy-Storage.png",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "c67c72f",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "71f9674",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Commercial Battery <span class=\"pes-accent\">Energy Storage</span>",
+                "header_size": "h1",
+                "_css_classes": "pes-h1"
+              },
+              "elements": []
+            },
+            {
+              "id": "4304f74",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Reduce energy costs. Control your power.",
+                "header_size": "p",
+                "_css_classes": "pes-hero-tag"
+              },
+              "elements": []
+            },
+            {
+              "id": "bd83b07",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Advanced battery energy storage systems (BESS) for peak demand reduction, lower energy costs and critical power reliability.</p>",
+                "_css_classes": "pes-lead"
+              },
+              "elements": []
+            },
+            {
+              "id": "f1d9389",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request an Energy Assessment",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "3b3271a",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "3b603d9",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
+                  "id": "",
+                  "alt": "Commercial battery energy storage cabinet protected by yellow bollards",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-hero-photo"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

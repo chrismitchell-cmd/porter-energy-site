@@ -1,0 +1,143 @@
+{
+  "version": "0.4",
+  "title": "PES – Stats",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "3e79560",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-stats",
+        "_title": "Credibility strip",
+        "structure": "30",
+        "padding": {
+          "unit": "px",
+          "top": "34",
+          "right": "0",
+          "bottom": "34",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "be7bd8b",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 33.333,
+            "css_classes": "pes-stat"
+          },
+          "elements": [
+            {
+              "id": "6dbc943",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "20+",
+                "header_size": "p",
+                "_css_classes": "pes-stat-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "938e1df",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Years of Electrical Experience",
+                "header_size": "p",
+                "_css_classes": "pes-stat-label"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "42e5e97",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 33.333,
+            "css_classes": "pes-stat"
+          },
+          "elements": [
+            {
+              "id": "09f8bbc",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "10+",
+                "header_size": "p",
+                "_css_classes": "pes-stat-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "98b4ff2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Years in Renewable Energy",
+                "header_size": "p",
+                "_css_classes": "pes-stat-label"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "b7e811f",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 33.333,
+            "css_classes": "pes-stat"
+          },
+          "elements": [
+            {
+              "id": "bc7c897",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Multi-State",
+                "header_size": "p",
+                "_css_classes": "pes-stat-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "e98e6a9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Construction Capabilities",
+                "header_size": "p",
+                "_css_classes": "pes-stat-label"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

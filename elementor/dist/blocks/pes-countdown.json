@@ -1,0 +1,145 @@
+{
+  "version": "0.4",
+  "title": "PES – Countdown",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "b43460d",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-countdown-section",
+        "_title": "Tax credit countdown",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "5175d13",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "97475cb",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "The 2027 Solar <span class=\"pes-accent\">Tax Credit Window</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "ef3aac2",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-countdown-row",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "f19186e",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 34,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "970dddd",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<div class=\"pes-countdown\" data-deadline=\"2027-12-31\" data-label=\"Dec 31, 2027\" data-expired=\"The Dec 31, 2027 deadline has passed. Ask us about current incentive eligibility.\"><span class=\"pes-countdown-num\">366</span><span class=\"pes-countdown-label\">Days until Dec 31, 2027</span><span class=\"pes-countdown-asof\">As of Dec 30, 2026</span></div>\n<script>\n(function () {\n  function run() {\n    document.querySelectorAll('.pes-countdown:not([data-ready])').forEach(function (box) {\n      box.setAttribute('data-ready', '1');\n      var end = box.dataset.deadline.split('-').map(Number);            /* counted in Eastern Time */\n      var today = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/New_York'}).format(new Date());\n      var t = today.split('-').map(Number);\n      var days = Math.round((Date.UTC(end[0], end[1] - 1, end[2]) - Date.UTC(t[0], t[1] - 1, t[2])) / 864e5);\n      var num = box.querySelector('.pes-countdown-num'), lab = box.querySelector('.pes-countdown-label');\n      var asof = box.querySelector('.pes-countdown-asof');\n      asof.textContent = 'As of ' + new Date(Date.UTC(t[0], t[1] - 1, t[2], 12)).toLocaleDateString('en-US',\n        {month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'});\n      if (days > 0) { num.textContent = days; lab.textContent = (days === 1 ? 'Day' : 'Days') + ' until ' + box.dataset.label; }\n      else if (days === 0) { num.textContent = 'Today'; lab.textContent = 'Deadline today'; }\n      else { box.classList.add('is-past'); num.textContent = ''; lab.textContent = box.dataset.expired; asof.textContent = ''; }\n    });\n  }\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();\n  window.addEventListener('elementor/frontend/init', run);\n})();\n</script>",
+                        "_css_classes": "pes-countdown-widget"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "1cb7543",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 66,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "d576fe7",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Potential 30% Federal Tax Credit",
+                        "header_size": "h3",
+                        "_css_classes": "pes-h4 pes-accent-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "382e1d9",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Eligible projects may qualify for a Section 48E credit of 30% of qualified investment. Applicable solar projects beginning construction after July 4, 2026 must be placed in service by this deadline.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "13cd4f2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Start planning now. Confirm eligibility with your tax advisor.",
+                        "header_size": "p",
+                        "_css_classes": "pes-countdown-note"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "version": "0.4",
+  "title": "PES – Split",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "1cbf988",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature pes-feature-reverse",
+        "_title": "Split – Storage Built Around",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "feb7796",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "69d4ffb",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-sol-ark-battery-rack.webp",
+                  "id": "",
+                  "alt": "Rack of Sol-Ark commercial battery modules",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-frame-blue pes-split-photo"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "76c40cf",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "a667586",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Storage Built Around <span class=\"pes-accent\">Your Facility</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "4cbceb7",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-car-battery",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Standalone Battery Storage",
+                "description_text": "Grid-charged storage for demand management. Solar is not required.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-why-row"
+              },
+              "elements": []
+            },
+            {
+              "id": "4026ac8",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-solar-panel",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Solar + Battery Storage",
+                "description_text": "Store solar energy for later use and coordinate it with facility demand.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-why-row"
+              },
+              "elements": []
+            },
+            {
+              "id": "71f4648",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-project-diagram",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Microgrids &amp; Critical Power",
+                "description_text": "Integrate storage with generation and controls for designated outage backup when appropriately designed.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-why-row"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

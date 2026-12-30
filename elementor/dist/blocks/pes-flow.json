@@ -1,0 +1,165 @@
+{
+  "version": "0.4",
+  "title": "PES – Flow",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "369e76e",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-flow-section",
+        "_title": "How it works – diagram",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "6322486",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "1ac7133",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Battery Backup <span class=\"pes-accent\">Made Simple</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "b90a105",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>A battery stores electricity so you can use it later. During an outage, compatible backup equipment isolates your home from the utility and powers the loads your system is designed to support.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "7c946e3",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<div class=\"pes-flow\"><div class=\"pes-flow-box\"><i class=\"fas fa-solar-panel\" aria-hidden=\"true\"></i><strong>Solar or Grid</strong><span>Charges the battery</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><i class=\"fas fa-car-battery\" aria-hidden=\"true\"></i><strong>Battery Storage</strong><span>Stores electricity</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><i class=\"fas fa-home\" aria-hidden=\"true\"></i><strong>Your Home</strong><span>Powers selected loads</span></div></div>",
+                "_css_classes": "pes-flow-widget"
+              },
+              "elements": []
+            },
+            {
+              "id": "76dfedf",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-flow-qa",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "bc6373f",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "0696d52",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "What can it run?",
+                        "header_size": "h3",
+                        "_css_classes": "pes-h4 pes-accent-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b7d4f34",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Refrigerators, lighting, Wi-Fi and other selected loads. Larger systems can support more, subject to electrical capacity and power requirements.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "58a0ea7",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "d996a68",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "How long will it last?",
+                        "header_size": "h3",
+                        "_css_classes": "pes-h4 pes-accent-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "73e1029",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Runtime depends on how much energy is stored, how much you use and whether the system can recharge. We size backup for your priorities.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

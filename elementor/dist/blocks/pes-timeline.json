@@ -1,0 +1,157 @@
+{
+  "version": "0.4",
+  "title": "PES – Timeline",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "b044e3b",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-timeline-section",
+        "_title": "Project timeline",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "3484f25",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "6231a92",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Your Commercial Solar <span class=\"pes-accent\">Project Timeline</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "e6ee272",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-tl-top",
+                "structure": "20",
+                "column_position": "middle"
+              },
+              "elements": [
+                {
+                  "id": "37391d1",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 36,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "f0a1a94",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "7-12 Months",
+                        "header_size": "p",
+                        "_css_classes": "pes-tl-range"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "86b0a34",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 64,
+                    "content_position": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "029727b",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Planning allowance for full projects from site review to utility permission to operate (PTO). Installation-only timelines are project-specific.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fd78fd0",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<div class=\"pes-timeline\"><div class=\"pes-tl-head\"><span>Illustrative Schedule</span><span>Months From Project Start</span></div><div class=\"pes-tl-axis\"><span class=\"pes-tl-spacer\"></span><span class=\"pes-tl-ticks\"><span style=\"left:0.000%\">0</span><span style=\"left:16.667%\">2</span><span style=\"left:33.333%\">4</span><span style=\"left:50.000%\">6</span><span style=\"left:66.667%\">8</span><span style=\"left:83.333%\">10</span><span style=\"left:100.000%\">12</span></span></div><ol class=\"pes-tl-rows\"><li class=\"pes-tl-row\"><span class=\"pes-tl-n\">1</span><span class=\"pes-tl-name\">Site + economic review</span><span class=\"pes-tl-dur\">2-4 weeks</span><span class=\"pes-tl-track\"><span class=\"pes-tl-bar\" style=\"left:0.000%;width:5.833%\"></span></span></li><li class=\"pes-tl-row\"><span class=\"pes-tl-n\">2</span><span class=\"pes-tl-name\">Engineering + permits</span><span class=\"pes-tl-dur\">1-3 months</span><span class=\"pes-tl-track\"><span class=\"pes-tl-bar\" style=\"left:5.833%;width:15.833%\"></span></span></li><li class=\"pes-tl-row is-long\"><span class=\"pes-tl-n\">3</span><span class=\"pes-tl-name\">Utility interconnection</span><span class=\"pes-tl-dur\">3-6+ months</span><span class=\"pes-tl-track\"><span class=\"pes-tl-bar\" style=\"left:18.333%;width:48.333%\"></span></span></li><li class=\"pes-tl-row\"><span class=\"pes-tl-n\">4</span><span class=\"pes-tl-name\">Equipment + scheduling</span><span class=\"pes-tl-dur\">4-6 weeks</span><span class=\"pes-tl-track\"><span class=\"pes-tl-bar\" style=\"left:54.167%;width:10.833%\"></span></span></li><li class=\"pes-tl-row is-long\"><span class=\"pes-tl-n\">5</span><span class=\"pes-tl-name\">Rooftop construction</span><span class=\"pes-tl-dur\">1-2 months</span><span class=\"pes-tl-track\"><span class=\"pes-tl-bar\" style=\"left:65.000%;width:12.500%\"></span></span></li><li class=\"pes-tl-row\"><span class=\"pes-tl-n\">6</span><span class=\"pes-tl-name\">Inspection + utility PTO</span><span class=\"pes-tl-dur\">2-6 weeks</span><span class=\"pes-tl-track\"><span class=\"pes-tl-bar\" style=\"left:77.500%;width:7.500%\"></span></span></li></ol><div class=\"pes-tl-axis pes-tl-end\"><span class=\"pes-tl-spacer\"></span><span class=\"pes-tl-ticks\"><span style=\"left:85.000%\" class=\"pes-tl-pto\">PTO</span></span></div></div>",
+                "_css_classes": "pes-timeline-widget"
+              },
+              "elements": []
+            },
+            {
+              "id": "89f9e85",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Utility review, structural conditions and equipment lead times drive the schedule. Phases may overlap; dates are estimates, not commitments.</p>",
+                "_css_classes": "pes-tl-note"
+              },
+              "elements": []
+            },
+            {
+              "id": "f7e3e83",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "After PTO: monitoring and ongoing service are available.",
+                "header_size": "p",
+                "_css_classes": "pes-tl-after"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

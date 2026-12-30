@@ -1,6 +1,6 @@
 {
   "version": "0.4",
-  "title": "PES – Commercial Battery Energy Storage",
+  "title": "PES – Commercial Battery Energy Storage & Microgrids",
   "type": "page",
   "page_settings": {
     "template": "elementor_header_footer",
@@ -10,102 +10,7 @@
   },
   "content": [
     {
-      "id": "e7bb9f4",
-      "elType": "section",
-      "isInner": false,
-      "settings": {
-        "layout": "boxed",
-        "gap": "default",
-        "content_width": {
-          "unit": "px",
-          "size": 1140,
-          "sizes": []
-        },
-        "css_classes": "pes-section pes-hero pes-hero-center",
-        "_title": "Hero",
-        "height": "min-height",
-        "custom_height": {
-          "unit": "px",
-          "size": 680,
-          "sizes": []
-        },
-        "custom_height_mobile": {
-          "unit": "px",
-          "size": 560,
-          "sizes": []
-        },
-        "column_position": "middle",
-        "padding": {
-          "unit": "px",
-          "top": "80",
-          "right": "0",
-          "bottom": "80",
-          "left": "0",
-          "isLinked": false
-        },
-        "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(12,12,14,0.62)",
-        "background_background": "video",
-        "background_video_link": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4",
-        "background_play_on_mobile": "yes"
-      },
-      "elements": [
-        {
-          "id": "f5a9f3b",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 100,
-            "_inline_size": 100
-          },
-          "elements": [
-            {
-              "id": "06a59e1",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Store More Power. Take Back More Control.",
-                "header_size": "h1",
-                "_css_classes": "pes-h1"
-              },
-              "elements": []
-            },
-            {
-              "id": "17ecad0",
-              "elType": "widget",
-              "widgetType": "text-editor",
-              "isInner": false,
-              "settings": {
-                "editor": "<p>Manage peak demand, make better use of onsite generation, and explore backup capabilities designed around your operations.</p>",
-                "_css_classes": "pes-lead"
-              },
-              "elements": []
-            },
-            {
-              "id": "283ae8a",
-              "elType": "widget",
-              "widgetType": "button",
-              "isInner": false,
-              "settings": {
-                "text": "Explore Battery Storage",
-                "align": "center",
-                "link": {
-                  "url": "/contact-us/#book-appointment",
-                  "is_external": "",
-                  "nofollow": "",
-                  "custom_attributes": ""
-                },
-                "_css_classes": "pes-btn-solid pes-align-center"
-              },
-              "elements": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5ebe79d",
+      "id": "784ef95",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -116,30 +21,40 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-feature",
-        "_title": "Intro – What is it",
+        "css_classes": "pes-section pes-hero pes-hero-split",
+        "_title": "Hero",
         "structure": "20",
         "column_position": "middle",
         "padding": {
           "unit": "px",
-          "top": "110",
+          "top": "150",
           "right": "0",
-          "bottom": "110",
+          "bottom": "90",
           "left": "0",
           "isLinked": false
         },
         "padding_mobile": {
           "unit": "px",
-          "top": "70",
+          "top": "120",
           "right": "0",
-          "bottom": "70",
+          "bottom": "60",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.9)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Modern-Factory-and-Battery-Energy-Storage.png",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
-          "id": "faa2891",
+          "id": "e7bb9f4",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -149,447 +64,47 @@
           },
           "elements": [
             {
-              "id": "b4f8395",
+              "id": "06a59e1",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Commercial Battery Energy Storage",
+                "title": "Commercial Battery <span class=\"pes-accent\">Energy Storage</span>",
+                "header_size": "h1",
+                "_css_classes": "pes-h1"
+              },
+              "elements": []
+            },
+            {
+              "id": "17ecad0",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Reduce energy costs. Control your power.",
                 "header_size": "p",
-                "_css_classes": "pes-eyebrow"
+                "_css_classes": "pes-hero-tag"
               },
               "elements": []
             },
             {
-              "id": "d0d99e7",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "What Is Commercial <span class=\"pes-accent\">Battery Energy Storage</span>",
-                "header_size": "h2",
-                "_css_classes": "pes-h2"
-              },
-              "elements": []
-            },
-            {
-              "id": "2694021",
+              "id": "283ae8a",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "editor": "<p>Commercial Battery Energy Storage brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.</p>",
-                "_css_classes": "pes-body"
+                "editor": "<p>Advanced battery energy storage systems (BESS) for peak demand reduction, lower energy costs and critical power reliability.</p>",
+                "_css_classes": "pes-lead"
               },
               "elements": []
             },
             {
-              "id": "4722775",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Common Misconceptions of Commercial Battery Energy Storage",
-                "header_size": "h3",
-                "_css_classes": "pes-h4 pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "7eea485",
-              "elType": "section",
-              "isInner": true,
-              "settings": {
-                "layout": "boxed",
-                "gap": "default",
-                "content_width": {
-                  "unit": "px",
-                  "size": 1140,
-                  "sizes": []
-                },
-                "css_classes": "pes-points",
-                "structure": "20"
-              },
-              "elements": [
-                {
-                  "id": "784ef95",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 50
-                  },
-                  "elements": [
-                    {
-                      "id": "7589393",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Batteries are only for outages",
-                        "header_size": "h3",
-                        "_css_classes": "pes-h4 pes-accent-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "04b41f6",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>This isn’t true. Commercial storage can also support demand management and solar self-consumption, depending on tariffs and controls.</p>",
-                        "_css_classes": "pes-body"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "9c3eb87",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 50
-                  },
-                  "elements": [
-                    {
-                      "id": "03a3ea3",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Any battery provides whole-building backup",
-                        "header_size": "h3",
-                        "_css_classes": "pes-h4 pes-accent-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "a1cf983",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>This isn’t true. Backup capability depends on system design, transfer equipment, load priorities, and usable capacity.</p>",
-                        "_css_classes": "pes-body"
-                      },
-                      "elements": []
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "557d6c6",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 45,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "7bd101e",
-              "elType": "widget",
-              "widgetType": "image",
-              "isInner": false,
-              "settings": {
-                "image_size": "full",
-                "_css_classes": "pes-frame pes-frame-blue"
-              },
-              "elements": []
-            },
-            {
-              "id": "72005de",
+              "id": "f5a9f3b",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
               "settings": {
-                "text": "More About Us",
-                "align": "center",
-                "link": {
-                  "url": "/about/",
-                  "is_external": "",
-                  "nofollow": "",
-                  "custom_attributes": ""
-                },
-                "_css_classes": "pes-btn pes-align-center"
-              },
-              "elements": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fa69fcd",
-      "elType": "section",
-      "isInner": false,
-      "settings": {
-        "layout": "boxed",
-        "gap": "default",
-        "content_width": {
-          "unit": "px",
-          "size": 1140,
-          "sizes": []
-        },
-        "css_classes": "pes-section pes-band",
-        "_title": "Problem band – Why it matters",
-        "column_position": "middle",
-        "padding": {
-          "unit": "px",
-          "top": "110",
-          "right": "0",
-          "bottom": "110",
-          "left": "0",
-          "isLinked": false
-        },
-        "padding_mobile": {
-          "unit": "px",
-          "top": "80",
-          "right": "0",
-          "bottom": "80",
-          "left": "0",
-          "isLinked": false
-        },
-        "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.72)",
-        "background_background": "classic",
-        "background_image": {
-          "url": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-          "id": "",
-          "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover"
-      },
-      "elements": [
-        {
-          "id": "5cebd8e",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 100,
-            "_inline_size": 100
-          },
-          "elements": [
-            {
-              "id": "3719bc2",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Why Commercial Battery Energy Storage Matters",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "11e1384",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Peak demand can drive outsized costs, <span class=\"pes-accent\">while grid disruptions can expose operational vulnerabilities.</span>",
-                "header_size": "h2",
-                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "fd3d48a",
-              "elType": "widget",
-              "widgetType": "text-editor",
-              "isInner": false,
-              "settings": {
-                "editor": "<p>We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.</p>",
-                "_css_classes": "pes-lead pes-center"
-              },
-              "elements": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "29e42c8",
-      "elType": "section",
-      "isInner": false,
-      "settings": {
-        "layout": "boxed",
-        "gap": "wider",
-        "content_width": {
-          "unit": "px",
-          "size": 1140,
-          "sizes": []
-        },
-        "css_classes": "pes-section pes-feature pes-feature-reverse",
-        "_title": "Key benefits",
-        "structure": "20",
-        "column_position": "middle",
-        "padding": {
-          "unit": "px",
-          "top": "110",
-          "right": "0",
-          "bottom": "110",
-          "left": "0",
-          "isLinked": false
-        },
-        "padding_mobile": {
-          "unit": "px",
-          "top": "70",
-          "right": "0",
-          "bottom": "70",
-          "left": "0",
-          "isLinked": false
-        }
-      },
-      "elements": [
-        {
-          "id": "ca540e4",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 47,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "9e69250",
-              "elType": "widget",
-              "widgetType": "image",
-              "isInner": false,
-              "settings": {
-                "image_size": "full",
-                "_css_classes": "pes-frame"
-              },
-              "elements": []
-            }
-          ]
-        },
-        {
-          "id": "fe6dc15",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 53,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "793feef",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Key Benefits",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow"
-              },
-              "elements": []
-            },
-            {
-              "id": "40c566c",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Is This A Good Fit <span class=\"pes-accent\">For Your Facility</span>",
-                "header_size": "h2",
-                "_css_classes": "pes-h2"
-              },
-              "elements": []
-            },
-            {
-              "id": "d434591",
-              "elType": "widget",
-              "widgetType": "text-editor",
-              "isInner": false,
-              "settings": {
-                "editor": "<p>Every project is different. These are the outcomes worth evaluating when deciding whether commercial battery energy storage fits your needs:</p>",
-                "_css_classes": "pes-body"
-              },
-              "elements": []
-            },
-            {
-              "id": "d9112fd",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "How Commercial Battery Energy Storage Can Help You:",
-                "header_size": "h3",
-                "_css_classes": "pes-subhead"
-              },
-              "elements": []
-            },
-            {
-              "id": "0b6c4ac",
-              "elType": "widget",
-              "widgetType": "icon-list",
-              "isInner": false,
-              "settings": {
-                "icon_list": [
-                  {
-                    "_id": "1182f55",
-                    "text": "Manage demand peaks where tariffs allow",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  },
-                  {
-                    "_id": "822396d",
-                    "text": "Improve use of onsite solar generation",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  },
-                  {
-                    "_id": "37249b6",
-                    "text": "Explore backup for prioritized loads",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  },
-                  {
-                    "_id": "e256460",
-                    "text": "Add flexibility to energy operations",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  },
-                  {
-                    "_id": "11e55a3",
-                    "text": "Prepare for evolving grid and rate conditions",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  }
-                ],
-                "_css_classes": "pes-checklist"
-              },
-              "elements": []
-            },
-            {
-              "id": "cdf0985",
-              "elType": "widget",
-              "widgetType": "button",
-              "isInner": false,
-              "settings": {
-                "text": "Explore Battery Storage",
+                "text": "Request an Energy Assessment",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
@@ -601,11 +116,902 @@
               "elements": []
             }
           ]
+        },
+        {
+          "id": "04b41f6",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "7589393",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
+                  "id": "",
+                  "alt": "Commercial battery energy storage cabinet protected by yellow bollards",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-hero-photo"
+              },
+              "elements": []
+            }
+          ]
         }
       ]
     },
     {
-      "id": "063b9c5",
+      "id": "2694021",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-lead-section",
+        "_title": "Take control of your energy costs",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "7eea485",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 72,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "03a3ea3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Take Control <span class=\"pes-accent\">Of Your Energy Costs</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "a1cf983",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Battery storage does more than provide backup power. It can help businesses manage when they buy electricity, reduce demand-related costs and protect critical operations.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "9c3eb87",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>We tailor storage to facility loads, utility rates and operating needs for commercial, industrial, institutional and municipal facilities throughout New England.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "d0d99e7",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 28,
+            "css_classes": "pes-lead-side",
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "b4f8395",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "More About Us",
+                "link": {
+                  "url": "/about-us/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn pes-btn-more pes-align-right"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd3d48a",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature",
+        "_title": "Peak demand chart",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "5ebe79d",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "4722775",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Peak Demand <span class=\"pes-accent\">Drives Costs</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "faa2891",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Energy storage puts you in control",
+                "header_size": "p",
+                "_css_classes": "pes-hero-tag"
+              },
+              "elements": []
+            },
+            {
+              "id": "7bd101e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Understanding Demand Charges",
+                "header_size": "h3",
+                "_css_classes": "pes-subhead"
+              },
+              "elements": []
+            },
+            {
+              "id": "72005de",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Many commercial utility bills charge for electricity consumed (kWh) and the highest measured demand (kW). A brief spike can increase the monthly bill.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "557d6c6",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>A battery can discharge when demand spikes, reducing power drawn through the utility meter. Charging and dispatch must be managed around the tariff.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "11e1384",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "3719bc2",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<figure class=\"pes-peak\"><figcaption class=\"pes-peak-title\">Illustrative peak shaving</figcaption><svg class=\"pes-peak-svg\" viewBox=\"0 0 560 310\" role=\"img\" aria-label=\"Illustrative peak shaving: original demand peaks at 200 kW; with a battery, metered demand is held to 120 kW\"><defs><linearGradient id=\"pkg\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#dd7033\"/><stop offset=\"1\" stop-color=\"#f8da72\"/></linearGradient></defs><line x1=\"44\" x2=\"534\" y1=\"262.0\" y2=\"262.0\" class=\"g\"/><text x=\"36\" y=\"266.0\" text-anchor=\"end\">0</text><line x1=\"44\" x2=\"534\" y1=\"205.0\" y2=\"205.0\" class=\"g\"/><text x=\"36\" y=\"209.0\" text-anchor=\"end\">50</text><line x1=\"44\" x2=\"534\" y1=\"148.0\" y2=\"148.0\" class=\"g\"/><text x=\"36\" y=\"152.0\" text-anchor=\"end\">100</text><line x1=\"44\" x2=\"534\" y1=\"91.0\" y2=\"91.0\" class=\"g\"/><text x=\"36\" y=\"95.0\" text-anchor=\"end\">150</text><line x1=\"44\" x2=\"534\" y1=\"34.0\" y2=\"34.0\" class=\"g\"/><text x=\"36\" y=\"38.0\" text-anchor=\"end\">200</text><text x=\"44.0\" y=\"282\" text-anchor=\"middle\">12 AM</text><text x=\"166.5\" y=\"282\" text-anchor=\"middle\">6 AM</text><text x=\"289.0\" y=\"282\" text-anchor=\"middle\">12 PM</text><text x=\"411.5\" y=\"282\" text-anchor=\"middle\">6 PM</text><text x=\"534.0\" y=\"282\" text-anchor=\"middle\">12 AM</text><text x=\"36\" y=\"16\" text-anchor=\"end\" class=\"u\">kW</text><path d=\"M261.8 125.2 L289.0 79.6 L319.6 34.0 L350.2 73.9 L383.7 125.2 Z\" class=\"shave\"/><path d=\"M44.0 216.4 L105.2 218.7 L166.5 209.6 L207.3 182.2 L248.2 148.0 L289.0 79.6 L319.6 34.0 L350.2 73.9 L391.1 136.6 L431.9 182.2 L472.8 202.7 L534.0 210.7\" class=\"orig\"/><path d=\"M44.0 216.4 L84.8 216.4 L105.2 195.9 L156.3 191.3 L176.7 205.0 L207.3 182.2 L248.2 148.0 L261.8 125.2 L383.7 125.2 L391.1 136.6 L431.9 182.2 L472.8 202.7 L534.0 210.7\" class=\"bat\"/><text x=\"131.8\" y=\"182.2\" class=\"chg\">Charging</text><text x=\"319.6\" y=\"26.0\" text-anchor=\"middle\" class=\"pk\">200 kW</text><text x=\"415.6\" y=\"120.6\" class=\"pk\">120 kW</text></svg><div class=\"pes-peak-legend\"><span class=\"o\">Original demand</span><span class=\"b\">Metered demand with battery</span></div><p class=\"pes-peak-result\">200 kW <span>to</span> 120 kW</p><p class=\"pes-peak-note\">40% illustrative peak reduction; not a savings guarantee.</p></figure>",
+                "_css_classes": "pes-peak-widget"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6e72d70",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-info",
+        "_title": "Reduce costs – benefits",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "29e42c8",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "11e55a3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Reduce Costs. <span class=\"pes-accent\">Strengthen Resilience.</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "0b6c4ac",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Maximize the value of your energy infrastructure with systems designed around financial and operational goals.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "cdf0985",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "fa69fcd",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "5cebd8e",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-chart-line",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Peak Demand Shaving",
+                        "description_text": "Discharge stored energy during demand spikes to reduce billed peak demand where the tariff supports it.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "ca540e4",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "9e69250",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-hand-holding-usd",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Utility Incentives &amp; Demand Response",
+                        "description_text": "Evaluate available programs and participation requirements for additional value.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "40c566c",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "793feef",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-clock",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Energy Cost Optimization",
+                        "description_text": "Shift energy use to lower-cost periods where rates and storage economics make sense.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fe6dc15",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "d9112fd",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "d434591",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-shield-alt",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Critical Power &amp; Business Continuity",
+                        "description_text": "Support designated critical loads when backup capability and controls are engineered into the system.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "822396d",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "1182f55",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "/commercial-solar/",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-solar-panel",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Solar &amp; Microgrid Integration",
+                        "description_text": "Coordinate storage with new or existing solar, generators and other energy resources.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "e256460",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "37249b6",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-sliders-h",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Intelligent Energy Management",
+                        "description_text": "Monitor loads, automate battery dispatch and manage system performance with integrated controls.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56bc62b",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature pes-feature-reverse",
+        "_title": "Split – Storage Built Around",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "8e10037",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "90831e1",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-sol-ark-battery-rack.webp",
+                  "id": "",
+                  "alt": "Rack of Sol-Ark commercial battery modules",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-frame-blue pes-split-photo"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "ca6c99f",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "0eebe93",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Storage Built Around <span class=\"pes-accent\">Your Facility</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "15acfa6",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-car-battery",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Standalone Battery Storage",
+                "description_text": "Grid-charged storage for demand management. Solar is not required.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-why-row"
+              },
+              "elements": []
+            },
+            {
+              "id": "5f4d13c",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-solar-panel",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Solar + Battery Storage",
+                "description_text": "Store solar energy for later use and coordinate it with facility demand.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-why-row"
+              },
+              "elements": []
+            },
+            {
+              "id": "5273eea",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-project-diagram",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Microgrids &amp; Critical Power",
+                "description_text": "Integrate storage with generation and controls for designated outage backup when appropriately designed.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-why-row"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4fe3c3",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-industries",
+        "_title": "Industries we serve",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "718872e",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "0ef8fb0",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Industries <span class=\"pes-accent\">We Serve</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "77512a5",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-chip-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "9ff0bf6",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "2fb5dac",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "isInner": false,
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "_id": "4a2c686",
+                            "text": "Manufacturing &amp; industrial",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "471b9d6",
+                            "text": "Schools &amp; universities",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-chips"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "a5c58d4",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "de36071",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "isInner": false,
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "_id": "0fbe3bc",
+                            "text": "Warehousing &amp; distribution",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "4df743a",
+                            "text": "Commercial property owners",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-chips"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "b363d73",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "c852e8c",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "isInner": false,
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "_id": "063b9c5",
+                            "text": "Municipal &amp; government",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "ba29904",
+                            "text": "Energy-intensive businesses",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-chips"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dcb5a75",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -617,7 +1023,7 @@
           "sizes": []
         },
         "css_classes": "pes-section pes-process",
-        "_title": "Process – Doing business with us is easy",
+        "_title": "From concept to commissioning",
         "padding": {
           "unit": "px",
           "top": "80",
@@ -625,21 +1031,11 @@
           "bottom": "110",
           "left": "0",
           "isLinked": false
-        },
-        "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.4)",
-        "background_background": "classic",
-        "background_image": {
-          "url": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-          "id": "",
-          "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover"
+        }
       },
       "elements": [
         {
-          "id": "a5c58d4",
+          "id": "ed1fa58",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -648,31 +1044,30 @@
           },
           "elements": [
             {
-              "id": "0fbe3bc",
+              "id": "53ada1a",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Doing Business With Us Is Easy!",
+                "title": "<span>From Concept <span class=\"pes-accent\">To Commissioning</span></span>",
                 "header_size": "h2",
                 "_css_classes": "pes-title-circuit"
               },
               "elements": []
             },
             {
-              "id": "4df743a",
+              "id": "694a62c",
               "elType": "widget",
-              "widgetType": "heading",
+              "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "title": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
+                "editor": "<p>Comprehensive energy infrastructure delivery, from initial feasibility through long-term performance.</p>",
+                "_css_classes": "pes-lead pes-center"
               },
               "elements": []
             },
             {
-              "id": "9ff0bf6",
+              "id": "1d3fb37",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -688,7 +1083,7 @@
               },
               "elements": [
                 {
-                  "id": "15acfa6",
+                  "id": "36b5a42",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -698,7 +1093,7 @@
                   },
                   "elements": [
                     {
-                      "id": "6e72d70",
+                      "id": "7870aff",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -710,19 +1105,19 @@
                       "elements": []
                     },
                     {
-                      "id": "0eebe93",
+                      "id": "6f11128",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
                         "selected_icon": {
-                          "value": "fas fa-file-invoice-dollar",
+                          "value": "fas fa-search-dollar",
                           "library": "fa-solid"
                         },
                         "view": "default",
                         "position": "top",
-                        "title_text": "Connect",
-                        "description_text": "Tell us about the site, system, priorities, and desired timeline.",
+                        "title_text": "Assessment &amp; Feasibility",
+                        "description_text": "Evaluate utility rates, demand, electrical infrastructure and project economics.",
                         "title_size": "h3",
                         "content_vertical_alignment": "middle",
                         "_css_classes": "pes-step-card"
@@ -732,7 +1127,7 @@
                   ]
                 },
                 {
-                  "id": "90831e1",
+                  "id": "006eaa6",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -742,7 +1137,7 @@
                   },
                   "elements": [
                     {
-                      "id": "5f4d13c",
+                      "id": "d300655",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -754,19 +1149,19 @@
                       "elements": []
                     },
                     {
-                      "id": "5273eea",
+                      "id": "d5d7606",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
                         "selected_icon": {
-                          "value": "fas fa-solar-panel",
+                          "value": "fas fa-drafting-compass",
                           "library": "fa-solid"
                         },
                         "view": "default",
                         "position": "top",
-                        "title_text": "Assess",
-                        "description_text": "Review available site information, equipment, and technical requirements.",
+                        "title_text": "Engineering &amp; Design",
+                        "description_text": "Develop and coordinate design around loads, capacity, performance and project requirements.",
                         "title_size": "h3",
                         "content_vertical_alignment": "middle",
                         "_css_classes": "pes-step-card"
@@ -776,7 +1171,7 @@
                   ]
                 },
                 {
-                  "id": "56bc62b",
+                  "id": "c736470",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -786,7 +1181,7 @@
                   },
                   "elements": [
                     {
-                      "id": "8e10037",
+                      "id": "bbc239c",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -798,19 +1193,19 @@
                       "elements": []
                     },
                     {
-                      "id": "ca6c99f",
+                      "id": "9cbc3ed",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
                         "selected_icon": {
-                          "value": "far fa-handshake",
-                          "library": "fa-regular"
+                          "value": "fas fa-hard-hat",
+                          "library": "fa-solid"
                         },
                         "view": "default",
                         "position": "top",
-                        "title_text": "Plan & Execute",
-                        "description_text": "Define the appropriate scope and carry out approved work with qualified electrical professionals.",
+                        "title_text": "Construction &amp; Integration",
+                        "description_text": "Install electrical infrastructure, equipment and controls; coordinate utilities and inspections.",
                         "title_size": "h3",
                         "content_vertical_alignment": "middle",
                         "_css_classes": "pes-step-card"
@@ -820,7 +1215,7 @@
                   ]
                 },
                 {
-                  "id": "2fb5dac",
+                  "id": "0b9ccc7",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -830,7 +1225,7 @@
                   },
                   "elements": [
                     {
-                      "id": "4a2c686",
+                      "id": "74a2538",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -842,19 +1237,19 @@
                       "elements": []
                     },
                     {
-                      "id": "471b9d6",
+                      "id": "e5c510f",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
                         "selected_icon": {
-                          "value": "far fa-calendar-alt",
-                          "library": "fa-regular"
+                          "value": "fas fa-check-circle",
+                          "library": "fa-solid"
                         },
                         "view": "default",
                         "position": "top",
-                        "title_text": "Verify & Support",
-                        "description_text": "Review outcomes, document next steps, and discuss ongoing support when appropriate.",
+                        "title_text": "Commissioning &amp; Support",
+                        "description_text": "Verify system performance, configure monitoring and provide ongoing O&amp;M as scoped.",
                         "title_size": "h3",
                         "content_vertical_alignment": "middle",
                         "_css_classes": "pes-step-card"
@@ -864,452 +1259,233 @@
                   ]
                 }
               ]
-            },
-            {
-              "id": "de36071",
-              "elType": "widget",
-              "widgetType": "button",
-              "isInner": false,
-              "settings": {
-                "text": "Schedule a Project Consultation",
-                "align": "center",
-                "link": {
-                  "url": "/contact-us/#book-appointment",
-                  "is_external": "",
-                  "nofollow": "",
-                  "custom_attributes": ""
-                },
-                "_css_classes": "pes-btn-solid pes-align-center"
-              },
-              "elements": []
             }
           ]
         }
       ]
     },
     {
-      "id": "718872e",
+      "id": "fa74d86",
       "elType": "section",
       "isInner": false,
       "settings": {
         "layout": "boxed",
-        "gap": "wider",
+        "gap": "default",
         "content_width": {
           "unit": "px",
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-feature",
-        "_title": "Punch line + video",
-        "structure": "20",
-        "column_position": "middle",
+        "css_classes": "pes-section pes-lists-section",
+        "_title": "Start with an energy assessment",
         "padding": {
           "unit": "px",
-          "top": "110",
+          "top": "90",
           "right": "0",
-          "bottom": "110",
-          "left": "0",
-          "isLinked": false
-        },
-        "padding_mobile": {
-          "unit": "px",
-          "top": "70",
-          "right": "0",
-          "bottom": "70",
+          "bottom": "90",
           "left": "0",
           "isLinked": false
         }
       },
       "elements": [
         {
-          "id": "b363d73",
+          "id": "80d10f8",
           "elType": "column",
           "isInner": false,
           "settings": {
-            "_column_size": 50,
-            "_inline_size": 48,
-            "content_position": "center"
+            "_column_size": 100,
+            "_inline_size": 100
           },
           "elements": [
             {
-              "id": "ba29904",
+              "id": "d6e67d1",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Store More Power. <span class=\"pes-accent\">Take Back More Control.</span>",
+                "title": "Start With An <span class=\"pes-accent\">Energy Assessment</span>",
                 "header_size": "h2",
                 "_css_classes": "pes-h2"
               },
               "elements": []
             },
             {
-              "id": "c852e8c",
+              "id": "c72ff28",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "editor": "<p>Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches commercial battery energy storage with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.</p>",
+                "editor": "<p>We analyze tariffs, interval demand and facility operations before recommending battery power (kW), storage capacity (kWh) and project economics.</p>",
                 "_css_classes": "pes-body"
               },
               "elements": []
-            }
-          ]
-        },
-        {
-          "id": "77512a5",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 52,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "0ef8fb0",
-              "elType": "widget",
-              "widgetType": "video",
-              "isInner": false,
-              "settings": {
-                "video_type": "youtube",
-                "_css_classes": "pes-frame"
-              },
-              "elements": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "14aae9e",
-      "elType": "section",
-      "isInner": false,
-      "settings": {
-        "layout": "boxed",
-        "gap": "default",
-        "content_width": {
-          "unit": "px",
-          "size": 1140,
-          "sizes": []
-        },
-        "css_classes": "pes-section",
-        "_title": "Who it's for",
-        "padding": {
-          "unit": "px",
-          "top": "100",
-          "right": "0",
-          "bottom": "110",
-          "left": "0",
-          "isLinked": false
-        }
-      },
-      "elements": [
-        {
-          "id": "3572a7b",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 100,
-            "_inline_size": 100
-          },
-          "elements": [
-            {
-              "id": "ed1fa58",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Who We Serve",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
-              },
-              "elements": []
             },
             {
-              "id": "dcb5a75",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Built for the People Who Depend on Power",
-                "header_size": "h2",
-                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "694a62c",
+              "id": "901e397",
               "elType": "section",
               "isInner": true,
               "settings": {
                 "layout": "boxed",
-                "gap": "narrow",
+                "gap": "extended",
                 "content_width": {
                   "unit": "px",
                   "size": 1140,
                   "sizes": []
                 },
-                "css_classes": "pes-audience",
-                "structure": "50"
+                "css_classes": "pes-two-lists",
+                "structure": "20"
               },
               "elements": [
                 {
-                  "id": "6f11128",
+                  "id": "467e1e0",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
+                    "_inline_size": 50
                   },
                   "elements": [
                     {
-                      "id": "a4fe3c3",
+                      "id": "3572a7b",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Manufacturing plants",
+                        "title": "What You Provide",
                         "header_size": "h3",
-                        "_css_classes": "pes-card-title"
+                        "_css_classes": "pes-list-title"
                       },
                       "elements": []
                     },
                     {
-                      "id": "7870aff",
+                      "id": "617d2b1",
                       "elType": "widget",
-                      "widgetType": "text-editor",
+                      "widgetType": "icon-list",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of manufacturing plants.</p>",
-                        "_css_classes": "pes-card-text"
+                        "icon_list": [
+                          {
+                            "_id": "14aae9e",
+                            "text": "12 months of utility bills",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "4d06674",
+                            "text": "15-minute interval usage data, if available",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "421ed52",
+                            "text": "Existing electrical / solar infrastructure",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "6adcbfd",
+                            "text": "Backup goals and project requirements",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-checklist pes-diamonds"
                       },
                       "elements": []
                     }
                   ]
                 },
                 {
-                  "id": "d5d7606",
+                  "id": "f620844",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
+                    "_inline_size": 50
                   },
                   "elements": [
                     {
-                      "id": "36b5a42",
+                      "id": "93566c7",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Warehouses",
+                        "title": "What We Evaluate",
                         "header_size": "h3",
-                        "_css_classes": "pes-card-title"
+                        "_css_classes": "pes-list-title"
                       },
                       "elements": []
                     },
                     {
-                      "id": "d300655",
+                      "id": "45ea0b2",
                       "elType": "widget",
-                      "widgetType": "text-editor",
+                      "widgetType": "icon-list",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of warehouses.</p>",
-                        "_css_classes": "pes-card-text"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "9cbc3ed",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
-                  },
-                  "elements": [
-                    {
-                      "id": "006eaa6",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Large commercial buildings",
-                        "header_size": "h3",
-                        "_css_classes": "pes-card-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "bbc239c",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of large commercial buildings.</p>",
-                        "_css_classes": "pes-card-text"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "e5c510f",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
-                  },
-                  "elements": [
-                    {
-                      "id": "c736470",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Campuses",
-                        "header_size": "h3",
-                        "_css_classes": "pes-card-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "74a2538",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of campuses.</p>",
-                        "_css_classes": "pes-card-text"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "53ada1a",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
-                  },
-                  "elements": [
-                    {
-                      "id": "0b9ccc7",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Facilities with peak demand",
-                        "header_size": "h3",
-                        "_css_classes": "pes-card-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "1d3fb37",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of facilities with peak demand.</p>",
-                        "_css_classes": "pes-card-text"
+                        "icon_list": [
+                          {
+                            "_id": "15990b9",
+                            "text": "Rate structures and demand-charge exposure",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "056cd53",
+                            "text": "Peak demand reduction and sizing options",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "b1e76de",
+                            "text": "Utility incentives and control strategies",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "a5ee135",
+                            "text": "Preliminary savings and financial feasibility",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-checklist pes-diamonds"
                       },
                       "elements": []
                     }
                   ]
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "467e1e0",
-      "elType": "section",
-      "isInner": false,
-      "settings": {
-        "layout": "boxed",
-        "gap": "default",
-        "content_width": {
-          "unit": "px",
-          "size": 1140,
-          "sizes": []
-        },
-        "css_classes": "pes-section",
-        "_title": "Testimonials",
-        "padding": {
-          "unit": "px",
-          "top": "90",
-          "right": "0",
-          "bottom": "60",
-          "left": "0",
-          "isLinked": false
-        },
-        "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.7)",
-        "background_background": "classic",
-        "background_image": {
-          "url": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-          "id": "",
-          "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover"
-      },
-      "elements": [
-        {
-          "id": "617d2b1",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 100,
-            "_inline_size": 100
-          },
-          "elements": [
-            {
-              "id": "4d06674",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Hear From Our Customers",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
-              },
-              "elements": []
             },
             {
-              "id": "421ed52",
+              "id": "83db224",
               "elType": "widget",
-              "widgetType": "heading",
+              "widgetType": "button",
               "isInner": false,
               "settings": {
-                "title": "What Our Customers Say About Us",
-                "header_size": "h2",
-                "_css_classes": "pes-title-circuit"
-              },
-              "elements": []
-            },
-            {
-              "id": "6adcbfd",
-              "elType": "widget",
-              "widgetType": "shortcode",
-              "isInner": false,
-              "settings": {
-                "shortcode": "[trustindex no-registration=google]",
-                "_css_classes": "pes-reviews"
+                "text": "Request an Energy Assessment",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
               },
               "elements": []
             }
@@ -1318,7 +1494,7 @@
       ]
     },
     {
-      "id": "901e397",
+      "id": "5d087b3",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1342,7 +1518,7 @@
       },
       "elements": [
         {
-          "id": "c72ff28",
+          "id": "3322f66",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1351,60 +1527,43 @@
           },
           "elements": [
             {
-              "id": "93566c7",
+              "id": "5ad293f",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Frequently Asked Questions",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "15990b9",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "FAQs About Commercial Battery Energy Storage",
+                "title": "Commercial Storage <span class=\"pes-accent\">Questions</span>",
                 "header_size": "h2",
                 "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
               "elements": []
             },
             {
-              "id": "d6e67d1",
+              "id": "45f68a2",
               "elType": "widget",
               "widgetType": "accordion",
               "isInner": false,
               "settings": {
                 "tabs": [
                   {
-                    "_id": "056cd53",
-                    "tab_title": "What does commercial battery energy storage involve?",
-                    "tab_content": "<p>Manage peak demand, make better use of onsite generation, and explore backup capabilities designed around your operations.</p>"
+                    "_id": "793451c",
+                    "tab_title": "Is solar required?",
+                    "tab_content": "<p>No. A grid-connected battery can operate as a standalone demand-management system, subject to utility rules.</p>"
                   },
                   {
-                    "_id": "b1e76de",
-                    "tab_title": "Can this be designed for a larger facility?",
-                    "tab_content": "<p>Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements.</p>"
+                    "_id": "b11a25d",
+                    "tab_title": "How much can a battery save?",
+                    "tab_content": "<p>Savings depend on the rate structure, interval load profile, battery sizing, controls and costs.</p>"
                   },
                   {
-                    "_id": "a5ee135",
-                    "tab_title": "How do we know whether this is right for our property or project?",
-                    "tab_content": "<p>We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows.</p>"
+                    "_id": "f5271ce",
+                    "tab_title": "Will a battery provide outage backup?",
+                    "tab_content": "<p>Only if the system includes suitable backup / islanding equipment and controls for designated loads.</p>"
                   },
                   {
-                    "_id": "45ea0b2",
-                    "tab_title": "Can this work with existing equipment?",
-                    "tab_content": "<p>Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades.</p>"
-                  },
-                  {
-                    "_id": "f620844",
-                    "tab_title": "What affects project cost and schedule?",
-                    "tab_content": "<p>Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing.</p>"
+                    "_id": "7b982a9",
+                    "tab_title": "What determines the right battery size?",
+                    "tab_content": "<p>Peak power (kW), peak duration, usable energy (kWh), recharge opportunities and operating objectives.</p>"
                   }
                 ],
                 "selected_icon": {
@@ -1427,7 +1586,7 @@
       ]
     },
     {
-      "id": "793451c",
+      "id": "01a8995",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1438,76 +1597,175 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-cta",
-        "_title": "CTA – Schedule a consultation",
-        "structure": "20",
-        "column_position": "middle",
+        "css_classes": "pes-section",
+        "_title": "Testimonials",
         "padding": {
           "unit": "px",
-          "top": "48",
+          "top": "90",
           "right": "0",
-          "bottom": "48",
+          "bottom": "60",
           "left": "0",
           "isLinked": false
         }
       },
       "elements": [
         {
-          "id": "80d10f8",
+          "id": "f171c0d",
           "elType": "column",
           "isInner": false,
           "settings": {
-            "_column_size": 50,
-            "_inline_size": 70,
-            "content_position": "center"
+            "_column_size": 100,
+            "_inline_size": 100
           },
           "elements": [
             {
-              "id": "83db224",
+              "id": "162c033",
               "elType": "widget",
-              "widgetType": "icon-box",
+              "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "selected_icon": {
-                  "value": "far fa-calendar-alt",
-                  "library": "fa-regular"
-                },
-                "view": "default",
-                "position": "left",
-                "title_text": "Build a Better Energy Plan",
-                "description_text": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
-                "title_size": "h2",
-                "content_vertical_alignment": "middle",
-                "_css_classes": "pes-cta-box"
+                "title": "What Our Customers Say About Us",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "a80b6aa",
+              "elType": "widget",
+              "widgetType": "shortcode",
+              "isInner": false,
+              "settings": {
+                "shortcode": "[trustindex no-registration=google]",
+                "_css_classes": "pes-reviews"
               },
               "elements": []
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "a0a5d51",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
         },
+        "css_classes": "pes-section pes-band pes-cta-band",
+        "_title": "Closing CTA",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.84)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
+      },
+      "elements": [
         {
-          "id": "5ad293f",
+          "id": "93a5192",
           "elType": "column",
           "isInner": false,
           "settings": {
-            "_column_size": 50,
-            "_inline_size": 30,
-            "content_position": "center"
+            "_column_size": 100,
+            "_inline_size": 100
           },
           "elements": [
             {
-              "id": "fa74d86",
+              "id": "ad10ef7",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Take Control <span class=\"pes-accent\">Of Your Power</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "c3ea8aa",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Share utility bills, interval data or project plans for a commercial energy assessment.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "c9aefbd",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
               "settings": {
-                "text": "Schedule Now",
+                "text": "Request an Energy Assessment",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
                   "nofollow": "",
                   "custom_attributes": ""
                 },
-                "_css_classes": "pes-btn-pill pes-align-right"
+                "_css_classes": "pes-btn-solid pes-align-center pes-btn-inline",
+                "_element_width": "auto"
+              },
+              "elements": []
+            },
+            {
+              "id": "5fb5867",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Submit Utility Data / Project Plans",
+                "align": "center",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn pes-align-center pes-btn-inline",
+                "_element_width": "auto"
+              },
+              "elements": []
+            },
+            {
+              "id": "1c60b49",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<div class=\"pes-facts\"><div><strong>Multi-State Operations</strong><span>NH, ME, MA, VT &amp; VA</span></div><div><strong>20+ Years of Experience</strong><span>Electrical infrastructure &amp; renewable energy</span></div></div>",
+                "_css_classes": "pes-facts-widget"
               },
               "elements": []
             }

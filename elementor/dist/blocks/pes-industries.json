@@ -1,0 +1,192 @@
+{
+  "version": "0.4",
+  "title": "PES – Industries",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "cb2bb58",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-industries",
+        "_title": "Industries we serve",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c812773",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "54fd0b7",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Industries <span class=\"pes-accent\">We Serve</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "c835497",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-chip-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "9723881",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "96b072b",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "isInner": false,
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "_id": "f7c136b",
+                            "text": "Manufacturing &amp; industrial",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "7901a9d",
+                            "text": "Schools &amp; universities",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-chips"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "3357682",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "b073109",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "isInner": false,
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "_id": "763c282",
+                            "text": "Warehousing &amp; distribution",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "f56a764",
+                            "text": "Commercial property owners",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-chips"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "f0fcf04",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "94f0247",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "isInner": false,
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "_id": "8f76acc",
+                            "text": "Municipal &amp; government",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "f6eb414",
+                            "text": "Energy-intensive businesses",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-chips"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

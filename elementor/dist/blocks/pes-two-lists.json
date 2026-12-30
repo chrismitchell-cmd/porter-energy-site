@@ -1,0 +1,237 @@
+{
+  "version": "0.4",
+  "title": "PES – Two Lists",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "e4bcd40",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-lists-section",
+        "_title": "Start with an energy assessment",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "428fc29",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "5f4f764",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Start With An <span class=\"pes-accent\">Energy Assessment</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "59a0054",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>We analyze tariffs, interval demand and facility operations before recommending battery power (kW), storage capacity (kWh) and project economics.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "6477635",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-two-lists",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "918f9cb",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "4013a2d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "What You Provide",
+                        "header_size": "h3",
+                        "_css_classes": "pes-list-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0b14274",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "isInner": false,
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "_id": "6909a09",
+                            "text": "12 months of utility bills",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "c5f2369",
+                            "text": "15-minute interval usage data, if available",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "3540ec3",
+                            "text": "Existing electrical / solar infrastructure",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "4bec20d",
+                            "text": "Backup goals and project requirements",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-checklist pes-diamonds"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "7753f44",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "a7f1499",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "What We Evaluate",
+                        "header_size": "h3",
+                        "_css_classes": "pes-list-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "9bfeff2",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "isInner": false,
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "_id": "d7657db",
+                            "text": "Rate structures and demand-charge exposure",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "94b781e",
+                            "text": "Peak demand reduction and sizing options",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "3118fe6",
+                            "text": "Utility incentives and control strategies",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "07c2d99",
+                            "text": "Preliminary savings and financial feasibility",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-checklist pes-diamonds"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1b40ecb",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request an Energy Assessment",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

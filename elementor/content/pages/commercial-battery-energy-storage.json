@@ -1,190 +1,136 @@
 {
-  "title": "PES – Commercial Battery Energy Storage",
+  "title": "PES – Commercial Battery Energy Storage & Microgrids",
   "slug": "pes-commercial-battery-energy-storage",
+  "seo": {
+    "title": "Commercial Battery Energy Storage NH | Porter Energy Systems",
+    "url": "/commercial-battery-energy-storage/",
+    "meta": "Commercial battery energy storage for peak demand reduction, energy cost optimization, solar integration and critical power. Request an energy assessment."
+  },
   "blocks": [
     {
-      "type": "hero",
-      "align": "center",
-      "title": "Store More Power. Take Back More Control.",
-      "text": "Manage peak demand, make better use of onsite generation, and explore backup capabilities designed around your operations.",
-      "button": {
-        "text": "Explore Battery Storage",
-        "url": "/contact-us/#book-appointment",
-        "style": "pes-btn-solid pes-align-center"
-      },
-      "image": "",
-      "video": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4"
+      "type": "hero_split",
+      "title": "Commercial Battery",
+      "accent": "Energy Storage",
+      "tagline": "Reduce energy costs. Control your power.",
+      "text": "Advanced battery energy storage systems (BESS) for peak demand reduction, lower energy costs and critical power reliability.",
+      "button": {"text": "Request an Energy Assessment", "url": "/contact-us/#book-appointment"},
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
+      "alt": "Commercial battery energy storage cabinet protected by yellow bollards",
+      "bg": "https://porterenergysystems.com/wp-content/uploads/2026/12/Modern-Factory-and-Battery-Energy-Storage.png"
     },
     {
-      "type": "intro",
-      "kicker": "Commercial Battery Energy Storage",
-      "title": "What Is Commercial",
-      "accent": "Battery Energy Storage",
-      "text": "Commercial Battery Energy Storage brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
-      "points_title": "Common Misconceptions of Commercial Battery Energy Storage",
-      "points": [
-        {
-          "title": "Batteries are only for outages",
-          "text": "This isn’t true. Commercial storage can also support demand management and solar self-consumption, depending on tariffs and controls."
-        },
-        {
-          "title": "Any battery provides whole-building backup",
-          "text": "This isn’t true. Backup capability depends on system design, transfer equipment, load priorities, and usable capacity."
-        }
+      "type": "lead",
+      "label": "Take control of your energy costs",
+      "title": "Take Control",
+      "accent": "Of Your Energy Costs",
+      "text": [
+        "Battery storage does more than provide backup power. It can help businesses manage when they buy electricity, reduce demand-related costs and protect critical operations.",
+        "We tailor storage to facility loads, utility rates and operating needs for commercial, industrial, institutional and municipal facilities throughout New England."
       ],
-      "media": "image",
-      "image": "",
-      "button": {
-        "text": "More About Us",
-        "url": "/about/"
-      }
+      "button": {"text": "More About Us", "url": "/about-us/"}
     },
     {
-      "type": "band",
-      "kicker": "Why Commercial Battery Energy Storage Matters",
-      "title": "Peak demand can drive outsized costs,",
-      "accent": "while grid disruptions can expose operational vulnerabilities.",
-      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
-      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-      "overlay": "rgba(16,16,17,0.72)"
-    },
-    {
-      "type": "benefits",
-      "kicker": "Key Benefits",
-      "title": "Is This A Good Fit",
-      "accent": "For Your Facility",
-      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether commercial battery energy storage fits your needs:",
-      "list_title": "How Commercial Battery Energy Storage Can Help You:",
-      "items": [
-        "Manage demand peaks where tariffs allow",
-        "Improve use of onsite solar generation",
-        "Explore backup for prioritized loads",
-        "Add flexibility to energy operations",
-        "Prepare for evolving grid and rate conditions"
+      "type": "peak_chart",
+      "title": "Peak Demand",
+      "accent": "Drives Costs",
+      "subtitle": "Energy storage puts you in control",
+      "points_title": "Understanding Demand Charges",
+      "paragraphs": [
+        "Many commercial utility bills charge for electricity consumed (kWh) and the highest measured demand (kW). A brief spike can increase the monthly bill.",
+        "A battery can discharge when demand spikes, reducing power drawn through the utility meter. Charging and dispatch must be managed around the tariff."
       ],
-      "button": {
-        "text": "Explore Battery Storage",
-        "url": "/contact-us/#book-appointment"
-      },
-      "frame": "orange",
-      "image": ""
+      "chart_title": "Illustrative peak shaving",
+      "result": "200 kW <span>to</span> 120 kW",
+      "result_note": "40% illustrative peak reduction; not a savings guarantee."
+    },
+    {
+      "type": "info_cards",
+      "label": "Reduce costs – benefits",
+      "title": "Reduce Costs.",
+      "accent": "Strengthen Resilience.",
+      "text": "Maximize the value of your energy infrastructure with systems designed around financial and operational goals.",
+      "per_row": 3,
+      "cards": [
+        {"icon": "fas fa-chart-line", "title": "Peak Demand Shaving", "text": "Discharge stored energy during demand spikes to reduce billed peak demand where the tariff supports it."},
+        {"icon": "fas fa-hand-holding-usd", "title": "Utility Incentives &amp; Demand Response", "text": "Evaluate available programs and participation requirements for additional value."},
+        {"icon": "fas fa-clock", "title": "Energy Cost Optimization", "text": "Shift energy use to lower-cost periods where rates and storage economics make sense."},
+        {"icon": "fas fa-shield-alt", "title": "Critical Power &amp; Business Continuity", "text": "Support designated critical loads when backup capability and controls are engineered into the system."},
+        {"icon": "fas fa-solar-panel", "title": "Solar &amp; Microgrid Integration", "text": "Coordinate storage with new or existing solar, generators and other energy resources.", "url": "/commercial-solar/"},
+        {"icon": "fas fa-sliders-h", "title": "Intelligent Energy Management", "text": "Monitor loads, automate battery dispatch and manage system performance with integrated controls."}
+      ]
+    },
+    {
+      "type": "split",
+      "layout": "image-left",
+      "title": "Storage Built Around",
+      "accent": "Your Facility",
+      "features": [
+        {"icon": "fas fa-car-battery", "title": "Standalone Battery Storage", "text": "Grid-charged storage for demand management. Solar is not required."},
+        {"icon": "fas fa-solar-panel", "title": "Solar + Battery Storage", "text": "Store solar energy for later use and coordinate it with facility demand."},
+        {"icon": "fas fa-project-diagram", "title": "Microgrids &amp; Critical Power", "text": "Integrate storage with generation and controls for designated outage backup when appropriately designed."}
+      ],
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-sol-ark-battery-rack.webp",
+      "alt": "Rack of Sol-Ark commercial battery modules",
+      "frame": "blue"
+    },
+    {
+      "type": "industries",
+      "title": "Industries",
+      "accent": "We Serve",
+      "items": ["Manufacturing &amp; industrial", "Warehousing &amp; distribution", "Municipal &amp; government", "Schools &amp; universities", "Commercial property owners", "Energy-intensive businesses"]
     },
     {
       "type": "process",
-      "label": "Process – Doing business with us is easy",
-      "title": "Doing Business With Us Is Easy!",
-      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
+      "label": "From concept to commissioning",
+      "title": "<span>From Concept <span class=\"pes-accent\">To Commissioning</span></span>",
+      "lead": "Comprehensive energy infrastructure delivery, from initial feasibility through long-term performance.",
       "steps": [
-        {
-          "icon": "fas fa-file-invoice-dollar",
-          "title": "Connect",
-          "text": "Tell us about the site, system, priorities, and desired timeline."
-        },
-        {
-          "icon": "fas fa-solar-panel",
-          "title": "Assess",
-          "text": "Review available site information, equipment, and technical requirements."
-        },
-        {
-          "icon": "far fa-handshake",
-          "title": "Plan & Execute",
-          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
-        },
-        {
-          "icon": "far fa-calendar-alt",
-          "title": "Verify & Support",
-          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
-        }
+        {"icon": "fas fa-search-dollar", "title": "Assessment &amp; Feasibility", "text": "Evaluate utility rates, demand, electrical infrastructure and project economics."},
+        {"icon": "fas fa-drafting-compass", "title": "Engineering &amp; Design", "text": "Develop and coordinate design around loads, capacity, performance and project requirements."},
+        {"icon": "fas fa-hard-hat", "title": "Construction &amp; Integration", "text": "Install electrical infrastructure, equipment and controls; coordinate utilities and inspections."},
+        {"icon": "fas fa-check-circle", "title": "Commissioning &amp; Support", "text": "Verify system performance, configure monitoring and provide ongoing O&amp;M as scoped."}
+      ]
+    },
+    {
+      "type": "two_lists",
+      "label": "Start with an energy assessment",
+      "title": "Start With An",
+      "accent": "Energy Assessment",
+      "text": "We analyze tariffs, interval demand and facility operations before recommending battery power (kW), storage capacity (kWh) and project economics.",
+      "lists": [
+        {"title": "What You Provide", "items": ["12 months of utility bills", "15-minute interval usage data, if available", "Existing electrical / solar infrastructure", "Backup goals and project requirements"]},
+        {"title": "What We Evaluate", "items": ["Rate structures and demand-charge exposure", "Peak demand reduction and sizing options", "Utility incentives and control strategies", "Preliminary savings and financial feasibility"]}
       ],
-      "button": {
-        "text": "Schedule a Project Consultation",
-        "url": "/contact-us/#book-appointment"
-      },
-      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-      "overlay": "rgba(16,16,17,0.4)"
+      "button": {"text": "Request an Energy Assessment", "url": "/contact-us/#book-appointment"}
     },
     {
-      "type": "media",
-      "title": "Store More Power.",
-      "accent": "Take Back More Control.",
-      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches commercial battery energy storage with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
-      "video": ""
-    },
-    {
-      "type": "audience",
-      "kicker": "Who We Serve",
-      "title": "Built for the People Who Depend on Power",
-      "cards": [
-        {
-          "title": "Manufacturing plants",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of manufacturing plants.",
-          "image": ""
-        },
-        {
-          "title": "Warehouses",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of warehouses.",
-          "image": ""
-        },
-        {
-          "title": "Large commercial buildings",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of large commercial buildings.",
-          "image": ""
-        },
-        {
-          "title": "Campuses",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of campuses.",
-          "image": ""
-        },
-        {
-          "title": "Facilities with peak demand",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of facilities with peak demand.",
-          "image": ""
-        }
+      "type": "faq",
+      "title": "Commercial Storage",
+      "accent": "Questions",
+      "items": [
+        {"q": "Is solar required?", "a": "No. A grid-connected battery can operate as a standalone demand-management system, subject to utility rules."},
+        {"q": "How much can a battery save?", "a": "Savings depend on the rate structure, interval load profile, battery sizing, controls and costs."},
+        {"q": "Will a battery provide outage backup?", "a": "Only if the system includes suitable backup / islanding equipment and controls for designated loads."},
+        {"q": "What determines the right battery size?", "a": "Peak power (kW), peak duration, usable energy (kWh), recharge opportunities and operating objectives."}
       ]
     },
     {
       "type": "testimonials",
-      "kicker": "Hear From Our Customers",
       "title": "What Our Customers Say About Us",
-      "shortcode": "[trustindex no-registration=google]",
-      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-      "overlay": "rgba(16,16,17,0.7)"
+      "shortcode": "[trustindex no-registration=google]"
     },
     {
-      "type": "faq",
-      "kicker": "Frequently Asked Questions",
-      "title": "FAQs About Commercial Battery Energy Storage",
-      "items": [
-        {
-          "q": "What does commercial battery energy storage involve?",
-          "a": "Manage peak demand, make better use of onsite generation, and explore backup capabilities designed around your operations."
-        },
-        {
-          "q": "Can this be designed for a larger facility?",
-          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
-        },
-        {
-          "q": "How do we know whether this is right for our property or project?",
-          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
-        },
-        {
-          "q": "Can this work with existing equipment?",
-          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
-        },
-        {
-          "q": "What affects project cost and schedule?",
-          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
-        }
+      "type": "cta_band",
+      "title": "Take Control",
+      "accent": "Of Your Power",
+      "text": "Share utility bills, interval data or project plans for a commercial energy assessment.",
+      "button": {"text": "Request an Energy Assessment", "url": "/contact-us/#book-appointment"},
+      "button2": {"text": "Submit Utility Data / Project Plans", "url": "/contact-us/#book-appointment"},
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
+      "facts": [
+        {"title": "Multi-State Operations", "text": "NH, ME, MA, VT &amp; VA"},
+        {"title": "20+ Years of Experience", "text": "Electrical infrastructure &amp; renewable energy"}
       ]
-    },
-    {
-      "type": "cta",
-      "title": "Build a Better Energy Plan",
-      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
-      "button": {
-        "text": "Schedule Now",
-        "url": "/contact-us/#book-appointment"
-      }
     }
   ]
 }

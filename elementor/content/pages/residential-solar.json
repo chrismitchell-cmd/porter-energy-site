@@ -1,190 +1,142 @@
 {
-  "title": "PES – Residential Solar",
+  "title": "PES – Residential Solar & Battery Storage",
   "slug": "pes-residential-solar",
+  "seo": {
+    "title": "Home Solar & Battery Storage NH | Porter Energy Systems",
+    "url": "/residential-solar/",
+    "meta": "Residential solar, home battery backup and existing-system upgrades in New Hampshire. Request a home energy assessment from Porter Energy Systems."
+  },
   "blocks": [
     {
       "type": "hero",
-      "align": "center",
-      "title": "Put Your Roof to Work for Your Home.",
-      "text": "Generate electricity where you live with a solar system designed around your property and energy goals.",
-      "button": {
-        "text": "Explore Home Solar",
-        "url": "/contact-us/#book-appointment",
-        "style": "pes-btn-solid pes-align-center"
-      },
-      "image": "",
-      "video": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4"
+      "title": "Residential Solar",
+      "accent": "& Battery Storage",
+      "text": "Generate electricity at home. Add battery backup for outages. We help you decide what makes sense for your home.",
+      "button": {"text": "Request a Home Energy Assessment", "url": "/contact-us/#book-appointment", "style": "pes-btn-solid"},
+      "note_class": "pes-hero-link",
+      "note": "Already have solar? <a href=\"/service-maintenance/\">Request Existing System Service</a>",
+      "video": "https://porterenergysystems.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4",
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/penny-pitou.webp"
     },
     {
-      "type": "intro",
-      "kicker": "Residential Solar",
-      "title": "What Is",
-      "accent": "Residential Solar",
-      "text": "Residential Solar brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
-      "points_title": "Common Misconceptions of Residential Solar",
-      "points": [
-        {
-          "title": "New Hampshire is too cloudy for solar",
-          "text": "This isn’t true. Solar can generate energy in New Hampshire; actual production depends on orientation, shading, and system design."
-        },
-        {
-          "title": "Solar eliminates every electric bill",
-          "text": "This isn’t true. Utility charges and system production vary; savings require a property-specific analysis."
-        }
-      ],
-      "media": "image",
-      "image": "",
-      "button": {
-        "text": "More About Us",
-        "url": "/about/"
-      }
-    },
-    {
-      "type": "band",
-      "kicker": "Why Residential Solar Matters",
-      "title": "Rising electricity costs can keep taking",
-      "accent": "a bigger share of the household budget.",
-      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
-      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-      "overlay": "rgba(16,16,17,0.72)"
-    },
-    {
-      "type": "benefits",
-      "kicker": "Key Benefits",
-      "title": "Is This A Good Fit",
-      "accent": "For Your Home",
-      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether residential solar fits your needs:",
-      "list_title": "How Residential Solar Can Help You:",
+      "type": "stats",
       "items": [
-        "Generate electricity onsite",
-        "Reduce exposure to utility purchases",
-        "Use available roof space",
-        "Explore solar-plus-storage options",
-        "Invest in long-term home energy planning"
-      ],
-      "button": {
-        "text": "Explore Home Solar",
-        "url": "/contact-us/#book-appointment"
-      },
-      "frame": "orange",
-      "image": ""
-    },
-    {
-      "type": "process",
-      "label": "Process – Doing business with us is easy",
-      "title": "Doing Business With Us Is Easy!",
-      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
-      "steps": [
-        {
-          "icon": "fas fa-file-invoice-dollar",
-          "title": "Connect",
-          "text": "Tell us about the site, system, priorities, and desired timeline."
-        },
-        {
-          "icon": "fas fa-solar-panel",
-          "title": "Assess",
-          "text": "Review available site information, equipment, and technical requirements."
-        },
-        {
-          "icon": "far fa-handshake",
-          "title": "Plan & Execute",
-          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
-        },
-        {
-          "icon": "far fa-calendar-alt",
-          "title": "Verify & Support",
-          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
-        }
-      ],
-      "button": {
-        "text": "Schedule a Project Consultation",
-        "url": "/contact-us/#book-appointment"
-      },
-      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-      "overlay": "rgba(16,16,17,0.4)"
-    },
-    {
-      "type": "media",
-      "title": "Put Your Roof to Work",
-      "accent": "for Your Home.",
-      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches residential solar with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
-      "video": ""
-    },
-    {
-      "type": "audience",
-      "kicker": "Who We Serve",
-      "title": "Built for the People Who Depend on Power",
-      "cards": [
-        {
-          "title": "Single-family homeowners",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of single-family homeowners.",
-          "image": ""
-        },
-        {
-          "title": "Homeowners with suitable rooftops",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of homeowners with suitable rooftops.",
-          "image": ""
-        },
-        {
-          "title": "Households with high electricity use",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of households with high electricity use.",
-          "image": ""
-        },
-        {
-          "title": "Solar-plus-storage planners",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of solar-plus-storage planners.",
-          "image": ""
-        },
-        {
-          "title": "Long-term homeowners",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of long-term homeowners.",
-          "image": ""
-        }
+        {"value": "20+", "label": "Years of Electrical Experience"},
+        {"value": "10+", "label": "Years in Renewable Energy"},
+        {"value": "Licensed", "label": "Electrical Professionals", "sub": "New Hampshire • Massachusetts • Maine • Vermont • Virginia"}
       ]
     },
     {
-      "type": "testimonials",
-      "kicker": "Hear From Our Customers",
-      "title": "What Our Customers Say About Us",
-      "shortcode": "[trustindex no-registration=google]",
-      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-      "overlay": "rgba(16,16,17,0.7)"
+      "type": "info_cards",
+      "label": "What we do – three choices",
+      "title": "What",
+      "accent": "We Do",
+      "text": "Choose the option that best fits what you want to accomplish.",
+      "classes": "pes-choice",
+      "cards": [
+        {"icon": "fas fa-solar-panel", "title": "Home Solar", "text": "<strong>I want to lower my electricity costs.</strong>Rooftop or ground-mounted solar designed around your electricity use and property."},
+        {"icon": "fas fa-car-battery", "title": "Battery Backup", "text": "<strong>I want power during an outage.</strong>A battery can keep selected circuits or a suitably designed whole-home system running. Solar is not required."},
+        {"icon": "fas fa-bolt", "title": "Solar + Battery", "text": "<strong>I want both.</strong>Generate electricity from sunlight and store energy for later use, including backup when configured for it."}
+      ],
+      "note": "<a href=\"/service-maintenance/\">Already have a system?</a> We also add batteries, expand compatible solar arrays, replace inverters, and integrate EV chargers and generators."
+    },
+    {
+      "type": "gallery",
+      "title": "Solar Designed",
+      "accent": "Around Your Home",
+      "text": "We look at your electric bills, roof or land, shading and utility rules before recommending a system. We size the system around your household. Savings vary, and some utility charges remain.",
+      "photos": [
+        {"url": "https://porterenergysystems.com/wp-content/uploads/2026/12/462595ba-3c01-4406-aae8-a2234f21f4d3.jpg", "caption": "Rooftop solar"},
+        {"url": "https://porterenergysystems.com/wp-content/uploads/2026/12/battery-franklin-x-2.webp", "caption": "Battery storage"},
+        {"url": "https://porterenergysystems.com/wp-content/uploads/2026/12/cd6aca5a-e690-4d38-a5e0-4c18952ef33f.jpg", "caption": "Ground-mounted solar"}
+      ],
+      "button": {"text": "View Our Recent Projects", "url": "/projects/"}
+    },
+    {
+      "type": "flow",
+      "title": "Battery Backup",
+      "accent": "Made Simple",
+      "text": "A battery stores electricity so you can use it later. During an outage, compatible backup equipment isolates your home from the utility and powers the loads your system is designed to support.",
+      "steps": [
+        {"icon": "fas fa-solar-panel", "title": "Solar or Grid", "text": "Charges the battery"},
+        {"icon": "fas fa-car-battery", "title": "Battery Storage", "text": "Stores electricity"},
+        {"icon": "fas fa-home", "title": "Your Home", "text": "Powers selected loads"}
+      ],
+      "qa": [
+        {"q": "What can it run?", "a": "Refrigerators, lighting, Wi-Fi and other selected loads. Larger systems can support more, subject to electrical capacity and power requirements."},
+        {"q": "How long will it last?", "a": "Runtime depends on how much energy is stored, how much you use and whether the system can recharge. We size backup for your priorities."}
+      ]
+    },
+    {
+      "type": "cta_band",
+      "label": "Utility programs & virtual power plants",
+      "title": "Utility Programs &",
+      "accent": "Virtual Power Plants",
+      "text": "Some utilities offer battery programs that pay eligible customers for allowing stored energy to support the grid during high-demand events.",
+      "items": ["We review compatible equipment, enrollment and your backup preferences."],
+      "small": "Program availability, payments and dispatch rules depend on your utility and equipment.",
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/penny-pitou.webp",
+      "overlay": "rgba(16,16,17,0.8)"
+    },
+    {
+      "type": "steps_split",
+      "title": "Your Project",
+      "accent": "From Start To Finish",
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/drone-resi.webp",
+      "alt": "Aerial view of a Porter residential solar installation",
+      "caption_title": "Electrical installation &amp; integration",
+      "caption": "Licensed electrical professionals, from installation to monitoring and service.",
+      "steps": [
+        {"title": "Review your home", "text": "Electric use, roof or site, existing equipment and backup needs."},
+        {"title": "Design &amp; proposal", "text": "System size, expected performance, project cost and options."},
+        {"title": "Approvals &amp; installation", "text": "Coordinate permitting, utility requirements and installation as scoped."},
+        {"title": "Inspection &amp; startup", "text": "Commission the system, walk you through operation and arrange support."}
+      ]
+    },
+    {
+      "type": "two_lists",
+      "label": "What we need from you",
+      "title": "What We Need",
+      "accent": "From You",
+      "text": "A few details help us make the first conversation useful.",
+      "lists": [
+        {"items": ["Your property address", "Existing solar, battery or generator details"]},
+        {"items": ["A recent electric bill (12 months if available)", "Your goal: savings, outage backup, or both"]}
+      ],
+      "button": {"text": "Request a Home Energy Assessment", "url": "/contact-us/#book-appointment"}
     },
     {
       "type": "faq",
-      "kicker": "Frequently Asked Questions",
-      "title": "FAQs About Residential Solar",
+      "title": "Common Home Energy",
+      "accent": "Questions",
       "items": [
-        {
-          "q": "What does residential solar involve?",
-          "a": "Generate electricity where you live with a solar system designed around your property and energy goals."
-        },
-        {
-          "q": "Do you also handle larger commercial projects?",
-          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
-        },
-        {
-          "q": "How do we know whether this is right for our property or project?",
-          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
-        },
-        {
-          "q": "Can this work with existing equipment?",
-          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
-        },
-        {
-          "q": "What affects project cost and schedule?",
-          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
-        }
+        {"q": "Will solar work during a power outage?", "a": "Standard grid-tied solar normally shuts down during an outage. Compatible backup equipment is needed to safely power your home."},
+        {"q": "Can I add a battery to my existing solar?", "a": "Often. We review inverter compatibility, wiring, electrical capacity and backup goals before recommending equipment."},
+        {"q": "Does solar work here in the winter?", "a": "Yes, but production varies with sunlight, snow cover, shading, roof orientation and system design."},
+        {"q": "What does a system cost?", "a": "It depends on equipment, size, site conditions and electrical work. We provide a property-specific proposal rather than a generic number."}
       ]
     },
     {
-      "type": "cta",
-      "title": "Build a Better Energy Plan",
-      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
-      "button": {
-        "text": "Schedule Now",
-        "url": "/contact-us/#book-appointment"
-      }
+      "type": "quotes",
+      "title": "What Our",
+      "accent": "Customers Say",
+      "quotes": [
+        {"source": "Google Review", "text": "... a solution that exceeded our expectations by adding a Franklin back up battery system.", "name": "Sheryl Anderson"},
+        {"source": "Google Review", "text": "Their team was organized, efficient, and professional.", "name": "Stephen Lee"}
+      ],
+      "badges": [
+        {"url": "https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-25yr-workmanship2x-2.png", "alt": "25-Year Workmanship Warranty"},
+        {"url": "https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-1yr-labor2x-2.png", "alt": "1-Year Labor Warranty – Satisfaction Guaranteed"}
+      ],
+      "note": "Warranty coverage varies by project and written terms."
+    },
+    {
+      "type": "cta_band",
+      "title": "Let’s Talk",
+      "accent": "About Your Home",
+      "button": {"text": "Request a Home Energy Assessment", "url": "/contact-us/#book-appointment"},
+      "button2": {"text": "Existing System Service", "url": "/service-maintenance/"},
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cs-commercial-array-wide.webp"
     }
   ]
 }

@@ -1,0 +1,130 @@
+{
+  "version": "0.4",
+  "title": "PES – Quotes",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "b8564c1",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-quotes-section",
+        "_title": "Testimonials",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "5d6fbe4",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "5caeba8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "<span>What Our <span class=\"pes-accent\">Customers Say</span></span>",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "b9c1891",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "8be7a33",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50.0
+                  },
+                  "elements": [
+                    {
+                      "id": "92875c4",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><i class=\"fab fa-google\" aria-hidden=\"true\"></i> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“... a solution that exceeded our expectations by adding a Franklin back up battery system.”</blockquote><figcaption>Sheryl Anderson</figcaption></figure>",
+                        "_css_classes": "pes-quote-widget"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "08616ee",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50.0
+                  },
+                  "elements": [
+                    {
+                      "id": "e9f41bb",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><i class=\"fab fa-google\" aria-hidden=\"true\"></i> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“Their team was organized, efficient, and professional.”</blockquote><figcaption>Stephen Lee</figcaption></figure>",
+                        "_css_classes": "pes-quote-widget"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1f81bad",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<div class=\"pes-badge-row\"><img src=\"https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-25yr-workmanship2x-2.png\" alt=\"25-Year Workmanship Warranty\" width=\"110\" height=\"110\"\"><img src=\"https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-1yr-labor2x-2.png\" alt=\"1-Year Labor Warranty – Satisfaction Guaranteed\" width=\"110\" height=\"110\"\"><p>Warranty coverage varies by project and written terms.</p></div>",
+                "_css_classes": "pes-badges-widget"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

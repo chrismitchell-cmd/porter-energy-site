@@ -1,6 +1,6 @@
 {
   "version": "0.4",
-  "title": "PES – Residential Solar",
+  "title": "PES – Residential Solar & Battery Storage",
   "type": "page",
   "page_settings": {
     "template": "elementor_header_footer",
@@ -10,7 +10,7 @@
   },
   "content": [
     {
-      "id": "529f9dc",
+      "id": "0cb94af",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -21,17 +21,17 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-hero pes-hero-center",
+        "css_classes": "pes-section pes-hero",
         "_title": "Hero",
         "height": "min-height",
         "custom_height": {
           "unit": "px",
-          "size": 680,
+          "size": 640,
           "sizes": []
         },
         "custom_height_mobile": {
           "unit": "px",
-          "size": 560,
+          "size": 520,
           "sizes": []
         },
         "column_position": "middle",
@@ -43,15 +43,43 @@
           "left": "0",
           "isLinked": false
         },
-        "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(12,12,14,0.62)",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(0,0,0,0.78)",
+        "background_overlay_color_stop": {
+          "unit": "%",
+          "size": 0,
+          "sizes": []
+        },
+        "background_overlay_color_b": "rgba(0,0,0,0.05)",
+        "background_overlay_color_b_stop": {
+          "unit": "%",
+          "size": 80,
+          "sizes": []
+        },
+        "background_overlay_gradient_angle": {
+          "unit": "deg",
+          "size": 90,
+          "sizes": []
+        },
         "background_background": "video",
-        "background_video_link": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4",
-        "background_play_on_mobile": "yes"
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/penny-pitou.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_video_link": "https://porterenergysystems.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4",
+        "background_play_on_mobile": "yes",
+        "background_video_fallback": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/penny-pitou.webp",
+          "id": "",
+          "source": "library"
+        }
       },
       "elements": [
         {
-          "id": "375cd69",
+          "id": "529f9dc",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -65,7 +93,7 @@
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Put Your Roof to Work for Your Home.",
+                "title": "Residential Solar <span class=\"pes-accent\">& Battery Storage</span>",
                 "header_size": "h1",
                 "_css_classes": "pes-h1"
               },
@@ -77,7 +105,7 @@
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "editor": "<p>Generate electricity where you live with a solar system designed around your property and energy goals.</p>",
+                "editor": "<p>Generate electricity at home. Add battery backup for outages. We help you decide what makes sense for your home.</p>",
                 "_css_classes": "pes-lead"
               },
               "elements": []
@@ -85,511 +113,22 @@
             {
               "id": "8a44d46",
               "elType": "widget",
-              "widgetType": "button",
-              "isInner": false,
-              "settings": {
-                "text": "Explore Home Solar",
-                "align": "center",
-                "link": {
-                  "url": "/contact-us/#book-appointment",
-                  "is_external": "",
-                  "nofollow": "",
-                  "custom_attributes": ""
-                },
-                "_css_classes": "pes-btn-solid pes-align-center"
-              },
-              "elements": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0943d6c",
-      "elType": "section",
-      "isInner": false,
-      "settings": {
-        "layout": "boxed",
-        "gap": "wider",
-        "content_width": {
-          "unit": "px",
-          "size": 1140,
-          "sizes": []
-        },
-        "css_classes": "pes-section pes-feature",
-        "_title": "Intro – What is it",
-        "structure": "20",
-        "column_position": "middle",
-        "padding": {
-          "unit": "px",
-          "top": "110",
-          "right": "0",
-          "bottom": "110",
-          "left": "0",
-          "isLinked": false
-        },
-        "padding_mobile": {
-          "unit": "px",
-          "top": "70",
-          "right": "0",
-          "bottom": "70",
-          "left": "0",
-          "isLinked": false
-        }
-      },
-      "elements": [
-        {
-          "id": "ab2b5e4",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 55,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "24bdcb7",
-              "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Residential Solar",
+                "title": "Already have solar? <a href=\"/service-maintenance/\">Request Existing System Service</a>",
                 "header_size": "p",
-                "_css_classes": "pes-eyebrow"
+                "_css_classes": "pes-hero-link"
               },
               "elements": []
             },
             {
-              "id": "f9bf127",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "What Is <span class=\"pes-accent\">Residential Solar</span>",
-                "header_size": "h2",
-                "_css_classes": "pes-h2"
-              },
-              "elements": []
-            },
-            {
-              "id": "2384447",
-              "elType": "widget",
-              "widgetType": "text-editor",
-              "isInner": false,
-              "settings": {
-                "editor": "<p>Residential Solar brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.</p>",
-                "_css_classes": "pes-body"
-              },
-              "elements": []
-            },
-            {
-              "id": "4bd2b51",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Common Misconceptions of Residential Solar",
-                "header_size": "h3",
-                "_css_classes": "pes-h4 pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "748ab25",
-              "elType": "section",
-              "isInner": true,
-              "settings": {
-                "layout": "boxed",
-                "gap": "default",
-                "content_width": {
-                  "unit": "px",
-                  "size": 1140,
-                  "sizes": []
-                },
-                "css_classes": "pes-points",
-                "structure": "20"
-              },
-              "elements": [
-                {
-                  "id": "7de249c",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 50
-                  },
-                  "elements": [
-                    {
-                      "id": "0cb94af",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "New Hampshire is too cloudy for solar",
-                        "header_size": "h3",
-                        "_css_classes": "pes-h4 pes-accent-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "1460096",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>This isn’t true. Solar can generate energy in New Hampshire; actual production depends on orientation, shading, and system design.</p>",
-                        "_css_classes": "pes-body"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "64fd5a4",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 50
-                  },
-                  "elements": [
-                    {
-                      "id": "842f735",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Solar eliminates every electric bill",
-                        "header_size": "h3",
-                        "_css_classes": "pes-h4 pes-accent-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "53b043e",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>This isn’t true. Utility charges and system production vary; savings require a property-specific analysis.</p>",
-                        "_css_classes": "pes-body"
-                      },
-                      "elements": []
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "6d394e0",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 45,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "d84d9cd",
-              "elType": "widget",
-              "widgetType": "image",
-              "isInner": false,
-              "settings": {
-                "image_size": "full",
-                "_css_classes": "pes-frame pes-frame-blue"
-              },
-              "elements": []
-            },
-            {
-              "id": "222dfc4",
+              "id": "375cd69",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
               "settings": {
-                "text": "More About Us",
-                "align": "center",
-                "link": {
-                  "url": "/about/",
-                  "is_external": "",
-                  "nofollow": "",
-                  "custom_attributes": ""
-                },
-                "_css_classes": "pes-btn pes-align-center"
-              },
-              "elements": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4e895b0",
-      "elType": "section",
-      "isInner": false,
-      "settings": {
-        "layout": "boxed",
-        "gap": "default",
-        "content_width": {
-          "unit": "px",
-          "size": 1140,
-          "sizes": []
-        },
-        "css_classes": "pes-section pes-band",
-        "_title": "Problem band – Why it matters",
-        "column_position": "middle",
-        "padding": {
-          "unit": "px",
-          "top": "110",
-          "right": "0",
-          "bottom": "110",
-          "left": "0",
-          "isLinked": false
-        },
-        "padding_mobile": {
-          "unit": "px",
-          "top": "80",
-          "right": "0",
-          "bottom": "80",
-          "left": "0",
-          "isLinked": false
-        },
-        "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.72)",
-        "background_background": "classic",
-        "background_image": {
-          "url": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-          "id": "",
-          "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover"
-      },
-      "elements": [
-        {
-          "id": "e94f7ad",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 100,
-            "_inline_size": 100
-          },
-          "elements": [
-            {
-              "id": "8538116",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Why Residential Solar Matters",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "2e90bef",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Rising electricity costs can keep taking <span class=\"pes-accent\">a bigger share of the household budget.</span>",
-                "header_size": "h2",
-                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "c60dfe2",
-              "elType": "widget",
-              "widgetType": "text-editor",
-              "isInner": false,
-              "settings": {
-                "editor": "<p>We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.</p>",
-                "_css_classes": "pes-lead pes-center"
-              },
-              "elements": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "da6f359",
-      "elType": "section",
-      "isInner": false,
-      "settings": {
-        "layout": "boxed",
-        "gap": "wider",
-        "content_width": {
-          "unit": "px",
-          "size": 1140,
-          "sizes": []
-        },
-        "css_classes": "pes-section pes-feature pes-feature-reverse",
-        "_title": "Key benefits",
-        "structure": "20",
-        "column_position": "middle",
-        "padding": {
-          "unit": "px",
-          "top": "110",
-          "right": "0",
-          "bottom": "110",
-          "left": "0",
-          "isLinked": false
-        },
-        "padding_mobile": {
-          "unit": "px",
-          "top": "70",
-          "right": "0",
-          "bottom": "70",
-          "left": "0",
-          "isLinked": false
-        }
-      },
-      "elements": [
-        {
-          "id": "278ce62",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 47,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "dbec917",
-              "elType": "widget",
-              "widgetType": "image",
-              "isInner": false,
-              "settings": {
-                "image_size": "full",
-                "_css_classes": "pes-frame"
-              },
-              "elements": []
-            }
-          ]
-        },
-        {
-          "id": "9353084",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 53,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "5ccbb27",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Key Benefits",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow"
-              },
-              "elements": []
-            },
-            {
-              "id": "b09be48",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Is This A Good Fit <span class=\"pes-accent\">For Your Home</span>",
-                "header_size": "h2",
-                "_css_classes": "pes-h2"
-              },
-              "elements": []
-            },
-            {
-              "id": "bf9259a",
-              "elType": "widget",
-              "widgetType": "text-editor",
-              "isInner": false,
-              "settings": {
-                "editor": "<p>Every project is different. These are the outcomes worth evaluating when deciding whether residential solar fits your needs:</p>",
-                "_css_classes": "pes-body"
-              },
-              "elements": []
-            },
-            {
-              "id": "db7e8c9",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "How Residential Solar Can Help You:",
-                "header_size": "h3",
-                "_css_classes": "pes-subhead"
-              },
-              "elements": []
-            },
-            {
-              "id": "0d43157",
-              "elType": "widget",
-              "widgetType": "icon-list",
-              "isInner": false,
-              "settings": {
-                "icon_list": [
-                  {
-                    "_id": "ab4a1b2",
-                    "text": "Generate electricity onsite",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  },
-                  {
-                    "_id": "e6ab16d",
-                    "text": "Reduce exposure to utility purchases",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  },
-                  {
-                    "_id": "b23d8ea",
-                    "text": "Use available roof space",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  },
-                  {
-                    "_id": "9356086",
-                    "text": "Explore solar-plus-storage options",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  },
-                  {
-                    "_id": "44d68bd",
-                    "text": "Invest in long-term home energy planning",
-                    "selected_icon": {
-                      "value": "fas fa-check",
-                      "library": "fa-solid"
-                    }
-                  }
-                ],
-                "_css_classes": "pes-checklist"
-              },
-              "elements": []
-            },
-            {
-              "id": "f1c1b9e",
-              "elType": "widget",
-              "widgetType": "button",
-              "isInner": false,
-              "settings": {
-                "text": "Explore Home Solar",
+                "text": "Request a Home Energy Assessment",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
@@ -605,7 +144,154 @@
       ]
     },
     {
-      "id": "616c148",
+      "id": "ab2b5e4",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "no",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-stats",
+        "_title": "Credibility strip",
+        "structure": "30",
+        "padding": {
+          "unit": "px",
+          "top": "34",
+          "right": "0",
+          "bottom": "34",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "842f735",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 33.333,
+            "css_classes": "pes-stat"
+          },
+          "elements": [
+            {
+              "id": "1460096",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "20+",
+                "header_size": "p",
+                "_css_classes": "pes-stat-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "7de249c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Years of Electrical Experience",
+                "header_size": "p",
+                "_css_classes": "pes-stat-label"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "748ab25",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 33.333,
+            "css_classes": "pes-stat"
+          },
+          "elements": [
+            {
+              "id": "53b043e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "10+",
+                "header_size": "p",
+                "_css_classes": "pes-stat-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "64fd5a4",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Years in Renewable Energy",
+                "header_size": "p",
+                "_css_classes": "pes-stat-label"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "4bd2b51",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 33.333,
+            "css_classes": "pes-stat"
+          },
+          "elements": [
+            {
+              "id": "24bdcb7",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Licensed",
+                "header_size": "p",
+                "_css_classes": "pes-stat-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "f9bf127",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Electrical Professionals",
+                "header_size": "p",
+                "_css_classes": "pes-stat-label"
+              },
+              "elements": []
+            },
+            {
+              "id": "2384447",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "New Hampshire • Massachusetts • Maine • Vermont • Virginia",
+                "header_size": "p",
+                "_css_classes": "pes-stat-sub"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ccbb27",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -616,30 +302,20 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-process",
-        "_title": "Process – Doing business with us is easy",
+        "css_classes": "pes-section pes-info pes-choice",
+        "_title": "What we do – three choices",
         "padding": {
           "unit": "px",
-          "top": "80",
+          "top": "90",
           "right": "0",
-          "bottom": "110",
+          "bottom": "100",
           "left": "0",
           "isLinked": false
-        },
-        "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.4)",
-        "background_background": "classic",
-        "background_image": {
-          "url": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-          "id": "",
-          "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover"
+        }
       },
       "elements": [
         {
-          "id": "4e5e321",
+          "id": "278ce62",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -648,26 +324,441 @@
           },
           "elements": [
             {
-              "id": "f28454c",
+              "id": "c60dfe2",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Doing Business With Us Is Easy!",
+                "title": "What <span class=\"pes-accent\">We Do</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "e94f7ad",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Choose the option that best fits what you want to accomplish.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "dbec917",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "222dfc4",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "d84d9cd",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-solar-panel",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Home Solar",
+                        "description_text": "<strong>I want to lower my electricity costs.</strong>Rooftop or ground-mounted solar designed around your electricity use and property.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0943d6c",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "6d394e0",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-car-battery",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Battery Backup",
+                        "description_text": "<strong>I want power during an outage.</strong>A battery can keep selected circuits or a suitably designed whole-home system running. Solar is not required.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2e90bef",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "8538116",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-bolt",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Solar + Battery",
+                        "description_text": "<strong>I want both.</strong>Generate electricity from sunlight and store energy for later use, including backup when configured for it.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "4e895b0",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "<a href=\"/service-maintenance/\">Already have a system?</a> We also add batteries, expand compatible solar arrays, replace inverters, and integrate EV chargers and generators.",
+                "header_size": "p",
+                "_css_classes": "pes-info-note pes-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9d6733d",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-gallery-section",
+        "_title": "Gallery – Solar Designed",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "0230ecb",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "f1c1b9e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "<span>Solar Designed <span class=\"pes-accent\">Around Your Home</span></span>",
                 "header_size": "h2",
                 "_css_classes": "pes-title-circuit"
               },
               "elements": []
             },
             {
-              "id": "b14ac95",
+              "id": "9353084",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>We look at your electric bills, roof or land, shading and utility rules before recommending a system. We size the system around your household. Savings vary, and some utility charges remain.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "da6f359",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "narrow",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-gallery",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "db7e8c9",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-gallery-item",
+                    "_inline_size_mobile": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "b09be48",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/462595ba-3c01-4406-aae8-a2234f21f4d3.jpg",
+                          "id": "",
+                          "alt": "Rooftop solar",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-gallery-img"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "bf9259a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Rooftop solar",
+                        "header_size": "p",
+                        "_css_classes": "pes-gallery-cap"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "b23d8ea",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-gallery-item",
+                    "_inline_size_mobile": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "ab4a1b2",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/battery-franklin-x-2.webp",
+                          "id": "",
+                          "alt": "Battery storage",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-gallery-img"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e6ab16d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Battery storage",
+                        "header_size": "p",
+                        "_css_classes": "pes-gallery-cap"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0d43157",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-gallery-item",
+                    "_inline_size_mobile": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "9356086",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/cd6aca5a-e690-4d38-a5e0-4c18952ef33f.jpg",
+                          "id": "",
+                          "alt": "Ground-mounted solar",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-gallery-img"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "44d68bd",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Ground-mounted solar",
+                        "header_size": "p",
+                        "_css_classes": "pes-gallery-cap"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "44d7e91",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "View Our Recent Projects",
+                "align": "center",
+                "link": {
+                  "url": "/projects/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn pes-btn-more pes-align-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b14ac95",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-flow-section",
+        "_title": "How it works – diagram",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "f28454c",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "a7464dd",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
+                "title": "Battery Backup <span class=\"pes-accent\">Made Simple</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "82f8da7",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>A battery stores electricity so you can use it later. During an outage, compatible backup equipment isolates your home from the utility and powers the loads your system is designed to support.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "3c762de",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<div class=\"pes-flow\"><div class=\"pes-flow-box\"><i class=\"fas fa-solar-panel\" aria-hidden=\"true\"></i><strong>Solar or Grid</strong><span>Charges the battery</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><i class=\"fas fa-car-battery\" aria-hidden=\"true\"></i><strong>Battery Storage</strong><span>Stores electricity</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><i class=\"fas fa-home\" aria-hidden=\"true\"></i><strong>Your Home</strong><span>Powers selected loads</span></div></div>",
+                "_css_classes": "pes-flow-widget"
               },
               "elements": []
             },
@@ -683,62 +774,17 @@
                   "size": 1140,
                   "sizes": []
                 },
-                "css_classes": "pes-steps",
-                "structure": "40"
+                "css_classes": "pes-flow-qa",
+                "structure": "20"
               },
               "elements": [
-                {
-                  "id": "9d6733d",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 25.0,
-                    "css_classes": "pes-step"
-                  },
-                  "elements": [
-                    {
-                      "id": "44d7e91",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "1",
-                        "header_size": "h3",
-                        "_css_classes": "pes-step-num"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "0230ecb",
-                      "elType": "widget",
-                      "widgetType": "icon-box",
-                      "isInner": false,
-                      "settings": {
-                        "selected_icon": {
-                          "value": "fas fa-file-invoice-dollar",
-                          "library": "fa-solid"
-                        },
-                        "view": "default",
-                        "position": "top",
-                        "title_text": "Connect",
-                        "description_text": "Tell us about the site, system, priorities, and desired timeline.",
-                        "title_size": "h3",
-                        "content_vertical_alignment": "middle",
-                        "_css_classes": "pes-step-card"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
                 {
                   "id": "35e2a77",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 25.0,
-                    "css_classes": "pes-step"
+                    "_inline_size": 50
                   },
                   "elements": [
                     {
@@ -747,29 +793,20 @@
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "2",
+                        "title": "What can it run?",
                         "header_size": "h3",
-                        "_css_classes": "pes-step-num"
+                        "_css_classes": "pes-h4 pes-accent-title"
                       },
                       "elements": []
                     },
                     {
                       "id": "7f123f8",
                       "elType": "widget",
-                      "widgetType": "icon-box",
+                      "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "selected_icon": {
-                          "value": "fas fa-solar-panel",
-                          "library": "fa-solid"
-                        },
-                        "view": "default",
-                        "position": "top",
-                        "title_text": "Assess",
-                        "description_text": "Review available site information, equipment, and technical requirements.",
-                        "title_size": "h3",
-                        "content_vertical_alignment": "middle",
-                        "_css_classes": "pes-step-card"
+                        "editor": "<p>Refrigerators, lighting, Wi-Fi and other selected loads. Larger systems can support more, subject to electrical capacity and power requirements.</p>",
+                        "_css_classes": "pes-body"
                       },
                       "elements": []
                     }
@@ -781,8 +818,7 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 25.0,
-                    "css_classes": "pes-step"
+                    "_inline_size": 50
                   },
                   "elements": [
                     {
@@ -791,95 +827,135 @@
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "3",
+                        "title": "How long will it last?",
                         "header_size": "h3",
-                        "_css_classes": "pes-step-num"
+                        "_css_classes": "pes-h4 pes-accent-title"
                       },
                       "elements": []
                     },
                     {
                       "id": "cca6e0e",
                       "elType": "widget",
-                      "widgetType": "icon-box",
+                      "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "selected_icon": {
-                          "value": "far fa-handshake",
-                          "library": "fa-regular"
-                        },
-                        "view": "default",
-                        "position": "top",
-                        "title_text": "Plan & Execute",
-                        "description_text": "Define the appropriate scope and carry out approved work with qualified electrical professionals.",
-                        "title_size": "h3",
-                        "content_vertical_alignment": "middle",
-                        "_css_classes": "pes-step-card"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "3c762de",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 25.0,
-                    "css_classes": "pes-step"
-                  },
-                  "elements": [
-                    {
-                      "id": "a7464dd",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "4",
-                        "header_size": "h3",
-                        "_css_classes": "pes-step-num"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "82f8da7",
-                      "elType": "widget",
-                      "widgetType": "icon-box",
-                      "isInner": false,
-                      "settings": {
-                        "selected_icon": {
-                          "value": "far fa-calendar-alt",
-                          "library": "fa-regular"
-                        },
-                        "view": "default",
-                        "position": "top",
-                        "title_text": "Verify & Support",
-                        "description_text": "Review outcomes, document next steps, and discuss ongoing support when appropriate.",
-                        "title_size": "h3",
-                        "content_vertical_alignment": "middle",
-                        "_css_classes": "pes-step-card"
+                        "editor": "<p>Runtime depends on how much energy is stored, how much you use and whether the system can recharge. We size backup for your priorities.</p>",
+                        "_css_classes": "pes-body"
                       },
                       "elements": []
                     }
                   ]
                 }
               ]
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdfefd5",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-band pes-cta-band",
+        "_title": "Utility programs & virtual power plants",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.8)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/penny-pitou.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "c178dd9",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
             {
               "id": "aba03b0",
               "elType": "widget",
-              "widgetType": "button",
+              "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "text": "Schedule a Project Consultation",
-                "align": "center",
-                "link": {
-                  "url": "/contact-us/#book-appointment",
-                  "is_external": "",
-                  "nofollow": "",
-                  "custom_attributes": ""
-                },
-                "_css_classes": "pes-btn-solid pes-align-center"
+                "title": "Utility Programs & <span class=\"pes-accent\">Virtual Power Plants</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "4e5e321",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Some utilities offer battery programs that pay eligible customers for allowing stored energy to support the grid during high-demand events.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "3d8a803",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "isInner": false,
+              "settings": {
+                "icon_list": [
+                  {
+                    "_id": "616c148",
+                    "text": "We review compatible equipment, enrollment and your backup preferences.",
+                    "selected_icon": {
+                      "value": "fas fa-square",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "_css_classes": "pes-checklist pes-diamonds pes-center-list"
+              },
+              "elements": []
+            },
+            {
+              "id": "06cde9e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Program availability, payments and dispatch rules depend on your utility and equipment.",
+                "header_size": "p",
+                "_css_classes": "pes-band-small"
               },
               "elements": []
             }
@@ -888,7 +964,7 @@
       ]
     },
     {
-      "id": "6cc04a4",
+      "id": "6abff65",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -899,15 +975,15 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-feature",
-        "_title": "Punch line + video",
+        "css_classes": "pes-section pes-feature pes-feature-reverse",
+        "_title": "Steps + photo",
         "structure": "20",
         "column_position": "middle",
         "padding": {
           "unit": "px",
-          "top": "110",
+          "top": "100",
           "right": "0",
-          "bottom": "110",
+          "bottom": "100",
           "left": "0",
           "isLinked": false
         },
@@ -922,34 +998,51 @@
       },
       "elements": [
         {
-          "id": "c178dd9",
+          "id": "45b8266",
           "elType": "column",
           "isInner": false,
           "settings": {
             "_column_size": 50,
-            "_inline_size": 48,
+            "_inline_size": 45,
             "content_position": "center"
           },
           "elements": [
             {
-              "id": "3d8a803",
+              "id": "7fddf68",
               "elType": "widget",
-              "widgetType": "heading",
+              "widgetType": "image",
               "isInner": false,
               "settings": {
-                "title": "Put Your Roof to Work <span class=\"pes-accent\">for Your Home.</span>",
-                "header_size": "h2",
-                "_css_classes": "pes-h2"
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/drone-resi.webp",
+                  "id": "",
+                  "alt": "Aerial view of a Porter residential solar installation",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame"
               },
               "elements": []
             },
             {
-              "id": "06cde9e",
+              "id": "6cc04a4",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Electrical installation &amp; integration",
+                "header_size": "h3",
+                "_css_classes": "pes-h4 pes-accent-title pes-cap-title"
+              },
+              "elements": []
+            },
+            {
+              "id": "4bdd370",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "editor": "<p>Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches residential solar with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.</p>",
+                "editor": "<p>Licensed electrical professionals, from installation to monitoring and service.</p>",
                 "_css_classes": "pes-body"
               },
               "elements": []
@@ -957,23 +1050,116 @@
           ]
         },
         {
-          "id": "7fddf68",
+          "id": "ec3921c",
           "elType": "column",
           "isInner": false,
           "settings": {
             "_column_size": 50,
-            "_inline_size": 52,
+            "_inline_size": 55,
+            "css_classes": "pes-num-steps",
             "content_position": "center"
           },
           "elements": [
             {
-              "id": "fdfefd5",
+              "id": "4f1f11b",
               "elType": "widget",
-              "widgetType": "video",
+              "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "video_type": "youtube",
-                "_css_classes": "pes-frame"
+                "title": "Your Project <span class=\"pes-accent\">From Start To Finish</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "494931a",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<span class=\"pes-num-steps-marker\"></span>",
+                "_css_classes": "pes-num-steps-start"
+              },
+              "elements": []
+            },
+            {
+              "id": "c96160f",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-bolt",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Review your home",
+                "description_text": "Electric use, roof or site, existing equipment and backup needs.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-num-step"
+              },
+              "elements": []
+            },
+            {
+              "id": "2b0058d",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-bolt",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Design &amp; proposal",
+                "description_text": "System size, expected performance, project cost and options.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-num-step"
+              },
+              "elements": []
+            },
+            {
+              "id": "31ee793",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-bolt",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Approvals &amp; installation",
+                "description_text": "Coordinate permitting, utility requirements and installation as scoped.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-num-step"
+              },
+              "elements": []
+            },
+            {
+              "id": "32a2dfc",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-bolt",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Inspection &amp; startup",
+                "description_text": "Commission the system, walk you through operation and arrange support.",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-num-step"
               },
               "elements": []
             }
@@ -982,7 +1168,7 @@
       ]
     },
     {
-      "id": "b4fec2d",
+      "id": "d2cf61c",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -993,20 +1179,20 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section",
-        "_title": "Who it's for",
+        "css_classes": "pes-section pes-lists-section",
+        "_title": "What we need from you",
         "padding": {
           "unit": "px",
-          "top": "100",
+          "top": "90",
           "right": "0",
-          "bottom": "110",
+          "bottom": "90",
           "left": "0",
           "isLinked": false
         }
       },
       "elements": [
         {
-          "id": "0f99c70",
+          "id": "f2249b1",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1015,301 +1201,138 @@
           },
           "elements": [
             {
-              "id": "0557a43",
+              "id": "0f99c70",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Who We Serve",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "693b46e",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Built for the People Who Depend on Power",
+                "title": "What We Need <span class=\"pes-accent\">From You</span>",
                 "header_size": "h2",
-                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+                "_css_classes": "pes-h2"
               },
               "elements": []
             },
             {
-              "id": "9034692",
+              "id": "b4fec2d",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>A few details help us make the first conversation useful.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "659260b",
               "elType": "section",
               "isInner": true,
               "settings": {
                 "layout": "boxed",
-                "gap": "narrow",
+                "gap": "extended",
                 "content_width": {
                   "unit": "px",
                   "size": 1140,
                   "sizes": []
                 },
-                "css_classes": "pes-audience",
-                "structure": "50"
+                "css_classes": "pes-two-lists",
+                "structure": "20"
               },
               "elements": [
                 {
-                  "id": "c96160f",
+                  "id": "93b36e1",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
-                  },
-                  "elements": [
-                    {
-                      "id": "4bdd370",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Single-family homeowners",
-                        "header_size": "h3",
-                        "_css_classes": "pes-card-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "45b8266",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of single-family homeowners.</p>",
-                        "_css_classes": "pes-card-text"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "32a2dfc",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
-                  },
-                  "elements": [
-                    {
-                      "id": "2b0058d",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Homeowners with suitable rooftops",
-                        "header_size": "h3",
-                        "_css_classes": "pes-card-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "31ee793",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of homeowners with suitable rooftops.</p>",
-                        "_css_classes": "pes-card-text"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "ec3921c",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
-                  },
-                  "elements": [
-                    {
-                      "id": "4f1f11b",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Households with high electricity use",
-                        "header_size": "h3",
-                        "_css_classes": "pes-card-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "494931a",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of households with high electricity use.</p>",
-                        "_css_classes": "pes-card-text"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "fd632a1",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
-                  },
-                  "elements": [
-                    {
-                      "id": "6abff65",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Solar-plus-storage planners",
-                        "header_size": "h3",
-                        "_css_classes": "pes-card-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "feccc8d",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of solar-plus-storage planners.</p>",
-                        "_css_classes": "pes-card-text"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "bc1a34d",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-audience-card"
+                    "_inline_size": 50
                   },
                   "elements": [
                     {
                       "id": "a532a4f",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "icon-list",
                       "isInner": false,
                       "settings": {
-                        "title": "Long-term homeowners",
-                        "header_size": "h3",
-                        "_css_classes": "pes-card-title"
+                        "icon_list": [
+                          {
+                            "_id": "feccc8d",
+                            "text": "Your property address",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "fd632a1",
+                            "text": "Existing solar, battery or generator details",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-checklist pes-diamonds"
                       },
                       "elements": []
-                    },
+                    }
+                  ]
+                },
+                {
+                  "id": "693b46e",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50
+                  },
+                  "elements": [
                     {
-                      "id": "93b36e1",
+                      "id": "0557a43",
                       "elType": "widget",
-                      "widgetType": "text-editor",
+                      "widgetType": "icon-list",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of long-term homeowners.</p>",
-                        "_css_classes": "pes-card-text"
+                        "icon_list": [
+                          {
+                            "_id": "bc1a34d",
+                            "text": "A recent electric bill (12 months if available)",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "9034692",
+                            "text": "Your goal: savings, outage backup, or both",
+                            "selected_icon": {
+                              "value": "fas fa-square",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "_css_classes": "pes-checklist pes-diamonds"
                       },
                       "elements": []
                     }
                   ]
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3c1b530",
-      "elType": "section",
-      "isInner": false,
-      "settings": {
-        "layout": "boxed",
-        "gap": "default",
-        "content_width": {
-          "unit": "px",
-          "size": 1140,
-          "sizes": []
-        },
-        "css_classes": "pes-section",
-        "_title": "Testimonials",
-        "padding": {
-          "unit": "px",
-          "top": "90",
-          "right": "0",
-          "bottom": "60",
-          "left": "0",
-          "isLinked": false
-        },
-        "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.7)",
-        "background_background": "classic",
-        "background_image": {
-          "url": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-          "id": "",
-          "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover"
-      },
-      "elements": [
-        {
-          "id": "d2cf61c",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 100,
-            "_inline_size": 100
-          },
-          "elements": [
-            {
-              "id": "659260b",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Hear From Our Customers",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
-              },
-              "elements": []
             },
             {
               "id": "0005775",
               "elType": "widget",
-              "widgetType": "heading",
+              "widgetType": "button",
               "isInner": false,
               "settings": {
-                "title": "What Our Customers Say About Us",
-                "header_size": "h2",
-                "_css_classes": "pes-title-circuit"
-              },
-              "elements": []
-            },
-            {
-              "id": "f2249b1",
-              "elType": "widget",
-              "widgetType": "shortcode",
-              "isInner": false,
-              "settings": {
-                "shortcode": "[trustindex no-registration=google]",
-                "_css_classes": "pes-reviews"
+                "text": "Request a Home Energy Assessment",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
               },
               "elements": []
             }
@@ -1318,7 +1341,7 @@
       ]
     },
     {
-      "id": "670202c",
+      "id": "18455f8",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1342,7 +1365,7 @@
       },
       "elements": [
         {
-          "id": "c2ec6ca",
+          "id": "997b4fe",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1351,60 +1374,43 @@
           },
           "elements": [
             {
-              "id": "e890fc6",
+              "id": "3c1b530",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Frequently Asked Questions",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "becd2b5",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "FAQs About Residential Solar",
+                "title": "Common Home Energy <span class=\"pes-accent\">Questions</span>",
                 "header_size": "h2",
                 "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
               "elements": []
             },
             {
-              "id": "b65054c",
+              "id": "2a37edd",
               "elType": "widget",
               "widgetType": "accordion",
               "isInner": false,
               "settings": {
                 "tabs": [
                   {
+                    "_id": "e890fc6",
+                    "tab_title": "Will solar work during a power outage?",
+                    "tab_content": "<p>Standard grid-tied solar normally shuts down during an outage. Compatible backup equipment is needed to safely power your home.</p>"
+                  },
+                  {
+                    "_id": "becd2b5",
+                    "tab_title": "Can I add a battery to my existing solar?",
+                    "tab_content": "<p>Often. We review inverter compatibility, wiring, electrical capacity and backup goals before recommending equipment.</p>"
+                  },
+                  {
                     "_id": "ed9a417",
-                    "tab_title": "What does residential solar involve?",
-                    "tab_content": "<p>Generate electricity where you live with a solar system designed around your property and energy goals.</p>"
+                    "tab_title": "Does solar work here in the winter?",
+                    "tab_content": "<p>Yes, but production varies with sunlight, snow cover, shading, roof orientation and system design.</p>"
                   },
                   {
                     "_id": "9bcc4b0",
-                    "tab_title": "Do you also handle larger commercial projects?",
-                    "tab_content": "<p>Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements.</p>"
-                  },
-                  {
-                    "_id": "2a37edd",
-                    "tab_title": "How do we know whether this is right for our property or project?",
-                    "tab_content": "<p>We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows.</p>"
-                  },
-                  {
-                    "_id": "997b4fe",
-                    "tab_title": "Can this work with existing equipment?",
-                    "tab_content": "<p>Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades.</p>"
-                  },
-                  {
-                    "_id": "18455f8",
-                    "tab_title": "What affects project cost and schedule?",
-                    "tab_content": "<p>Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing.</p>"
+                    "tab_title": "What does a system cost?",
+                    "tab_content": "<p>It depends on equipment, size, site conditions and electrical work. We provide a property-specific proposal rather than a generic number.</p>"
                   }
                 ],
                 "selected_icon": {
@@ -1427,7 +1433,7 @@
       ]
     },
     {
-      "id": "961eefc",
+      "id": "bc38554",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1438,76 +1444,215 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-cta",
-        "_title": "CTA – Schedule a consultation",
-        "structure": "20",
-        "column_position": "middle",
+        "css_classes": "pes-section pes-quotes-section",
+        "_title": "Testimonials",
         "padding": {
           "unit": "px",
-          "top": "48",
+          "top": "90",
           "right": "0",
-          "bottom": "48",
+          "bottom": "80",
           "left": "0",
           "isLinked": false
         }
       },
       "elements": [
         {
-          "id": "104c9d2",
+          "id": "961eefc",
           "elType": "column",
           "isInner": false,
           "settings": {
-            "_column_size": 50,
-            "_inline_size": 70,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "46f58df",
-              "elType": "widget",
-              "widgetType": "icon-box",
-              "isInner": false,
-              "settings": {
-                "selected_icon": {
-                  "value": "far fa-calendar-alt",
-                  "library": "fa-regular"
-                },
-                "view": "default",
-                "position": "left",
-                "title_text": "Build a Better Energy Plan",
-                "description_text": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
-                "title_size": "h2",
-                "content_vertical_alignment": "middle",
-                "_css_classes": "pes-cta-box"
-              },
-              "elements": []
-            }
-          ]
-        },
-        {
-          "id": "098e7c6",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 30,
-            "content_position": "center"
+            "_column_size": 100,
+            "_inline_size": 100
           },
           "elements": [
             {
               "id": "8c2047b",
               "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "<span>What Our <span class=\"pes-accent\">Customers Say</span></span>",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "098e7c6",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "c2ec6ca",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50.0
+                  },
+                  "elements": [
+                    {
+                      "id": "b65054c",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><i class=\"fab fa-google\" aria-hidden=\"true\"></i> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“... a solution that exceeded our expectations by adding a Franklin back up battery system.”</blockquote><figcaption>Sheryl Anderson</figcaption></figure>",
+                        "_css_classes": "pes-quote-widget"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "46f58df",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50.0
+                  },
+                  "elements": [
+                    {
+                      "id": "670202c",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><i class=\"fab fa-google\" aria-hidden=\"true\"></i> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“Their team was organized, efficient, and professional.”</blockquote><figcaption>Stephen Lee</figcaption></figure>",
+                        "_css_classes": "pes-quote-widget"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "104c9d2",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<div class=\"pes-badge-row\"><img src=\"https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-25yr-workmanship2x-2.png\" alt=\"25-Year Workmanship Warranty\" width=\"110\" height=\"110\"\"><img src=\"https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-1yr-labor2x-2.png\" alt=\"1-Year Labor Warranty – Satisfaction Guaranteed\" width=\"110\" height=\"110\"\"><p>Warranty coverage varies by project and written terms.</p></div>",
+                "_css_classes": "pes-badges-widget"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70939a1",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-band pes-cta-band",
+        "_title": "Closing CTA",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.84)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cs-commercial-array-wide.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "9748752",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "05f8c53",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Let’s Talk <span class=\"pes-accent\">About Your Home</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "f26f5e6",
+              "elType": "widget",
               "widgetType": "button",
               "isInner": false,
               "settings": {
-                "text": "Schedule Now",
+                "text": "Request a Home Energy Assessment",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
                   "nofollow": "",
                   "custom_attributes": ""
                 },
-                "_css_classes": "pes-btn-pill pes-align-right"
+                "_css_classes": "pes-btn-solid pes-align-center pes-btn-inline",
+                "_element_width": "auto"
+              },
+              "elements": []
+            },
+            {
+              "id": "2b93fc8",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Existing System Service",
+                "align": "center",
+                "link": {
+                  "url": "/service-maintenance/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn pes-align-center pes-btn-inline",
+                "_element_width": "auto"
               },
               "elements": []
             }

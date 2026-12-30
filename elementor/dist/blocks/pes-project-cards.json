@@ -1,0 +1,231 @@
+{
+  "version": "0.4",
+  "title": "PES – Project Cards",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "5113b6f",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-proj-section",
+        "_title": "Recent projects",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c7bab28",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "7e7b318",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "<span>Recent Commercial <span class=\"pes-accent\">Projects</span></span>",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "f7c7d2a",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "394a8aa",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-proj-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "a5cc4ff",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Dover-MS.webp",
+                          "id": "",
+                          "alt": "Dover Middle School 400 kW DC rooftop solar PV",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-proj-photo"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b48ef6b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Dover Middle School",
+                        "header_size": "h3",
+                        "_css_classes": "pes-proj-name"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "16b68fb",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<ul class=\"pes-proj-specs\"><li class=\"\">400 kW DC solar PV</li><li class=\"\">No export to utility</li></ul>",
+                        "_css_classes": "pes-proj-specs-widget"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "9b88ab8",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-proj-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "024f36c",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Hollis-Progress.webp",
+                          "id": "",
+                          "alt": "Hollis Brookline High School rooftop solar and battery storage under construction",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-proj-photo"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4383869",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Hollis Brookline High School",
+                        "header_size": "h3",
+                        "_css_classes": "pes-proj-name"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0462bd1",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<ul class=\"pes-proj-specs\"><li class=\"\">489 kW DC solar PV</li><li class=\"\">699 kWh battery storage (BESS)</li><li class=\"\">Utility non-export agreement</li><li class=\"pes-proj-status\">Under Construction</li></ul>",
+                        "_css_classes": "pes-proj-specs-widget"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "a05e8d8",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-proj-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "25ea2e7",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/hinsdale.webp",
+                          "id": "",
+                          "alt": "Hinsdale Transfer Station 60 kW DC ground-mounted solar",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-proj-photo"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4078ea5",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Hinsdale Transfer Station",
+                        "header_size": "h3",
+                        "_css_classes": "pes-proj-name"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "ea497a7",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<ul class=\"pes-proj-specs\"><li class=\"\">60 kW DC solar PV</li><li class=\"\">Grid-tied system</li></ul>",
+                        "_css_classes": "pes-proj-specs-widget"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

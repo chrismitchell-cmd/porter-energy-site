@@ -1,0 +1,122 @@
+{
+  "version": "0.4",
+  "title": "PES – Text Panel",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "860a95a",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-text-panel",
+        "_title": "Licensed and insured",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c496a44",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 58,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "072df69",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Licensed. Insured. <span class=\"pes-accent\">Committed To Quality.</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "221d147",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Our commitment to quality is supported by professional electrical licensing, insurance coverage, NABCEP certification, NFPA and OSHA safety credentials and training, and adherence to applicable electrical codes.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "6e03a7e",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 42,
+            "css_classes": "pes-list-panel"
+          },
+          "elements": [
+            {
+              "id": "ec8e5ad",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-map-marker-alt",
+                  "library": "fa-solid"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Regional Operations",
+                "description_text": "",
+                "title_size": "h3",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-panel-head"
+              },
+              "elements": []
+            },
+            {
+              "id": "d2c86c4",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Headquartered in Deerfield, NH, supporting energy projects in NH, MA, ME, VT and VA. Contact our team to discuss your project location and scope.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

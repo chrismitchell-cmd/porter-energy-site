@@ -5,7 +5,7 @@
   "page_settings": [],
   "content": [
     {
-      "id": "f1dda6f",
+      "id": "bd622bf",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -36,10 +36,10 @@
           "isLinked": false
         },
         "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.84)",
+        "background_overlay_color": "rgba(16,16,17,0.66)",
         "background_background": "classic",
         "background_image": {
-          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-solar-farm-sunset.webp",
           "id": "",
           "source": "library"
         },
@@ -48,7 +48,7 @@
       },
       "elements": [
         {
-          "id": "bd622bf",
+          "id": "d54e21e",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -62,7 +62,7 @@
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Take Control <span class=\"pes-accent\">Of Your Power</span>",
+                "title": "Build Your Next Project <span class=\"pes-accent\">With Us</span>",
                 "header_size": "h2",
                 "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
@@ -74,7 +74,7 @@
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "editor": "<p>Share utility bills, interval data or project plans for a commercial energy assessment.</p>",
+                "editor": "<p>Looking for an experienced electrical and renewable energy construction partner? Let’s discuss your project.</p>",
                 "_css_classes": "pes-lead pes-center"
               },
               "elements": []
@@ -85,7 +85,7 @@
               "widgetType": "button",
               "isInner": false,
               "settings": {
-                "text": "Request an Energy Assessment",
+                "text": "Discuss Your Project",
                 "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
@@ -104,27 +104,16 @@
               "widgetType": "button",
               "isInner": false,
               "settings": {
-                "text": "Submit Utility Data / Project Plans",
+                "text": "Explore Our Projects",
                 "align": "center",
                 "link": {
-                  "url": "/contact-us/#book-appointment",
+                  "url": "/projects/",
                   "is_external": "",
                   "nofollow": "",
                   "custom_attributes": ""
                 },
                 "_css_classes": "pes-btn pes-align-center pes-btn-inline",
                 "_element_width": "auto"
-              },
-              "elements": []
-            },
-            {
-              "id": "d54e21e",
-              "elType": "widget",
-              "widgetType": "html",
-              "isInner": false,
-              "settings": {
-                "html": "<div class=\"pes-facts\"><div><strong>Multi-State Operations</strong><span>NH, ME, MA, VT &amp; VA</span></div><div><strong>20+ Years of Experience</strong><span>Electrical infrastructure &amp; renewable energy</span></div></div>",
-                "_css_classes": "pes-facts-widget"
               },
               "elements": []
             }

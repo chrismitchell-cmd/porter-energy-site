@@ -215,6 +215,7 @@ def block_hero(ids, b):
                    "background_overlay_gradient_angle": px(90, "deg")}
     widgets = ([heading(ids, b["kicker"], "p", "pes-kicker")] if b.get("kicker") else []) + [
         heading(ids, two_tone(b["title"], b.get("accent")), "h1", "pes-h1"),
+    ] + ([heading(ids, b["tagline"], "p", "pes-hero-tag")] if b.get("tagline") else []) + [
         text(ids, b["text"], "pes-lead"),
     ] + ([heading(ids, b["note"], "p", b.get("note_class", "pes-hero-note"))] if b.get("note") else [])
     btns = [button(ids, b["button"])] if b.get("button") else []
@@ -1153,7 +1154,7 @@ def stat_widgets(ids, s):
                      duration=2000, thousand_separator="", title="")
     else:
         num = heading(ids, s["value"], "p", "pes-stat-num")
-    out = ([widget(ids, "html", "pes-stat-ico", html=f'<span class="pes-stat-ico-in">{fa_svg(s["icon"])}</span>')] if s.get("icon") else []) + [num, heading(ids, s["label"], "p", "pes-stat-label")]
+    out = ([widget(ids, "html", "pes-stat-ico", html=f'<span class="pes-stat-ico-in">{fa_svg(s["icon"])}</span>')] if s.get("icon") else []) + [num] + ([heading(ids, s["label"], "p", "pes-stat-label")] if s.get("label") else [])
     if s.get("sub"):
         out.append(heading(ids, s["sub"], "p", "pes-stat-sub"))
     return out
@@ -1164,7 +1165,7 @@ def block_stats(ids, b):
     n = len(b["items"])
     cols = [column(ids, round(100 / n, 3), stat_widgets(ids, s), "pes-stat") for s in b["items"]]
     if not b.get("title"):
-        return section(ids, cols, "pes-section pes-stats", title="Credibility strip", structure=f"{n}0",
+        return section(ids, cols, "pes-section pes-stats" + (" pes-stats-4" if n >= 4 else ""), title="Credibility strip", structure=f"{n}0",
                        gap="no", padding=box(34, 0, 34, 0))
     copy = column(ids, 55, head_widgets(ids, b, center=False) + buttons(ids, b), content_position="center")
     figs = column(ids, 45, [section(ids, cols, "pes-stats pes-stats-inline" + (" pes-stat-tiles" if b.get("tiles") else ""),
@@ -1311,6 +1312,17 @@ def block_industries(ids, b):
         heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2 pes-h2-mixed pes-center"),
         section(ids, cols, "pes-chip-grid", inner=True, gap="extended", structure=f"{per}0"),
     ])], "pes-section pes-industries", title="Industries we serve", padding=box(80, 0, 80, 0))
+
+
+def block_text_panel(ids, b):
+    """Heading and copy on the left, a highlighted panel (icon, title, text) on the right."""
+    p = b["panel"]
+    copy = column(ids, 58, head_widgets(ids, b, center=False), content_position="center")
+    panel = column(ids, 42, [icon_box(ids, p.get("icon", "fas fa-map-marker-alt"), "pes-panel-head", p["title"], "",
+                                      position="left", title_tag="h3"), text(ids, p["text"])], "pes-list-panel")
+    return section(ids, [copy, panel], "pes-section pes-text-panel", title=b.get("label", "Text + panel"),
+                   gap="wider", structure="20", column_position="middle",
+                   padding=box(90, 0, 90, 0), padding_mobile=box(60, 0, 60, 0))
 
 
 def block_timeline(ids, b):
@@ -1460,6 +1472,7 @@ def block_cta_band(ids, b):
                    **bg_image(b.get("image"), b.get("overlay", "rgba(16,16,17,0.84)")))
 
 BLOCKS = {
+    "text_panel": block_text_panel,
     "styles": block_styles,
     "hero": block_hero,
     "feature": block_feature,
@@ -2055,6 +2068,11 @@ def class_usage():
     return use
 
 
+# kept in the site stylesheet even if only one page uses them now, so it needn't be re-pasted
+PIN_SITE = {"pes-card-note"}
+PIN_SITE_SELECTORS = {".elementor .pes-feature .pes-body + .pes-why-row"}
+
+
 def rule_dest(selector, use):
     """Where a rule belongs: "site", a page group, or None (header-only / unused)."""
     classes = set(re.findall(r"\.(pes-[a-z0-9-]+)", selector))
@@ -2062,6 +2080,8 @@ def rule_dest(selector, use):
         return None if "elementor-location-header" in selector else ["site"]
     if classes <= HEADER_ONLY:
         return None  # the header template carries its own copy
+    if classes & PIN_SITE or selector.strip() in PIN_SITE_SELECTORS:
+        return ["site"]
     groups = set().union(*(use.get(c, set()) for c in classes - HEADER_ONLY))
     if not groups:
         return None  # class no longer used by any template
@@ -2069,8 +2089,10 @@ def rule_dest(selector, use):
         return [groups.pop()]
     # e.g. ".pes-cta-band .pes-btn-inline": only applies where every class appears together
     common = set.intersection(*(use.get(c, set()) for c in classes - HEADER_ONLY))
-    if common == {"service"}:
-        return ["service"]
+    if len(classes) > 1 and common == {"about"} and "service" in groups:
+        return ["about"]
+    if len(classes) > 1 and "service" in common and "site" not in common and len(common) <= 2:
+        return sorted(common)  # a descendant rule only applies where all its classes meet
     # shared by the service pages and one other page -> a copy in each page file, so reusing a
     # Home/Contact component on the service pages doesn't change the site-wide stylesheet
     if "service" in groups and len(groups) == 2 and "site" not in groups:

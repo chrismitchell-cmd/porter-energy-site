@@ -5,7 +5,7 @@
   "page_settings": [],
   "content": [
     {
-      "id": "cb2bb58",
+      "id": "c812773",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -29,7 +29,7 @@
       },
       "elements": [
         {
-          "id": "c812773",
+          "id": "c835497",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -38,19 +38,19 @@
           },
           "elements": [
             {
-              "id": "54fd0b7",
+              "id": "f0fcf04",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Industries <span class=\"pes-accent\">We Serve</span>",
+                "title": "Who We <span class=\"pes-accent\">Work With</span>",
                 "header_size": "h2",
                 "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
               "elements": []
             },
             {
-              "id": "c835497",
+              "id": "54fd0b7",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -62,20 +62,20 @@
                   "sizes": []
                 },
                 "css_classes": "pes-chip-grid",
-                "structure": "30"
+                "structure": "20"
               },
               "elements": [
                 {
-                  "id": "9723881",
+                  "id": "f56a764",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 33.333
+                    "_inline_size": 50.0
                   },
                   "elements": [
                     {
-                      "id": "96b072b",
+                      "id": "763c282",
                       "elType": "widget",
                       "widgetType": "icon-list",
                       "isInner": false,
@@ -83,7 +83,7 @@
                         "icon_list": [
                           {
                             "_id": "f7c136b",
-                            "text": "Manufacturing &amp; industrial",
+                            "text": "Solar developers &amp; EPC contractors",
                             "selected_icon": {
                               "value": "fas fa-check",
                               "library": "fa-solid"
@@ -91,46 +91,23 @@
                           },
                           {
                             "_id": "7901a9d",
-                            "text": "Schools &amp; universities",
-                            "selected_icon": {
-                              "value": "fas fa-check",
-                              "library": "fa-solid"
-                            }
-                          }
-                        ],
-                        "_css_classes": "pes-chips"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "3357682",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 33.333
-                  },
-                  "elements": [
-                    {
-                      "id": "b073109",
-                      "elType": "widget",
-                      "widgetType": "icon-list",
-                      "isInner": false,
-                      "settings": {
-                        "icon_list": [
-                          {
-                            "_id": "763c282",
-                            "text": "Warehousing &amp; distribution",
+                            "text": "Municipalities &amp; government agencies",
                             "selected_icon": {
                               "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
                           {
-                            "_id": "f56a764",
-                            "text": "Commercial property owners",
+                            "_id": "96b072b",
+                            "text": "Engineering &amp; construction firms",
+                            "selected_icon": {
+                              "value": "fas fa-check",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "9723881",
+                            "text": "Residential property owners",
                             "selected_icon": {
                               "value": "fas fa-check",
                               "library": "fa-solid"
@@ -144,32 +121,40 @@
                   ]
                 },
                 {
-                  "id": "f0fcf04",
+                  "id": "94f0247",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 33.333
+                    "_inline_size": 50.0
                   },
                   "elements": [
                     {
-                      "id": "94f0247",
+                      "id": "f6eb414",
                       "elType": "widget",
                       "widgetType": "icon-list",
                       "isInner": false,
                       "settings": {
                         "icon_list": [
+                          {
+                            "_id": "b073109",
+                            "text": "Commercial &amp; industrial clients",
+                            "selected_icon": {
+                              "value": "fas fa-check",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "_id": "3357682",
+                            "text": "Schools &amp; educational institutions",
+                            "selected_icon": {
+                              "value": "fas fa-check",
+                              "library": "fa-solid"
+                            }
+                          },
                           {
                             "_id": "8f76acc",
-                            "text": "Municipal &amp; government",
-                            "selected_icon": {
-                              "value": "fas fa-check",
-                              "library": "fa-solid"
-                            }
-                          },
-                          {
-                            "_id": "f6eb414",
-                            "text": "Energy-intensive businesses",
+                            "text": "Renewable energy asset owners",
                             "selected_icon": {
                               "value": "fas fa-check",
                               "library": "fa-solid"

@@ -1,175 +1,177 @@
 {
   "title": "PES – About Us",
   "slug": "pes-about-us",
+  "seo": {
+    "title": "About Porter Energy Systems | Electrical & Renewable Energy Contractor",
+    "description": "New Hampshire electrical and renewable energy contractor specializing in commercial solar, utility-scale construction, battery storage and advanced energy infrastructure.",
+    "url": "/company/"
+  },
   "blocks": [
     {
       "type": "hero",
       "align": "center",
-      "height": 560,
+      "height": 640,
       "kicker": "About Porter Energy Systems",
-      "title": "About Us",
-      "text": "We are renewable energy experts specializing in solar, battery systems, EV charging, and generator installation.",
+      "title": "Electrical Expertise",
+      "accent": "Advanced Energy Solutions",
+      "tagline": "Building the infrastructure that powers tomorrow.",
+      "text": "A New Hampshire-based electrical and renewable energy contractor serving commercial, industrial, institutional, utility-scale and residential clients.",
       "button": {
-        "text": "Book An Appointment",
-        "url": "/contact-us/#book-appointment",
-        "style": "pes-btn-solid pes-align-center"
+        "text": "Explore Our Projects",
+        "url": "/projects/",
+        "style": "pes-btn-solid"
       },
-      "image": ""
+      "button2": {
+        "text": "Contact Our Team",
+        "url": "/contact-us/",
+        "style": "pes-btn"
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-solar-farm-aerial.webp"
     },
     {
-      "type": "media",
-      "label": "About Porter – Our mission",
-      "kicker": "Our Mission",
-      "title": "Your Local Renewable Energy",
-      "accent": "Solution Expert",
-      "text": "Our mission is to build the future of energy and infrastructure through integrity, craftsmanship, and innovation. We deliver high-performance electrical, solar, battery, and EV charging solutions that empower people, businesses, and communities to become more independent, resilient, and sustainable. By combining decades of hands-on expertise with forward-thinking technology, we help shape a world where energy is cleaner, smarter, and accessible to all.",
-      "button": {
-        "text": "Contact Us",
-        "url": "/contact-us/"
-      },
-      "video": ""
+      "type": "stats",
+      "items": [
+        {
+          "value": "20+",
+          "label": "Years",
+          "sub": "Electrical industry experience behind our leadership"
+        },
+        {
+          "value": "10+",
+          "label": "Years",
+          "sub": "Renewable energy experience"
+        },
+        {
+          "value": "Multi-State",
+          "sub": "Regional project capabilities: NH, MA, ME, VT, VA"
+        },
+        {
+          "value": "Licensed &amp; Insured",
+          "sub": "Electrical licensing, NABCEP certification, NFPA &amp; OSHA safety credentials"
+        }
+      ]
     },
     {
-      "type": "why",
-      "kicker": "Why Choose Us",
-      "title": "We Take Pride In Being A",
-      "accent": "Local Solar Installer",
-      "text": "A renewable energy solution and solar installer you can trust.",
+      "type": "split",
+      "layout": "image-right",
+      "title": "Built On Experience.",
+      "accent": "Driven By Excellence.",
+      "subtitle": "Our foundation is electrical contracting.",
+      "text": [
+        "Originally established as Porter Electrical Contracting, our roots are in commercial and industrial electrical wiring, troubleshooting and power infrastructure. That expertise laid the foundation for our expansion into renewable energy and our evolution into Porter Energy Systems.",
+        "Over the past decade, we have developed significant experience in residential, commercial and utility-scale solar, battery storage and integrated energy systems. We combine electrical expertise with advanced technology to deliver smarter, more reliable energy solutions."
+      ],
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-porter-crew.webp",
+      "alt": "Porter Energy Systems crew in branded shirts and hard hats at a solar and battery site",
+      "frame": "blue",
+      "image_width": 46
+    },
+    {
+      "type": "lead",
+      "stacked": true,
+      "label": "Our mission",
+      "title": "Our",
+      "accent": "Mission",
+      "text": "Deliver dependable electrical and energy infrastructure solutions through technical excellence, integrity and quality craftsmanship. We build lasting relationships and prioritize the reliability of the systems we install, long after construction is complete.",
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-solar-farm-sunset.webp",
+      "overlay": "rgba(16,16,17,0.58)"
+    },
+    {
+      "type": "info_cards",
+      "label": "Why partner with us",
+      "title": "Why Partner With",
+      "accent": "Porter Energy Systems?",
+      "per_row": 3,
+      "pop": true,
       "cards": [
         {
-          "icon": "fas fa-certificate",
-          "title": "Licensed Electricians",
-          "text": "Your solar installation and wiring not only look great, but last well beyond their expected life span."
+          "icon": "fas fa-bolt",
+          "title": "Electrical Expertise First",
+          "text": "Commercial and industrial electrical experience provides the foundation for technically complex power systems and energy infrastructure."
         },
         {
-          "icon": "fas fa-map-marker-alt",
-          "title": "Local NH Installer",
-          "text": "Based in Deerfield, NH, so the team that installs your system is the team down the road."
+          "icon": "fas fa-hard-hat",
+          "title": "Experienced Field Leadership",
+          "text": "Practical construction knowledge, qualified electrical personnel and organized field execution."
         },
         {
-          "icon": "fas fa-award",
-          "title": "15+ Years Experience",
-          "text": "Solar, battery system, EV charging and generator installation experience you can count on."
+          "icon": "fas fa-clipboard-check",
+          "title": "Quality &amp; Accountability",
+          "text": "Attention to detail, safe work practices, communication and long-term installation reliability."
         },
         {
           "icon": "fas fa-handshake",
-          "title": "Competitive Pricing",
-          "text": "We are owner-operated and confident our pricing will be competitive."
-        }
-      ],
-      "button": {
-        "text": "Book An Appointment",
-        "url": "/contact-us/#book-appointment"
-      }
-    },
-    {
-      "type": "team",
-      "kicker": "Meet The Team",
-      "title": "The People Behind",
-      "accent": "Your Power",
-      "text": "Hover or tap a card to learn more about each member of the team.",
-      "members": [
-        {
-          "name": "Team Member Name",
-          "role": "Title / Role",
-          "bio": "A short bio: background, years of experience, certifications and what they enjoy about the work.",
-          "image": ""
+          "title": "Collaborative Project Execution",
+          "text": "Work alongside developers, EPCs, engineers, general contractors and project owners."
         },
         {
-          "name": "Team Member Name",
-          "role": "Title / Role",
-          "bio": "A short bio: background, years of experience, certifications and what they enjoy about the work.",
-          "image": ""
+          "icon": "fas fa-tools",
+          "title": "Long-Term System Support",
+          "text": "Dedicated service, operations and maintenance, troubleshooting and ongoing technical support."
         },
         {
-          "name": "Team Member Name",
-          "role": "Title / Role",
-          "bio": "A short bio: background, years of experience, certifications and what they enjoy about the work.",
-          "image": ""
-        },
-        {
-          "name": "Team Member Name",
-          "role": "Title / Role",
-          "bio": "A short bio: background, years of experience, certifications and what they enjoy about the work.",
-          "image": ""
+          "icon": "fas fa-map-marked-alt",
+          "title": "Regional Expertise",
+          "text": "Based in Deerfield, New Hampshire, with hands-on project experience across our multi-state service territory."
         }
       ]
     },
     {
-      "type": "band",
+      "type": "industries",
+      "title": "Who We",
+      "accent": "Work With",
+      "per_row": 2,
+      "items": [
+        "Solar developers &amp; EPC contractors",
+        "Commercial &amp; industrial clients",
+        "Municipalities &amp; government agencies",
+        "Schools &amp; educational institutions",
+        "Engineering &amp; construction firms",
+        "Renewable energy asset owners",
+        "Residential property owners"
+      ],
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/Porter-Energy-Systems-Jobsite.png"
+    },
+    {
+      "type": "text_panel",
+      "label": "Licensed and insured",
+      "title": "Licensed. Insured.",
+      "accent": "Committed To Quality.",
+      "text": "Our commitment to quality is supported by professional electrical licensing, insurance coverage, NABCEP certification, NFPA and OSHA safety credentials and training, and adherence to applicable electrical codes.",
+      "panel": {
+        "icon": "fas fa-map-marker-alt",
+        "title": "Regional Operations",
+        "text": "Headquartered in Deerfield, NH, supporting energy projects in NH, MA, ME, VT and VA. Contact our team to discuss your project location and scope."
+      }
+    },
+    {
+      "type": "lead",
       "label": "Careers",
-      "kicker": "Careers",
-      "title": "Come Join",
-      "accent": "Our Team",
-      "text": "We are growing and looking for people who take pride in their work. See our open positions and find your place at Porter Energy Systems.",
+      "title": "Build Your Career",
+      "accent": "With Us",
+      "text": "Join a team that values skill, professional development and quality workmanship.",
       "button": {
         "text": "View Open Positions",
-        "url": "/open-positions/"
+        "url": "/open-positions/",
+        "style": "pes-btn-solid"
       },
-      "image": ""
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/PORTERVIDEO-mp4-image.jpg"
     },
     {
-      "type": "licenses",
-      "kicker": "Licenses",
-      "title": "Licensed &",
-      "accent": "Insured",
-      "text": "Every Porter Energy Systems project is installed by licensed professionals.",
-      "states": [
-        {
-          "state": "New Hampshire",
-          "licenses": [
-            "[License type – e.g. Master Electrician]",
-            "[License type]"
-          ],
-          "note": "License #: [number]"
-        },
-        {
-          "state": "[State]",
-          "licenses": [
-            "[License type]",
-            "[License type]"
-          ],
-          "note": "License #: [number]"
-        },
-        {
-          "state": "[State]",
-          "licenses": [
-            "[License type]",
-            "[License type]"
-          ],
-          "note": "License #: [number]"
-        }
-      ]
-    },
-    {
-      "type": "areas",
-      "kicker": "Service Areas",
-      "title": "Where",
-      "accent": "We Work",
-      "text": "Based in Deerfield, NH, we serve homes and businesses across these major areas.",
-      "areas": [
-        "Deerfield, NH",
-        "[City / Region]",
-        "[City / Region]",
-        "[City / Region]",
-        "[City / Region]",
-        "[City / Region]",
-        "[City / Region]",
-        "[City / Region]"
-      ],
+      "type": "cta_band",
+      "title": "Build Your Next Project",
+      "accent": "With Us",
+      "text": "Looking for an experienced electrical and renewable energy construction partner? Let’s discuss your project.",
       "button": {
-        "text": "Not Sure If We Serve You? Contact Us",
-        "url": "/contact-us/"
-      }
-    },
-    {
-      "type": "cta",
-      "title": "Book An Appointment Today",
-      "subtitle": "Powering Progress. Building Confidence.",
-      "button": {
-        "text": "Book An Appointment",
+        "text": "Discuss Your Project",
         "url": "/contact-us/#book-appointment"
-      }
+      },
+      "button2": {
+        "text": "Explore Our Projects",
+        "url": "/projects/"
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-solar-farm-sunset.webp",
+      "overlay": "rgba(16,16,17,0.66)"
     }
   ]
 }

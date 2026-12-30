@@ -5,7 +5,7 @@
   "page_settings": [],
   "content": [
     {
-      "id": "0ab5fb7",
+      "id": "c5a7e08",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -17,7 +17,7 @@
           "sizes": []
         },
         "css_classes": "pes-section pes-feature",
-        "_title": "About Porter – Our mission",
+        "_title": "Punch line + video",
         "structure": "20",
         "column_position": "middle",
         "padding": {
@@ -39,7 +39,7 @@
       },
       "elements": [
         {
-          "id": "d921c1b",
+          "id": "0d4e733",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -54,56 +54,27 @@
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Our Mission",
-                "header_size": "p",
-                "_css_classes": "pes-eyebrow"
-              },
-              "elements": []
-            },
-            {
-              "id": "64b4671",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Your Local Renewable Energy <span class=\"pes-accent\">Solution Expert</span>",
+                "title": "Punch Line <span class=\"pes-accent\">Of Why You Solve The Problem</span>",
                 "header_size": "h2",
                 "_css_classes": "pes-h2"
               },
               "elements": []
             },
             {
-              "id": "0d4e733",
+              "id": "64b4671",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "editor": "<p>Our mission is to build the future of energy and infrastructure through integrity, craftsmanship, and innovation. We deliver high-performance electrical, solar, battery, and EV charging solutions that empower people, businesses, and communities to become more independent, resilient, and sustainable. By combining decades of hands-on expertise with forward-thinking technology, we help shape a world where energy is cleaner, smarter, and accessible to all.</p>",
+                "editor": "<p>Supporting paragraph. Each page gets its own video here.</p>",
                 "_css_classes": "pes-body"
-              },
-              "elements": []
-            },
-            {
-              "id": "f9d2572",
-              "elType": "widget",
-              "widgetType": "button",
-              "isInner": false,
-              "settings": {
-                "text": "Contact Us",
-                "link": {
-                  "url": "/contact-us/",
-                  "is_external": "",
-                  "nofollow": "",
-                  "custom_attributes": ""
-                },
-                "_css_classes": "pes-btn pes-btn-more"
               },
               "elements": []
             }
           ]
         },
         {
-          "id": "e923539",
+          "id": "d921c1b",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -113,7 +84,7 @@
           },
           "elements": [
             {
-              "id": "c5a7e08",
+              "id": "f9d2572",
               "elType": "widget",
               "widgetType": "video",
               "isInner": false,

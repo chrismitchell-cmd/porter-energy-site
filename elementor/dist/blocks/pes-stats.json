@@ -5,7 +5,7 @@
   "page_settings": [],
   "content": [
     {
-      "id": "3e79560",
+      "id": "3d69d01",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -16,9 +16,9 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-stats",
+        "css_classes": "pes-section pes-stats pes-stats-4",
         "_title": "Credibility strip",
-        "structure": "30",
+        "structure": "40",
         "padding": {
           "unit": "px",
           "top": "34",
@@ -30,12 +30,12 @@
       },
       "elements": [
         {
-          "id": "be7bd8b",
+          "id": "09f8bbc",
           "elType": "column",
           "isInner": false,
           "settings": {
             "_column_size": 50,
-            "_inline_size": 33.333,
+            "_inline_size": 25.0,
             "css_classes": "pes-stat"
           },
           "elements": [
@@ -62,26 +62,38 @@
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Years of Electrical Experience",
+                "title": "Years",
                 "header_size": "p",
                 "_css_classes": "pes-stat-label"
+              },
+              "elements": []
+            },
+            {
+              "id": "be7bd8b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Electrical industry experience behind our leadership",
+                "header_size": "p",
+                "_css_classes": "pes-stat-sub"
               },
               "elements": []
             }
           ]
         },
         {
-          "id": "42e5e97",
+          "id": "e98e6a9",
           "elType": "column",
           "isInner": false,
           "settings": {
             "_column_size": 50,
-            "_inline_size": 33.333,
+            "_inline_size": 25.0,
             "css_classes": "pes-stat"
           },
           "elements": [
             {
-              "id": "09f8bbc",
+              "id": "98b4ff2",
               "elType": "widget",
               "widgetType": "counter",
               "isInner": false,
@@ -98,31 +110,43 @@
               "elements": []
             },
             {
-              "id": "98b4ff2",
+              "id": "42e5e97",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Years in Renewable Energy",
+                "title": "Years",
                 "header_size": "p",
                 "_css_classes": "pes-stat-label"
+              },
+              "elements": []
+            },
+            {
+              "id": "bc7c897",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Renewable energy experience",
+                "header_size": "p",
+                "_css_classes": "pes-stat-sub"
               },
               "elements": []
             }
           ]
         },
         {
-          "id": "b7e811f",
+          "id": "d788be3",
           "elType": "column",
           "isInner": false,
           "settings": {
             "_column_size": 50,
-            "_inline_size": 33.333,
+            "_inline_size": 25.0,
             "css_classes": "pes-stat"
           },
           "elements": [
             {
-              "id": "bc7c897",
+              "id": "b7e811f",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -134,14 +158,50 @@
               "elements": []
             },
             {
-              "id": "e98e6a9",
+              "id": "3e79560",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Construction Capabilities",
+                "title": "Regional project capabilities: NH, MA, ME, VT, VA",
                 "header_size": "p",
-                "_css_classes": "pes-stat-label"
+                "_css_classes": "pes-stat-sub"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "d2d6913",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 25.0,
+            "css_classes": "pes-stat"
+          },
+          "elements": [
+            {
+              "id": "006c398",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Licensed &amp; Insured",
+                "header_size": "p",
+                "_css_classes": "pes-stat-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "1a881db",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Electrical licensing, NABCEP certification, NFPA &amp; OSHA safety credentials",
+                "header_size": "p",
+                "_css_classes": "pes-stat-sub"
               },
               "elements": []
             }

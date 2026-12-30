@@ -16,8 +16,8 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-feature pes-feature-reverse",
-        "_title": "Split – Storage Built Around",
+        "css_classes": "pes-section pes-feature",
+        "_title": "Split – Built On Experience.",
         "structure": "20",
         "column_position": "middle",
         "padding": {
@@ -39,12 +39,70 @@
       },
       "elements": [
         {
+          "id": "76c40cf",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 54,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "a667586",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Built On Experience. <span class=\"pes-accent\">Driven By Excellence.</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "4cbceb7",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Our foundation is electrical contracting.",
+                "header_size": "h3",
+                "_css_classes": "pes-subhead"
+              },
+              "elements": []
+            },
+            {
+              "id": "4026ac8",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Originally established as Porter Electrical Contracting, our roots are in commercial and industrial electrical wiring, troubleshooting and power infrastructure. That expertise laid the foundation for our expansion into renewable energy and our evolution into Porter Energy Systems.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "71f4648",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Over the past decade, we have developed significant experience in residential, commercial and utility-scale solar, battery storage and integrated energy systems. We combine electrical expertise with advanced technology to deliver smarter, more reliable energy solutions.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
           "id": "feb7796",
           "elType": "column",
           "isInner": false,
           "settings": {
             "_column_size": 50,
-            "_inline_size": 45,
+            "_inline_size": 46,
             "content_position": "center"
           },
           "elements": [
@@ -56,96 +114,12 @@
               "settings": {
                 "image_size": "full",
                 "image": {
-                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-sol-ark-battery-rack.webp",
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-porter-crew.webp",
                   "id": "",
-                  "alt": "Rack of Sol-Ark commercial battery modules",
+                  "alt": "Porter Energy Systems crew in branded shirts and hard hats at a solar and battery site",
                   "source": "library"
                 },
                 "_css_classes": "pes-frame pes-frame-blue pes-split-photo"
-              },
-              "elements": []
-            }
-          ]
-        },
-        {
-          "id": "76c40cf",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 55,
-            "content_position": "center"
-          },
-          "elements": [
-            {
-              "id": "a667586",
-              "elType": "widget",
-              "widgetType": "heading",
-              "isInner": false,
-              "settings": {
-                "title": "Storage Built Around <span class=\"pes-accent\">Your Facility</span>",
-                "header_size": "h2",
-                "_css_classes": "pes-h2"
-              },
-              "elements": []
-            },
-            {
-              "id": "4cbceb7",
-              "elType": "widget",
-              "widgetType": "icon-box",
-              "isInner": false,
-              "settings": {
-                "selected_icon": {
-                  "value": "fas fa-car-battery",
-                  "library": "fa-solid"
-                },
-                "view": "default",
-                "position": "left",
-                "title_text": "Standalone Battery Storage",
-                "description_text": "Grid-charged storage for demand management. Solar is not required.",
-                "title_size": "h3",
-                "content_vertical_alignment": "middle",
-                "_css_classes": "pes-why-row"
-              },
-              "elements": []
-            },
-            {
-              "id": "4026ac8",
-              "elType": "widget",
-              "widgetType": "icon-box",
-              "isInner": false,
-              "settings": {
-                "selected_icon": {
-                  "value": "fas fa-solar-panel",
-                  "library": "fa-solid"
-                },
-                "view": "default",
-                "position": "left",
-                "title_text": "Solar + Battery Storage",
-                "description_text": "Store solar energy for later use and coordinate it with facility demand.",
-                "title_size": "h3",
-                "content_vertical_alignment": "middle",
-                "_css_classes": "pes-why-row"
-              },
-              "elements": []
-            },
-            {
-              "id": "71f4648",
-              "elType": "widget",
-              "widgetType": "icon-box",
-              "isInner": false,
-              "settings": {
-                "selected_icon": {
-                  "value": "fas fa-project-diagram",
-                  "library": "fa-solid"
-                },
-                "view": "default",
-                "position": "left",
-                "title_text": "Microgrids &amp; Critical Power",
-                "description_text": "Integrate storage with generation and controls for designated outage backup when appropriately designed.",
-                "title_size": "h3",
-                "content_vertical_alignment": "middle",
-                "_css_classes": "pes-why-row"
               },
               "elements": []
             }

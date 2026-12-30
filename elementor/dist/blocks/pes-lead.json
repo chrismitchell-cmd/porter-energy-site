@@ -5,7 +5,7 @@
   "page_settings": [],
   "content": [
     {
-      "id": "e668310",
+      "id": "cb1bb43",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -17,7 +17,7 @@
           "sizes": []
         },
         "css_classes": "pes-section pes-lead-section pes-lead-stacked",
-        "_title": "Take control of your energy costs",
+        "_title": "Our mission",
         "padding": {
           "unit": "px",
           "top": "90",
@@ -37,7 +37,7 @@
       },
       "elements": [
         {
-          "id": "36a4118",
+          "id": "642e6e3",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -51,7 +51,7 @@
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Take Control <span class=\"pes-accent\">Of Your Energy Costs</span>",
+                "title": "Our <span class=\"pes-accent\">Mission</span>",
                 "header_size": "h2",
                 "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
@@ -63,36 +63,8 @@
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "editor": "<p>Battery storage does more than provide backup power. It can help businesses manage when they buy electricity, reduce demand-related costs and protect critical operations.</p>",
+                "editor": "<p>Deliver dependable electrical and energy infrastructure solutions through technical excellence, integrity and quality craftsmanship. We build lasting relationships and prioritize the reliability of the systems we install, long after construction is complete.</p>",
                 "_css_classes": "pes-lead pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "642e6e3",
-              "elType": "widget",
-              "widgetType": "text-editor",
-              "isInner": false,
-              "settings": {
-                "editor": "<p>We tailor storage to facility loads, utility rates and operating needs for commercial, industrial, institutional and municipal facilities throughout New England.</p>",
-                "_css_classes": "pes-lead pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "cb1bb43",
-              "elType": "widget",
-              "widgetType": "button",
-              "isInner": false,
-              "settings": {
-                "text": "More About Us",
-                "link": {
-                  "url": "/about-us/",
-                  "is_external": "",
-                  "nofollow": "",
-                  "custom_attributes": ""
-                },
-                "_css_classes": "pes-btn pes-btn-more"
               },
               "elements": []
             }

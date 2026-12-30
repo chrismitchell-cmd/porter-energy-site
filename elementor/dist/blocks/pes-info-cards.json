@@ -5,7 +5,7 @@
   "page_settings": [],
   "content": [
     {
-      "id": "189321a",
+      "id": "495cdbc",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -16,11 +16,11 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-info",
-        "_title": "Solar Service & Support – who it's for",
+        "css_classes": "pes-section pes-info pes-info-pop",
+        "_title": "Why partner with us",
         "padding": {
           "unit": "px",
-          "top": "10",
+          "top": "90",
           "right": "0",
           "bottom": "100",
           "left": "0",
@@ -29,7 +29,7 @@
       },
       "elements": [
         {
-          "id": "c6636bf",
+          "id": "ee2866e",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -38,18 +38,19 @@
           },
           "elements": [
             {
-              "id": "c83d395",
+              "id": "0702653",
               "elType": "widget",
-              "widgetType": "text-editor",
+              "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "editor": "<p>Whether your system needs a routine checkup, monitoring assistance or a new service provider, our licensed electrical professionals help you understand its condition and plan the next step.</p>",
-                "_css_classes": "pes-lead pes-center"
+                "title": "Why Partner With <span class=\"pes-accent\">Porter Energy Systems?</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
               "elements": []
             },
             {
-              "id": "3770469",
+              "id": "82a2780",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -61,7 +62,7 @@
                   "sizes": []
                 },
                 "css_classes": "pes-card-grid",
-                "structure": "20"
+                "structure": "30"
               },
               "elements": [
                 {
@@ -70,7 +71,7 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50.0
+                    "_inline_size": 33.333
                   },
                   "elements": [
                     {
@@ -80,13 +81,13 @@
                       "isInner": false,
                       "settings": {
                         "selected_icon": {
-                          "value": "fas fa-home",
+                          "value": "fas fa-bolt",
                           "library": "fa-solid"
                         },
                         "view": "default",
                         "position": "top",
-                        "title_text": "Residential solar owners",
-                        "description_text": "System checkups, production concerns, monitoring access and support when your original installer is unavailable.",
+                        "title_text": "Electrical Expertise First",
+                        "description_text": "Commercial and industrial electrical experience provides the foundation for technically complex power systems and energy infrastructure.",
                         "title_size": "h3",
                         "content_vertical_alignment": "middle",
                         "_css_classes": "pes-contact-card pes-info-card"
@@ -101,7 +102,7 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50.0
+                    "_inline_size": 33.333
                   },
                   "elements": [
                     {
@@ -111,13 +112,155 @@
                       "isInner": false,
                       "settings": {
                         "selected_icon": {
-                          "value": "fas fa-building",
+                          "value": "fas fa-hard-hat",
                           "library": "fa-solid"
                         },
                         "view": "default",
                         "position": "top",
-                        "title_text": "Commercial solar owners",
-                        "description_text": "System assessments, production review, monitoring assistance and service planning for existing PV assets.",
+                        "title_text": "Experienced Field Leadership",
+                        "description_text": "Practical construction knowledge, qualified electrical personnel and organized field execution.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "3770469",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "c83d395",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-clipboard-check",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Quality &amp; Accountability",
+                        "description_text": "Attention to detail, safe work practices, communication and long-term installation reliability.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "a5a9feb",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "189321a",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "c6636bf",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-handshake",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Collaborative Project Execution",
+                        "description_text": "Work alongside developers, EPCs, engineers, general contractors and project owners.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "5424dfa",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "0a9929e",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-tools",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Long-Term System Support",
+                        "description_text": "Dedicated service, operations and maintenance, troubleshooting and ongoing technical support.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "167bce7",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "de19933",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-map-marked-alt",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Regional Expertise",
+                        "description_text": "Based in Deerfield, New Hampshire, with hands-on project experience across our multi-state service territory.",
                         "title_size": "h3",
                         "content_vertical_alignment": "middle",
                         "_css_classes": "pes-contact-card pes-info-card"

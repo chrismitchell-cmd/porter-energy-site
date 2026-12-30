@@ -2772,6 +2772,62 @@ html:has(.pes-jump) { scroll-behavior: smooth; }
 .elementor .pes-stat-tiles .pes-stat-label .elementor-heading-title { font: 600 16px/1.4 var(--pes-font-body); color: var(--pes-white) !important; margin-top: 10px; }
 .elementor .pes-stats-inline.pes-stat-tiles { border: 0; }
 
+/* residential gallery – photo cards */
+.elementor .pes-gallery-pop .pes-gallery { margin-top: 40px; }
+.elementor .pes-gallery-card > .elementor-widget-wrap {
+  position: relative; padding: 0 !important; margin: 0 10px; overflow: hidden; background: #201e1e;
+  clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 26px 100%, 0 calc(100% - 26px));
+  transition: transform 0.35s, box-shadow 0.35s;
+}
+.elementor .pes-gallery-card > .elementor-widget-wrap::after {
+  content: ""; position: absolute; inset: 0; padding: 2px; background: var(--pes-gradient); clip-path: inherit;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+  pointer-events: none; opacity: 0.55; transition: opacity 0.35s;
+}
+.elementor .pes-gallery-card:hover > .elementor-widget-wrap { transform: translateY(-8px); }
+.elementor .pes-gallery-card:hover > .elementor-widget-wrap::after { opacity: 1; }
+.elementor .pes-gallery-card .elementor-widget { margin-bottom: 0 !important; }
+.elementor .pes-gallery-card .pes-gallery-img img { display: block; aspect-ratio: 4 / 4.6; object-fit: cover; }
+.elementor .pes-gallery-card:hover .pes-gallery-img img { transform: scale(1.06); }
+.elementor .pes-gallery-bar-in {
+  position: relative; display: flex; align-items: center; gap: 14px; padding: 18px 22px 20px;
+  background: linear-gradient(160deg, #2a2626, #1e1c1c);
+}
+.elementor .pes-gallery-bar-in::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--pes-gradient); }
+.elementor .pes-gallery-ico {
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%;
+  background: var(--pes-gradient); color: #1a1818; font-size: 19px; box-shadow: 0 0 22px rgba(234, 162, 78, 0.35);
+}
+.elementor .pes-gallery-bar-txt { font: 700 19px/1.25 var(--pes-font-head); color: var(--pes-white); }
+.elementor .pes-gallery-pop .pes-btn-more { margin-top: 40px; }
+
+/* battery backup diagram – gradient boxes, glowing icons, panels */
+.elementor .pes-flow-section .pes-flow-box {
+  position: relative; border: 0 !important; background: rgba(24, 23, 23, 0.9); padding: 30px 18px 26px;
+  clip-path: polygon(18px 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%, 0 18px);
+  transition: transform 0.3s;
+}
+.elementor .pes-flow-section .pes-flow-box::before {
+  content: ""; position: absolute; inset: 0; padding: 2px; background: var(--pes-gradient); clip-path: inherit;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+  pointer-events: none;
+}
+.elementor .pes-flow-section .pes-flow-box:hover { transform: translateY(-6px); }
+.elementor .pes-flow-ico {
+  display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; margin-bottom: 10px; border-radius: 50%;
+  background: var(--pes-gradient); color: #1a1818; font-size: 26px; box-shadow: 0 0 30px rgba(234, 162, 78, 0.45);
+}
+.elementor .pes-flow-section .pes-flow-box .pes-flow-ico { font-size: 27px; color: #1a1818; }
+.elementor .pes-flow-section .pes-flow-box strong { font-size: 18px; }
+.elementor .pes-flow-section .pes-flow-box span:not(.pes-flow-ico) { color: var(--pes-white); font-size: 15.5px; }
+.elementor .pes-flow-section .pes-flow-arrow { width: 56px; height: 18px; filter: drop-shadow(0 0 6px rgba(234, 162, 78, 0.6)); }
+.elementor .pes-flow-qa { margin-top: 10px; }
+.elementor .pes-flow-qa .pes-list-panel > .elementor-widget-wrap { padding-bottom: 24px !important; }
+@media (max-width: 767px) {
+  .elementor .pes-gallery-card > .elementor-widget-wrap { margin: 0 0 18px; }
+  .elementor .pes-flow-qa .pes-list-panel + .pes-list-panel > .elementor-widget-wrap { margin-top: 18px; }
+}
+
 /* recent projects – Projects page cards */
 .elementor .pes-proj-section .pes-proj-row { margin-top: 34px; }
 .elementor .pes-proj-section .elementor-widget-button { margin-top: 34px; }

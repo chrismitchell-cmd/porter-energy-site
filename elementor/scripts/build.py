@@ -1069,19 +1069,26 @@ def block_checklist_split(ids, b):
 def block_gallery(ids, b):
     """Photo gallery – framed photos with captions, one row (two per row on phones)."""
     n = len(b["photos"])
+    pop = b.get("pop")
     cols = []
     for ph in b["photos"]:
-        col = column(ids, round(100 / n, 3), [
-            image(ids, ph["url"], "pes-frame pes-gallery-img", ph["caption"]),
-            heading(ids, ph["caption"], "p", "pes-gallery-cap"),
-        ], "pes-gallery-item", _inline_size_mobile=50)
-        cols.append(col)
+        if pop:  # photo cards: even photos, caption bar with an icon, hover lift
+            body = [image(ids, ph["url"], "pes-gallery-img", ph["caption"]),
+                    widget(ids, "html", "pes-gallery-bar", html=(
+                        f'<div class="pes-gallery-bar-in"><span class="pes-gallery-ico">{fa_svg(ph["icon"])}</span>'
+                        f'<span class="pes-gallery-bar-txt">{ph["caption"]}</span></div>'))]
+            cls = "pes-gallery-item pes-gallery-card"
+        else:
+            body = [image(ids, ph["url"], "pes-frame pes-gallery-img", ph["caption"]),
+                    heading(ids, ph["caption"], "p", "pes-gallery-cap")]
+            cls = "pes-gallery-item"
+        cols.append(column(ids, round(100 / n, 3), body, cls, _inline_size_mobile=100 if pop else 50))
     return section(ids, [column(ids, 100, [
         heading(ids, f'<span>{two_tone(b["title"], b.get("accent"))}</span>', "h2", "pes-title-circuit"),
         text(ids, b["text"], "pes-lead pes-center"),
         section(ids, cols, "pes-gallery", inner=True, gap="narrow", structure=f"{n}0"),
     ] + ([button(ids, b["button"], "pes-btn pes-btn-more pes-align-center")] if b.get("button") else []))],
-        "pes-section pes-gallery-section", title="Gallery – " + b["title"],
+        "pes-section pes-gallery-section" + (" pes-gallery-pop" if pop else ""), title="Gallery – " + b["title"],
         padding=box(100, 0, 110, 0), **anchor(b))
 
 
@@ -1352,9 +1359,10 @@ def block_two_lists(ids, b):
 def block_flow(ids, b):
     """How backup works – three boxes joined by arrows, then two Q&A columns."""
     steps = '<span class="pes-flow-arrow" aria-hidden="true"></span>'.join(
-        f'<div class="pes-flow-box">{fa_svg(s["icon"])}<strong>{s["title"]}</strong>'
+        f'<div class="pes-flow-box"><span class="pes-flow-ico">{fa_svg(s["icon"])}</span><strong>{s["title"]}</strong>'
         f'<span>{s["text"]}</span></div>' for s in b["steps"])
-    qa = [column(ids, 50, [heading(ids, q["q"], "h3", "pes-h4 pes-accent-title"), text(ids, q["a"])])
+    qa = [column(ids, 50, [icon_box(ids, q.get("icon", "fas fa-question"), "pes-panel-head", q["q"], "",
+                                    position="left", title_tag="h3"), text(ids, q["a"])], "pes-list-panel")
           for q in b["qa"]]
     return section(ids, [column(ids, 100, head_widgets(ids, b, center=False) + [
         widget(ids, "html", "pes-flow-widget", html=f'<div class="pes-flow">{steps}</div>'),

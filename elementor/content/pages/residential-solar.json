@@ -75,21 +75,25 @@
       "photos": [
         {
           "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/462595ba-3c01-4406-aae8-a2234f21f4d3.jpg",
-          "caption": "Rooftop solar"
+          "caption": "Rooftop solar",
+          "icon": "fas fa-home"
         },
         {
           "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/battery-franklin-x-2.webp",
-          "caption": "Battery storage"
+          "caption": "Battery storage",
+          "icon": "fas fa-car-battery"
         },
         {
           "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/cd6aca5a-e690-4d38-a5e0-4c18952ef33f.jpg",
-          "caption": "Ground-mounted solar"
+          "caption": "Ground-mounted solar",
+          "icon": "fas fa-solar-panel"
         }
       ],
       "button": {
         "text": "View Our Recent Projects",
         "url": "/projects/"
-      }
+      },
+      "pop": true
     },
     {
       "type": "flow",
@@ -116,11 +120,13 @@
       "qa": [
         {
           "q": "What can it run?",
-          "a": "Refrigerators, lighting, Wi-Fi and other selected loads. Larger systems can support more, subject to electrical capacity and power requirements."
+          "a": "Refrigerators, lighting, Wi-Fi and other selected loads. Larger systems can support more, subject to electrical capacity and power requirements.",
+          "icon": "fas fa-plug"
         },
         {
           "q": "How long will it last?",
-          "a": "Runtime depends on how much energy is stored, how much you use and whether the system can recharge. We size backup for your priorities."
+          "a": "Runtime depends on how much energy is stored, how much you use and whether the system can recharge. We size backup for your priorities.",
+          "icon": "fas fa-hourglass-half"
         }
       ],
       "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/battery-franklin-x-2.webp"
@@ -218,32 +224,10 @@
       ]
     },
     {
-      "type": "quotes",
-      "title": "What Our",
-      "accent": "Customers Say",
-      "quotes": [
-        {
-          "source": "Google Review",
-          "text": "... a solution that exceeded our expectations by adding a Franklin back up battery system.",
-          "name": "Sheryl Anderson"
-        },
-        {
-          "source": "Google Review",
-          "text": "Their team was organized, efficient, and professional.",
-          "name": "Stephen Lee"
-        }
-      ],
-      "badges": [
-        {
-          "url": "https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-25yr-workmanship2x-2.png",
-          "alt": "25-Year Workmanship Warranty"
-        },
-        {
-          "url": "https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-1yr-labor2x-2.png",
-          "alt": "1-Year Labor Warranty – Satisfaction Guaranteed"
-        }
-      ],
-      "note": "Warranty coverage varies by project and written terms."
+      "type": "testimonials",
+      "kicker": "Hear From Our Customers",
+      "title": "What Our Customers Say About Us",
+      "shortcode": "[trustindex no-registration=google]"
     },
     {
       "type": "cta_band",

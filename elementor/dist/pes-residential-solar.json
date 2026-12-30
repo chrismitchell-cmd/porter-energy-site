@@ -495,7 +495,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-gallery-section",
+        "css_classes": "pes-section pes-gallery-section pes-gallery-pop",
         "_title": "Gallery – Solar Designed",
         "padding": {
           "unit": "px",
@@ -562,8 +562,8 @@
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-gallery-item",
-                    "_inline_size_mobile": 50
+                    "css_classes": "pes-gallery-item pes-gallery-card",
+                    "_inline_size_mobile": 100
                   },
                   "elements": [
                     {
@@ -579,19 +579,18 @@
                           "alt": "Rooftop solar",
                           "source": "library"
                         },
-                        "_css_classes": "pes-frame pes-gallery-img"
+                        "_css_classes": "pes-gallery-img"
                       },
                       "elements": []
                     },
                     {
                       "id": "bf9259a",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "title": "Rooftop solar",
-                        "header_size": "p",
-                        "_css_classes": "pes-gallery-cap"
+                        "html": "<div class=\"pes-gallery-bar-in\"><span class=\"pes-gallery-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 576 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M280.37 148.26L96 300.11V464a16 16 0 0 0 16 16l112.06-.29a16 16 0 0 0 15.92-16V368a16 16 0 0 1 16-16h64a16 16 0 0 1 16 16v95.64a16 16 0 0 0 16 16.05L464 480a16 16 0 0 0 16-16V300L295.67 148.26a12.19 12.19 0 0 0-15.3 0zM571.6 251.47L488 182.56V44.05a12 12 0 0 0-12-12h-56a12 12 0 0 0-12 12v72.61L318.47 43a48 48 0 0 0-61 0L4.34 251.47a12 12 0 0 0-1.6 16.9l25.5 31A12 12 0 0 0 45.15 301l235.22-193.74a12.19 12.19 0 0 1 15.3 0L530.9 301a12 12 0 0 0 16.9-1.6l25.5-31a12 12 0 0 0-1.7-16.93z\"/></svg></span><span class=\"pes-gallery-bar-txt\">Rooftop solar</span></div>",
+                        "_css_classes": "pes-gallery-bar"
                       },
                       "elements": []
                     }
@@ -604,8 +603,8 @@
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-gallery-item",
-                    "_inline_size_mobile": 50
+                    "css_classes": "pes-gallery-item pes-gallery-card",
+                    "_inline_size_mobile": 100
                   },
                   "elements": [
                     {
@@ -621,19 +620,18 @@
                           "alt": "Battery storage",
                           "source": "library"
                         },
-                        "_css_classes": "pes-frame pes-gallery-img"
+                        "_css_classes": "pes-gallery-img"
                       },
                       "elements": []
                     },
                     {
                       "id": "e6ab16d",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "title": "Battery storage",
-                        "header_size": "p",
-                        "_css_classes": "pes-gallery-cap"
+                        "html": "<div class=\"pes-gallery-bar-in\"><span class=\"pes-gallery-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 512 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M480 128h-32V80c0-8.84-7.16-16-16-16h-96c-8.84 0-16 7.16-16 16v48H192V80c0-8.84-7.16-16-16-16H80c-8.84 0-16 7.16-16 16v48H32c-17.67 0-32 14.33-32 32v256c0 17.67 14.33 32 32 32h448c17.67 0 32-14.33 32-32V160c0-17.67-14.33-32-32-32zM192 264c0 4.42-3.58 8-8 8H72c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h112c4.42 0 8 3.58 8 8v16zm256 0c0 4.42-3.58 8-8 8h-40v40c0 4.42-3.58 8-8 8h-16c-4.42 0-8-3.58-8-8v-40h-40c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h40v-40c0-4.42 3.58-8 8-8h16c4.42 0 8 3.58 8 8v40h40c4.42 0 8 3.58 8 8v16z\"/></svg></span><span class=\"pes-gallery-bar-txt\">Battery storage</span></div>",
+                        "_css_classes": "pes-gallery-bar"
                       },
                       "elements": []
                     }
@@ -646,8 +644,8 @@
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-gallery-item",
-                    "_inline_size_mobile": 50
+                    "css_classes": "pes-gallery-item pes-gallery-card",
+                    "_inline_size_mobile": 100
                   },
                   "elements": [
                     {
@@ -663,19 +661,18 @@
                           "alt": "Ground-mounted solar",
                           "source": "library"
                         },
-                        "_css_classes": "pes-frame pes-gallery-img"
+                        "_css_classes": "pes-gallery-img"
                       },
                       "elements": []
                     },
                     {
                       "id": "44d68bd",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "title": "Ground-mounted solar",
-                        "header_size": "p",
-                        "_css_classes": "pes-gallery-cap"
+                        "html": "<div class=\"pes-gallery-bar-in\"><span class=\"pes-gallery-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 640 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M431.98 448.01l-47.97.05V416h-128v32.21l-47.98.05c-8.82.01-15.97 7.16-15.98 15.99l-.05 31.73c-.01 8.85 7.17 16.03 16.02 16.02l223.96-.26c8.82-.01 15.97-7.16 15.98-15.98l.04-31.73c.01-8.85-7.17-16.03-16.02-16.02zM585.2 26.74C582.58 11.31 568.99 0 553.06 0H86.93C71 0 57.41 11.31 54.79 26.74-3.32 369.16.04 348.08.03 352c-.03 17.32 14.29 32 32.6 32h574.74c18.23 0 32.51-14.56 32.59-31.79.02-4.08 3.35 16.95-54.76-325.47zM259.83 64h120.33l9.77 96H250.06l9.77-96zm-75.17 256H71.09L90.1 208h105.97l-11.41 112zm16.29-160H98.24l16.29-96h96.19l-9.77 96zm32.82 160l11.4-112h149.65l11.4 112H233.77zm195.5-256h96.19l16.29 96H439.04l-9.77-96zm26.06 256l-11.4-112H549.9l19.01 112H455.33z\"/></svg></span><span class=\"pes-gallery-bar-txt\">Ground-mounted solar</span></div>",
+                        "_css_classes": "pes-gallery-bar"
                       },
                       "elements": []
                     }
@@ -777,7 +774,7 @@
               "widgetType": "html",
               "isInner": false,
               "settings": {
-                "html": "<div class=\"pes-flow\"><div class=\"pes-flow-box\"><svg class=\"pes-ico\" viewBox=\"0 0 640 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M431.98 448.01l-47.97.05V416h-128v32.21l-47.98.05c-8.82.01-15.97 7.16-15.98 15.99l-.05 31.73c-.01 8.85 7.17 16.03 16.02 16.02l223.96-.26c8.82-.01 15.97-7.16 15.98-15.98l.04-31.73c.01-8.85-7.17-16.03-16.02-16.02zM585.2 26.74C582.58 11.31 568.99 0 553.06 0H86.93C71 0 57.41 11.31 54.79 26.74-3.32 369.16.04 348.08.03 352c-.03 17.32 14.29 32 32.6 32h574.74c18.23 0 32.51-14.56 32.59-31.79.02-4.08 3.35 16.95-54.76-325.47zM259.83 64h120.33l9.77 96H250.06l9.77-96zm-75.17 256H71.09L90.1 208h105.97l-11.41 112zm16.29-160H98.24l16.29-96h96.19l-9.77 96zm32.82 160l11.4-112h149.65l11.4 112H233.77zm195.5-256h96.19l16.29 96H439.04l-9.77-96zm26.06 256l-11.4-112H549.9l19.01 112H455.33z\"/></svg><strong>Solar or Grid</strong><span>Charges the battery</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><svg class=\"pes-ico\" viewBox=\"0 0 512 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M480 128h-32V80c0-8.84-7.16-16-16-16h-96c-8.84 0-16 7.16-16 16v48H192V80c0-8.84-7.16-16-16-16H80c-8.84 0-16 7.16-16 16v48H32c-17.67 0-32 14.33-32 32v256c0 17.67 14.33 32 32 32h448c17.67 0 32-14.33 32-32V160c0-17.67-14.33-32-32-32zM192 264c0 4.42-3.58 8-8 8H72c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h112c4.42 0 8 3.58 8 8v16zm256 0c0 4.42-3.58 8-8 8h-40v40c0 4.42-3.58 8-8 8h-16c-4.42 0-8-3.58-8-8v-40h-40c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h40v-40c0-4.42 3.58-8 8-8h16c4.42 0 8 3.58 8 8v40h40c4.42 0 8 3.58 8 8v16z\"/></svg><strong>Battery Storage</strong><span>Stores electricity</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><svg class=\"pes-ico\" viewBox=\"0 0 576 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M280.37 148.26L96 300.11V464a16 16 0 0 0 16 16l112.06-.29a16 16 0 0 0 15.92-16V368a16 16 0 0 1 16-16h64a16 16 0 0 1 16 16v95.64a16 16 0 0 0 16 16.05L464 480a16 16 0 0 0 16-16V300L295.67 148.26a12.19 12.19 0 0 0-15.3 0zM571.6 251.47L488 182.56V44.05a12 12 0 0 0-12-12h-56a12 12 0 0 0-12 12v72.61L318.47 43a48 48 0 0 0-61 0L4.34 251.47a12 12 0 0 0-1.6 16.9l25.5 31A12 12 0 0 0 45.15 301l235.22-193.74a12.19 12.19 0 0 1 15.3 0L530.9 301a12 12 0 0 0 16.9-1.6l25.5-31a12 12 0 0 0-1.7-16.93z\"/></svg><strong>Your Home</strong><span>Powers selected loads</span></div></div>",
+                "html": "<div class=\"pes-flow\"><div class=\"pes-flow-box\"><span class=\"pes-flow-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 640 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M431.98 448.01l-47.97.05V416h-128v32.21l-47.98.05c-8.82.01-15.97 7.16-15.98 15.99l-.05 31.73c-.01 8.85 7.17 16.03 16.02 16.02l223.96-.26c8.82-.01 15.97-7.16 15.98-15.98l.04-31.73c.01-8.85-7.17-16.03-16.02-16.02zM585.2 26.74C582.58 11.31 568.99 0 553.06 0H86.93C71 0 57.41 11.31 54.79 26.74-3.32 369.16.04 348.08.03 352c-.03 17.32 14.29 32 32.6 32h574.74c18.23 0 32.51-14.56 32.59-31.79.02-4.08 3.35 16.95-54.76-325.47zM259.83 64h120.33l9.77 96H250.06l9.77-96zm-75.17 256H71.09L90.1 208h105.97l-11.41 112zm16.29-160H98.24l16.29-96h96.19l-9.77 96zm32.82 160l11.4-112h149.65l11.4 112H233.77zm195.5-256h96.19l16.29 96H439.04l-9.77-96zm26.06 256l-11.4-112H549.9l19.01 112H455.33z\"/></svg></span><strong>Solar or Grid</strong><span>Charges the battery</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><span class=\"pes-flow-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 512 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M480 128h-32V80c0-8.84-7.16-16-16-16h-96c-8.84 0-16 7.16-16 16v48H192V80c0-8.84-7.16-16-16-16H80c-8.84 0-16 7.16-16 16v48H32c-17.67 0-32 14.33-32 32v256c0 17.67 14.33 32 32 32h448c17.67 0 32-14.33 32-32V160c0-17.67-14.33-32-32-32zM192 264c0 4.42-3.58 8-8 8H72c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h112c4.42 0 8 3.58 8 8v16zm256 0c0 4.42-3.58 8-8 8h-40v40c0 4.42-3.58 8-8 8h-16c-4.42 0-8-3.58-8-8v-40h-40c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h40v-40c0-4.42 3.58-8 8-8h16c4.42 0 8 3.58 8 8v40h40c4.42 0 8 3.58 8 8v16z\"/></svg></span><strong>Battery Storage</strong><span>Stores electricity</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><span class=\"pes-flow-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 576 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M280.37 148.26L96 300.11V464a16 16 0 0 0 16 16l112.06-.29a16 16 0 0 0 15.92-16V368a16 16 0 0 1 16-16h64a16 16 0 0 1 16 16v95.64a16 16 0 0 0 16 16.05L464 480a16 16 0 0 0 16-16V300L295.67 148.26a12.19 12.19 0 0 0-15.3 0zM571.6 251.47L488 182.56V44.05a12 12 0 0 0-12-12h-56a12 12 0 0 0-12 12v72.61L318.47 43a48 48 0 0 0-61 0L4.34 251.47a12 12 0 0 0-1.6 16.9l25.5 31A12 12 0 0 0 45.15 301l235.22-193.74a12.19 12.19 0 0 1 15.3 0L530.9 301a12 12 0 0 0 16.9-1.6l25.5-31a12 12 0 0 0-1.7-16.93z\"/></svg></span><strong>Your Home</strong><span>Powers selected loads</span></div></div>",
                 "_css_classes": "pes-flow-widget"
               },
               "elements": []
@@ -804,18 +801,27 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50
+                    "_inline_size": 50,
+                    "css_classes": "pes-list-panel"
                   },
                   "elements": [
                     {
                       "id": "9bb444c",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
-                        "title": "What can it run?",
-                        "header_size": "h3",
-                        "_css_classes": "pes-h4 pes-accent-title"
+                        "selected_icon": {
+                          "value": "fas fa-plug",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "What can it run?",
+                        "description_text": "",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-panel-head"
                       },
                       "elements": []
                     },
@@ -838,18 +844,27 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50
+                    "_inline_size": 50,
+                    "css_classes": "pes-list-panel"
                   },
                   "elements": [
                     {
                       "id": "3d8ce16",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
-                        "title": "How long will it last?",
-                        "header_size": "h3",
-                        "_css_classes": "pes-h4 pes-accent-title"
+                        "selected_icon": {
+                          "value": "fas fa-hourglass-half",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "How long will it last?",
+                        "description_text": "",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-panel-head"
                       },
                       "elements": []
                     },
@@ -1465,7 +1480,7 @@
       ]
     },
     {
-      "id": "bc38554",
+      "id": "104c9d2",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1476,20 +1491,20 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-quotes-section",
+        "css_classes": "pes-section",
         "_title": "Testimonials",
         "padding": {
           "unit": "px",
           "top": "90",
           "right": "0",
-          "bottom": "80",
+          "bottom": "60",
           "left": "0",
           "isLinked": false
         }
       },
       "elements": [
         {
-          "id": "961eefc",
+          "id": "46f58df",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1498,87 +1513,37 @@
           },
           "elements": [
             {
-              "id": "8c2047b",
+              "id": "b65054c",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "<span>What Our <span class=\"pes-accent\">Customers Say</span></span>",
+                "title": "Hear From Our Customers",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "c2ec6ca",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "What Our Customers Say About Us",
                 "header_size": "h2",
                 "_css_classes": "pes-title-circuit"
               },
               "elements": []
             },
             {
-              "id": "098e7c6",
-              "elType": "section",
-              "isInner": true,
-              "settings": {
-                "layout": "boxed",
-                "gap": "extended",
-                "content_width": {
-                  "unit": "px",
-                  "size": 1140,
-                  "sizes": []
-                },
-                "css_classes": "pes-card-grid",
-                "structure": "20"
-              },
-              "elements": [
-                {
-                  "id": "c2ec6ca",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 50.0
-                  },
-                  "elements": [
-                    {
-                      "id": "b65054c",
-                      "elType": "widget",
-                      "widgetType": "html",
-                      "isInner": false,
-                      "settings": {
-                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><svg class=\"pes-ico\" viewBox=\"0 0 488 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z\"/></svg> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“... a solution that exceeded our expectations by adding a Franklin back up battery system.”</blockquote><figcaption>Sheryl Anderson</figcaption></figure>",
-                        "_css_classes": "pes-quote-widget"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "46f58df",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 50.0
-                  },
-                  "elements": [
-                    {
-                      "id": "670202c",
-                      "elType": "widget",
-                      "widgetType": "html",
-                      "isInner": false,
-                      "settings": {
-                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><svg class=\"pes-ico\" viewBox=\"0 0 488 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z\"/></svg> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“Their team was organized, efficient, and professional.”</blockquote><figcaption>Stephen Lee</figcaption></figure>",
-                        "_css_classes": "pes-quote-widget"
-                      },
-                      "elements": []
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "104c9d2",
+              "id": "670202c",
               "elType": "widget",
-              "widgetType": "html",
+              "widgetType": "shortcode",
               "isInner": false,
               "settings": {
-                "html": "<div class=\"pes-badge-row\"><img src=\"https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-25yr-workmanship2x-2.png\" alt=\"25-Year Workmanship Warranty\" width=\"110\" height=\"110\"\"><img src=\"https://porterenergysystems.com/wp-content/uploads/2026/10/pes-badge-1yr-labor2x-2.png\" alt=\"1-Year Labor Warranty – Satisfaction Guaranteed\" width=\"110\" height=\"110\"\"><p>Warranty coverage varies by project and written terms.</p></div>",
-                "_css_classes": "pes-badges-widget"
+                "shortcode": "[trustindex no-registration=google]",
+                "_css_classes": "pes-reviews"
               },
               "elements": []
             }
@@ -1587,7 +1552,7 @@
       ]
     },
     {
-      "id": "70939a1",
+      "id": "05f8c53",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1630,7 +1595,7 @@
       },
       "elements": [
         {
-          "id": "9748752",
+          "id": "bc38554",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1639,7 +1604,7 @@
           },
           "elements": [
             {
-              "id": "05f8c53",
+              "id": "8c2047b",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -1651,7 +1616,7 @@
               "elements": []
             },
             {
-              "id": "f26f5e6",
+              "id": "098e7c6",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -1670,7 +1635,7 @@
               "elements": []
             },
             {
-              "id": "2b93fc8",
+              "id": "961eefc",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,

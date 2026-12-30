@@ -471,7 +471,7 @@
                   "alt": "Porter Energy Systems crew in branded shirts and hard hats at a solar and battery site",
                   "source": "library"
                 },
-                "_css_classes": "pes-frame pes-frame-blue pes-split-photo"
+                "_css_classes": "pes-frame pes-frame-blue pes-split-photo pes-photo-full"
               },
               "elements": []
             }
@@ -510,10 +510,10 @@
           "isLinked": false
         },
         "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(16,16,17,0.58)",
+        "background_overlay_color": "rgba(16,16,17,0.74)",
         "background_background": "classic",
         "background_image": {
-          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-solar-farm-sunset.webp",
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cs-commercial-rooftop.webp",
           "id": "",
           "source": "library"
         },
@@ -1271,7 +1271,7 @@
           "id": "",
           "source": "library"
         },
-        "background_position": "center center",
+        "background_position": "bottom center",
         "background_size": "cover"
       },
       "elements": [

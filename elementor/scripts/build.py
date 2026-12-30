@@ -1248,7 +1248,8 @@ def block_split(ids, b):
         copy.append(icon_box(ids, f.get("icon", "fas fa-bolt"), "pes-why-row", f["title"], f["text"],
                              position="left", title_tag="h3"))
     copy += buttons(ids, b)
-    media_w = [image(ids, b["image"], frame_classes(b) + " pes-split-photo", b.get("alt", b.get("title", "")))]
+    media_w = [image(ids, b["image"], frame_classes(b) + " pes-split-photo" + (" pes-photo-full" if b.get("image_full") else ""),
+                     b.get("alt", b.get("title", "")))]
     if b.get("caption"):
         media_w.append(heading(ids, b["caption"], "p", "pes-photo-caption"))
     if b.get("media_button"):
@@ -1576,6 +1577,8 @@ def build(content_path, seen_blocks):
         if b.get("band"):  # darkened photo behind the section, gradient lines top and bottom
             sec["settings"].update(bg_image(b["band"], b.get("overlay", "rgba(16,16,17,0.86)")))
             sec["settings"]["css_classes"] = sec["settings"].get("css_classes", "") + " pes-band pes-band-photo"
+        if b.get("bg_position"):  # e.g. "bottom center" to show the ground rather than the sky
+            sec["settings"]["background_position"] = b["bg_position"]
         if b.get("divider"):
             sec["settings"]["css_classes"] = (sec["settings"].get("css_classes", "") + " pes-divider").strip()
         content.append(sec)
@@ -1670,7 +1673,7 @@ def render(el):
         if not bg_url and "pes-band" in s.get("css_classes", ""):
             bg_url = "img/band.jpg"
         if bg_url:
-            style.append(f"background-image:url({bg_url});background-size:cover;background-position:center")
+            style.append(f"background-image:url({bg_url});background-size:cover;background-position:{s.get('background_position', 'center center')}")
         overlay = ""
         if s.get("background_overlay_background") == "classic":
             overlay = f'<div class="elementor-background-overlay" style="background:{s["background_overlay_color"]}"></div>'

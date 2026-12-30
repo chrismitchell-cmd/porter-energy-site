@@ -64,7 +64,8 @@
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-porter-crew.webp",
       "alt": "Porter Energy Systems crew in branded shirts and hard hats at a solar and battery site",
       "frame": "blue",
-      "image_width": 46
+      "image_width": 46,
+      "image_full": true
     },
     {
       "type": "lead",
@@ -73,8 +74,8 @@
       "title": "Our",
       "accent": "Mission",
       "text": "Deliver dependable electrical and energy infrastructure solutions through technical excellence, integrity and quality craftsmanship. We build lasting relationships and prioritize the reliability of the systems we install, long after construction is complete.",
-      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-solar-farm-sunset.webp",
-      "overlay": "rgba(16,16,17,0.58)"
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cs-commercial-rooftop.webp",
+      "overlay": "rgba(16,16,17,0.74)"
     },
     {
       "type": "info_cards",
@@ -171,7 +172,8 @@
         "url": "/projects/"
       },
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-solar-farm-sunset.webp",
-      "overlay": "rgba(16,16,17,0.66)"
+      "overlay": "rgba(16,16,17,0.66)",
+      "bg_position": "bottom center"
     }
   ]
 }

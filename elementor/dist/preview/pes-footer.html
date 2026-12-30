@@ -2833,6 +2833,9 @@ html:has(.pes-jump) { scroll-behavior: smooth; }
 .elementor .pes-stats-4 .pes-stat-num:not(.pes-stat-counter) .elementor-heading-title { font-size: clamp(26px, 2.5vw, 36px); line-height: 1.15; }
 .elementor .pes-stats-4 .pes-stat > .elementor-widget-wrap { justify-content: flex-start; align-content: flex-start; padding-top: 14px !important; }
 
+/* whole photo, no crop (About – crew photo) */
+.elementor .pes-photo-full img { min-height: 0 !important; aspect-ratio: auto !important; object-fit: contain; }
+
 /* recent projects – Projects page cards */
 .elementor .pes-proj-section .pes-proj-row { margin-top: 34px; }
 .elementor .pes-proj-section .elementor-widget-button { margin-top: 34px; }

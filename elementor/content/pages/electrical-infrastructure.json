@@ -79,11 +79,48 @@
       "items": [
         {
           "value": "~25",
-          "label": "Years of electrical experience"
+          "label": "Years of electrical experience",
+          "icon": "fas fa-bolt"
         },
         {
           "value": "10+",
-          "label": "Years of renewable energy experience"
+          "label": "Years of renewable energy experience",
+          "icon": "fas fa-solar-panel"
+        }
+      ],
+      "tiles": true
+    },
+    {
+      "type": "testimonials",
+      "kicker": "Hear From Our Customers",
+      "title": "What Our Customers Say About Us",
+      "shortcode": "[trustindex no-registration=google]",
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-solar-farm-aerial.webp"
+    },
+    {
+      "type": "faq",
+      "kicker": "Frequently Asked Questions",
+      "title": "FAQs About Electrical Infrastructure",
+      "items": [
+        {
+          "q": "What does electrical infrastructure involve?",
+          "a": "From service upgrades to switchgear and distribution, build infrastructure ready for today’s loads and tomorrow’s growth."
+        },
+        {
+          "q": "Can this be designed for a larger facility?",
+          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
+        },
+        {
+          "q": "How do we know whether this is right for our property or project?",
+          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
+        },
+        {
+          "q": "Can this work with existing equipment?",
+          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
+        },
+        {
+          "q": "What affects project cost and schedule?",
+          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
         }
       ]
     },

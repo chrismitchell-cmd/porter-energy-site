@@ -2684,6 +2684,24 @@ html:has(.pes-jump) { scroll-behavior: smooth; }
 .elementor .pes-panel-head .elementor-icon-box-title { margin: 0 !important; font: 700 21px/1.25 var(--pes-font-head); color: var(--pes-white) !important; }
 .elementor .pes-panel-head { margin-bottom: 22px !important; padding-bottom: 18px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
 
+/* experience figures as tiles (electrical) */
+.elementor .pes-stat-tiles .pes-stat > .elementor-widget-wrap {
+  position: relative; display: flex; flex-direction: column; justify-content: flex-start; align-content: flex-start;
+  padding: 30px 26px 28px !important; border-left: 0 !important; background: linear-gradient(160deg, #2a2626, #1e1c1c);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.elementor .pes-stat-tiles .pes-stat > .elementor-widget-wrap::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--pes-gradient); }
+.elementor .pes-stat-tiles .pes-stat:hover > .elementor-widget-wrap { transform: translateY(-6px); background: linear-gradient(160deg, #352d2a, #221f1f); }
+.elementor .pes-stat-tiles .pes-stat-ico { margin-bottom: 18px !important; }
+.elementor .pes-stat-ico-in {
+  display: inline-flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 50%;
+  background: var(--pes-gradient); color: #1a1818; font-size: 23px; box-shadow: 0 0 24px rgba(234, 162, 78, 0.4);
+}
+.elementor .pes-stat-tiles .pes-stat-counter .elementor-counter-number-wrapper { font-size: clamp(56px, 5vw, 76px); }
+.elementor .pes-stat-tiles .pes-stat-label .elementor-heading-title { font: 600 16px/1.4 var(--pes-font-body); color: var(--pes-white) !important; margin-top: 10px; }
+.elementor .pes-stats-inline.pes-stat-tiles { border: 0; }
+
 /* recent projects – Projects page cards */
 .elementor .pes-proj-section .pes-proj-row { margin-top: 34px; }
 .elementor .pes-proj-section .elementor-widget-button { margin-top: 34px; }

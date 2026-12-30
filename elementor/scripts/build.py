@@ -1146,7 +1146,7 @@ def stat_widgets(ids, s):
                      duration=2000, thousand_separator="", title="")
     else:
         num = heading(ids, s["value"], "p", "pes-stat-num")
-    out = [num, heading(ids, s["label"], "p", "pes-stat-label")]
+    out = ([widget(ids, "html", "pes-stat-ico", html=f'<span class="pes-stat-ico-in">{fa_svg(s["icon"])}</span>')] if s.get("icon") else []) + [num, heading(ids, s["label"], "p", "pes-stat-label")]
     if s.get("sub"):
         out.append(heading(ids, s["sub"], "p", "pes-stat-sub"))
     return out
@@ -1160,7 +1160,8 @@ def block_stats(ids, b):
         return section(ids, cols, "pes-section pes-stats", title="Credibility strip", structure=f"{n}0",
                        gap="no", padding=box(34, 0, 34, 0))
     copy = column(ids, 55, head_widgets(ids, b, center=False) + buttons(ids, b), content_position="center")
-    figs = column(ids, 45, [section(ids, cols, "pes-stats pes-stats-inline", inner=True, gap="no",
+    figs = column(ids, 45, [section(ids, cols, "pes-stats pes-stats-inline" + (" pes-stat-tiles" if b.get("tiles") else ""),
+                                    inner=True, gap="narrow" if b.get("tiles") else "no",
                                     structure=f"{n}0")], content_position="center")
     return section(ids, [copy, figs], "pes-section pes-feature", title=b.get("label", "Experience"),
                    gap="wider", structure="20", column_position="middle",

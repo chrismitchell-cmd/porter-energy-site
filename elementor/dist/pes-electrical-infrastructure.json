@@ -473,7 +473,7 @@
       ]
     },
     {
-      "id": "cb99fac",
+      "id": "25abd8e",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -507,7 +507,7 @@
       },
       "elements": [
         {
-          "id": "4939061",
+          "id": "16624a9",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -517,7 +517,7 @@
           },
           "elements": [
             {
-              "id": "99ed990",
+              "id": "e6b7200",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -529,7 +529,7 @@
               "elements": []
             },
             {
-              "id": "9d002b9",
+              "id": "4939061",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -540,7 +540,7 @@
               "elements": []
             },
             {
-              "id": "e6b7200",
+              "id": "1843741",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -559,7 +559,7 @@
           ]
         },
         {
-          "id": "16624a9",
+          "id": "3d5f3dc",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -569,23 +569,23 @@
           },
           "elements": [
             {
-              "id": "1843741",
+              "id": "cb99fac",
               "elType": "section",
               "isInner": true,
               "settings": {
                 "layout": "boxed",
-                "gap": "no",
+                "gap": "narrow",
                 "content_width": {
                   "unit": "px",
                   "size": 1140,
                   "sizes": []
                 },
-                "css_classes": "pes-stats pes-stats-inline",
+                "css_classes": "pes-stats pes-stats-inline pes-stat-tiles",
                 "structure": "20"
               },
               "elements": [
                 {
-                  "id": "fea61dd",
+                  "id": "f220a43",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -594,6 +594,17 @@
                     "css_classes": "pes-stat"
                   },
                   "elements": [
+                    {
+                      "id": "78a0583",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<span class=\"pes-stat-ico-in\"><svg class=\"pes-ico\" viewBox=\"0 0 320 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z\"/></svg></span>",
+                        "_css_classes": "pes-stat-ico"
+                      },
+                      "elements": []
+                    },
                     {
                       "id": "162d047",
                       "elType": "widget",
@@ -612,7 +623,7 @@
                       "elements": []
                     },
                     {
-                      "id": "78a0583",
+                      "id": "fea61dd",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -626,7 +637,7 @@
                   ]
                 },
                 {
-                  "id": "910630e",
+                  "id": "9d002b9",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -636,7 +647,18 @@
                   },
                   "elements": [
                     {
-                      "id": "f220a43",
+                      "id": "910630e",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "isInner": false,
+                      "settings": {
+                        "html": "<span class=\"pes-stat-ico-in\"><svg class=\"pes-ico\" viewBox=\"0 0 640 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M431.98 448.01l-47.97.05V416h-128v32.21l-47.98.05c-8.82.01-15.97 7.16-15.98 15.99l-.05 31.73c-.01 8.85 7.17 16.03 16.02 16.02l223.96-.26c8.82-.01 15.97-7.16 15.98-15.98l.04-31.73c.01-8.85-7.17-16.03-16.02-16.02zM585.2 26.74C582.58 11.31 568.99 0 553.06 0H86.93C71 0 57.41 11.31 54.79 26.74-3.32 369.16.04 348.08.03 352c-.03 17.32 14.29 32 32.6 32h574.74c18.23 0 32.51-14.56 32.59-31.79.02-4.08 3.35 16.95-54.76-325.47zM259.83 64h120.33l9.77 96H250.06l9.77-96zm-75.17 256H71.09L90.1 208h105.97l-11.41 112zm16.29-160H98.24l16.29-96h96.19l-9.77 96zm32.82 160l11.4-112h149.65l11.4 112H233.77zm195.5-256h96.19l16.29 96H439.04l-9.77-96zm26.06 256l-11.4-112H549.9l19.01 112H455.33z\"/></svg></span>",
+                        "_css_classes": "pes-stat-ico"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4fafa51",
                       "elType": "widget",
                       "widgetType": "counter",
                       "isInner": false,
@@ -653,7 +675,7 @@
                       "elements": []
                     },
                     {
-                      "id": "4fafa51",
+                      "id": "99ed990",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -673,7 +695,198 @@
       ]
     },
     {
-      "id": "8384da8",
+      "id": "6e31710",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-band pes-band-photo",
+        "_title": "Testimonials",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.86)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-solar-farm-aerial.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "8384da8",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "1c12df9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Hear From Our Customers",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "4f7b383",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "What Our Customers Say About Us",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "902af75",
+              "elType": "widget",
+              "widgetType": "shortcode",
+              "isInner": false,
+              "settings": {
+                "shortcode": "[trustindex no-registration=google]",
+                "_css_classes": "pes-reviews"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4f85c8",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 960,
+          "sizes": []
+        },
+        "css_classes": "pes-section",
+        "_title": "FAQs",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "120",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "4378970",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "c861af8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Frequently Asked Questions",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "db7b431",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "FAQs About Electrical Infrastructure",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "6f6d11a",
+              "elType": "widget",
+              "widgetType": "accordion",
+              "isInner": false,
+              "settings": {
+                "tabs": [
+                  {
+                    "_id": "cfaed02",
+                    "tab_title": "What does electrical infrastructure involve?",
+                    "tab_content": "<p>From service upgrades to switchgear and distribution, build infrastructure ready for today’s loads and tomorrow’s growth.</p>"
+                  },
+                  {
+                    "_id": "8cb0506",
+                    "tab_title": "Can this be designed for a larger facility?",
+                    "tab_content": "<p>Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements.</p>"
+                  },
+                  {
+                    "_id": "52e146b",
+                    "tab_title": "How do we know whether this is right for our property or project?",
+                    "tab_content": "<p>We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows.</p>"
+                  },
+                  {
+                    "_id": "2728e4f",
+                    "tab_title": "Can this work with existing equipment?",
+                    "tab_content": "<p>Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades.</p>"
+                  },
+                  {
+                    "_id": "0bad65e",
+                    "tab_title": "What affects project cost and schedule?",
+                    "tab_content": "<p>Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing.</p>"
+                  }
+                ],
+                "selected_icon": {
+                  "value": "fas fa-plus",
+                  "library": "fa-solid"
+                },
+                "selected_active_icon": {
+                  "value": "fas fa-minus",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "title_html_tag": "h3",
+                "faq_schema": "yes",
+                "_css_classes": "pes-faq"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fb7f6a",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -716,7 +929,7 @@
       },
       "elements": [
         {
-          "id": "902af75",
+          "id": "b1036f8",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -725,7 +938,7 @@
           },
           "elements": [
             {
-              "id": "3d5f3dc",
+              "id": "3073b60",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -737,7 +950,7 @@
               "elements": []
             },
             {
-              "id": "25abd8e",
+              "id": "eb5f30d",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -748,7 +961,7 @@
               "elements": []
             },
             {
-              "id": "1c12df9",
+              "id": "03de853",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -767,7 +980,7 @@
               "elements": []
             },
             {
-              "id": "4f7b383",
+              "id": "45b1ec0",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,

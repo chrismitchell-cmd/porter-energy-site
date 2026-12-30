@@ -10,7 +10,7 @@
   },
   "content": [
     {
-      "id": "19092a2",
+      "id": "b08cdf1",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -44,11 +44,19 @@
           "isLinked": false
         },
         "background_overlay_background": "classic",
-        "background_overlay_color": "rgba(12,12,14,0.62)"
+        "background_overlay_color": "rgba(12,12,14,0.62)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-array-construction-progress.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
-          "id": "b08cdf1",
+          "id": "6a90687",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -74,7 +82,7 @@
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Our Solar and Renewable Energy Projects",
+                "title": "Electrical &amp; Renewable <span class=\"pes-accent\">Energy Projects</span>",
                 "header_size": "h1",
                 "_css_classes": "pes-h1"
               },
@@ -86,7 +94,7 @@
               "widgetType": "text-editor",
               "isInner": false,
               "settings": {
-                "editor": "<p>We have successfully completed hundreds of solar and renewable energy projects throughout New Hampshire, Maine, and Massachusetts. Looking for your next project? Give us a call!</p>",
+                "editor": "<p>Explore commercial and utility-scale solar, commercial battery storage, and energy projects for businesses, institutions and property owners.</p>",
                 "_css_classes": "pes-lead"
               },
               "elements": []
@@ -97,7 +105,7 @@
               "widgetType": "button",
               "isInner": false,
               "settings": {
-                "text": "Book An Appointment",
+                "text": "Discuss Your Project",
                 "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
@@ -105,26 +113,7 @@
                   "nofollow": "",
                   "custom_attributes": ""
                 },
-                "_css_classes": "pes-btn-solid pes-align-center pes-btn-inline",
-                "_element_width": "auto"
-              },
-              "elements": []
-            },
-            {
-              "id": "6a90687",
-              "elType": "widget",
-              "widgetType": "button",
-              "isInner": false,
-              "settings": {
-                "text": "Call 603-340-0500",
-                "link": {
-                  "url": "tel:+16033400500",
-                  "is_external": "",
-                  "nofollow": "",
-                  "custom_attributes": ""
-                },
-                "_css_classes": "pes-btn pes-btn-inline",
-                "_element_width": "auto"
+                "_css_classes": "pes-btn-solid pes-align-center"
               },
               "elements": []
             }
@@ -133,7 +122,7 @@
       ]
     },
     {
-      "id": "f777e91",
+      "id": "140244f",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -157,7 +146,7 @@
       },
       "elements": [
         {
-          "id": "a67b31c",
+          "id": "58aadbf",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -167,53 +156,42 @@
           },
           "elements": [
             {
-              "id": "267c671",
+              "id": "d88c01d",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Our Projects",
+                "title": "Our Portfolio",
                 "header_size": "p",
                 "_css_classes": "pes-eyebrow pes-center"
               },
               "elements": []
             },
             {
-              "id": "6dd6bcd",
+              "id": "e0f97b8",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "title": "Browse Our Solar & <span class=\"pes-accent\">Renewable Energy Projects</span>",
+                "title": "Explore Our <span class=\"pes-accent\">Projects</span>",
                 "header_size": "h2",
                 "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
               "elements": []
             },
             {
-              "id": "53fc446",
-              "elType": "widget",
-              "widgetType": "text-editor",
-              "isInner": false,
-              "settings": {
-                "editor": "<p>Filter by type, click a photo to see more of the project, and open the details for size and location.</p>",
-                "_css_classes": "pes-lead pes-center"
-              },
-              "elements": []
-            },
-            {
-              "id": "ab779ca",
+              "id": "19092a2",
               "elType": "widget",
               "widgetType": "html",
               "isInner": false,
               "settings": {
-                "html": "<div class=\"pes-filter\" role=\"group\" aria-label=\"Filter projects\"><button type=\"button\" class=\"is-active\" data-filter=\"all\" aria-pressed=\"true\">All</button><button type=\"button\" data-filter=\"commercial-solar\" aria-pressed=\"false\">Commercial Solar</button><button type=\"button\" data-filter=\"residential-solar\" aria-pressed=\"false\">Residential Solar</button><button type=\"button\" data-filter=\"solar-farms\" aria-pressed=\"false\">Solar Farms</button><button type=\"button\" data-filter=\"battery-storage\" aria-pressed=\"false\">Battery Storage</button><button type=\"button\" data-filter=\"ev-infrastructure\" aria-pressed=\"false\">EV Infrastructure</button><button type=\"button\" data-filter=\"electrical-infrastructure\" aria-pressed=\"false\">Electrical Infrastructure</button></div>\n<script>\n(function () {\n  function init(bar) {\n    if (bar.dataset.pesReady) return;\n    bar.dataset.pesReady = '1';\n    var sec = bar.closest('.pes-projects');\n    bar.querySelectorAll('button').forEach(function (btn) {\n      btn.addEventListener('click', function () {\n        var f = btn.dataset.filter;\n        bar.querySelectorAll('button').forEach(function (b) {\n          b.classList.toggle('is-active', b === btn); b.setAttribute('aria-pressed', b === btn);\n        });\n        sec.querySelectorAll('.pes-proj-card').forEach(function (card) {\n          var show = f === 'all' || card.classList.contains('pes-cat-' + f);\n          card.classList.toggle('is-hidden', !show);\n        });\n      });\n    });\n  }\n  // links like /projects/#battery-storage open the page with that filter selected\n  function fromHash() {\n    var key = (location.hash || '').replace('#', '');\n    if (!key) return;\n    var btn = document.querySelector('.pes-filter button[data-filter=\"' + key + '\"]');\n    if (!btn) return;\n    btn.click();\n    var sec = btn.closest('.pes-projects');\n    if (sec) setTimeout(function () { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);\n  }\n  function run() { document.querySelectorAll('.pes-filter').forEach(init); fromHash(); }\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();\n  window.addEventListener('elementor/frontend/init', run);\n  window.addEventListener('hashchange', fromHash);\n})();\n</script>",
+                "html": "<div class=\"pes-filter\" role=\"group\" aria-label=\"Filter projects\"><button type=\"button\" class=\"is-active\" data-filter=\"all\" aria-pressed=\"true\">All</button><button type=\"button\" data-filter=\"commercial-solar\" aria-pressed=\"false\">Commercial Solar</button><button type=\"button\" data-filter=\"utility-scale-solar\" aria-pressed=\"false\">Utility-Scale Solar</button><button type=\"button\" data-filter=\"residential-solar\" aria-pressed=\"false\">Residential Solar</button><button type=\"button\" data-filter=\"battery-storage\" aria-pressed=\"false\">Battery Storage</button><button type=\"button\" data-filter=\"ev-charging\" aria-pressed=\"false\">EV Charging</button></div><label class=\"pes-sector\"><span>Industry:</span><select aria-label=\"Filter projects by industry\"><option value=\"all\">All sectors</option><option value=\"municipal-government\">Municipal &amp; Government</option><option value=\"schools-universities\">Schools &amp; Universities</option><option value=\"solar-developers-epcs\">Solar Developers &amp; EPCs</option></select><svg class=\"pes-sector-ico\" viewBox=\"0 0 448 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z\"/></svg></label><p class=\"pes-proj-empty\" hidden>No projects match these filters yet.</p>\n<script>\n(function () {\n  function init(bar) {\n    if (bar.dataset.pesReady) return;\n    bar.dataset.pesReady = '1';\n    var sec = bar.closest('.pes-projects');\n    bar.querySelectorAll('button').forEach(function (btn) {\n      btn.addEventListener('click', function () {\n        bar.querySelectorAll('button').forEach(function (b) {\n          b.classList.toggle('is-active', b === btn); b.setAttribute('aria-pressed', b === btn);\n        });\n        apply();\n      });\n    });\n    var sel = sec.querySelector('.pes-sector select');\n    if (sel) sel.addEventListener('change', apply);\n    function apply() {\n      var on = bar.querySelector('button.is-active'), f = on ? on.dataset.filter : 'all';\n      var x = sel ? sel.value : 'all', n = 0;\n      sec.querySelectorAll('.pes-proj-card').forEach(function (card) {\n        var show = (f === 'all' || card.classList.contains('pes-cat-' + f)) &&\n                   (x === 'all' || card.classList.contains('pes-sec-' + x));\n        card.classList.toggle('is-hidden', !show); if (show) n++;\n      });\n      var empty = sec.querySelector('.pes-proj-empty');\n      if (empty) empty.hidden = n > 0;\n    }\n  }\n  // links like /projects/#battery-storage open the page with that filter selected\n  function fromHash() {\n    var key = (location.hash || '').replace('#', '');\n    if (!key) return;\n    var btn = document.querySelector('.pes-filter button[data-filter=\"' + key + '\"]');\n    var opt = document.querySelector('.pes-sector option[value=\"' + key + '\"]');\n    if (opt) { opt.parentNode.value = key; opt.parentNode.dispatchEvent(new Event('change')); btn = opt.parentNode; }\n    if (!btn) return;\n    if (!opt) btn.click();\n    var sec = btn.closest('.pes-projects');\n    if (sec) setTimeout(function () { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);\n  }\n  function run() { document.querySelectorAll('.pes-filter').forEach(init); fromHash(); }\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();\n  window.addEventListener('elementor/frontend/init', run);\n  window.addEventListener('hashchange', fromHash);\n})();\n</script>",
                 "_css_classes": "pes-filter-widget"
               },
               "elements": []
             },
             {
-              "id": "4508a51",
+              "id": "d76df16",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -236,16 +214,33 @@
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-proj-card pes-cat-commercial-solar"
+                    "css_classes": "pes-proj-card pes-cat-utility-scale-solar pes-sec-solar-developers-epcs pes-photos-4"
                   },
                   "elements": [
                     {
-                      "id": "a5ce95e",
+                      "id": "ab779ca",
                       "elType": "widget",
                       "widgetType": "image-gallery",
                       "isInner": false,
                       "settings": {
-                        "wp_gallery": [],
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-completed-array-aerial.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-array-construction-progress.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-inverter-row-aerial.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-switchgear-inverter-row.webp"
+                          }
+                        ],
                         "thumbnail_size": "large",
                         "gallery_columns": "1",
                         "gallery_link": "file",
@@ -256,51 +251,62 @@
                       "elements": []
                     },
                     {
-                      "id": "4f0ee4e",
+                      "id": "a5ce95e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Commercial Solar",
+                        "title": "Utility-Scale Solar",
                         "header_size": "p",
                         "_css_classes": "pes-proj-cat"
                       },
                       "elements": []
                     },
                     {
-                      "id": "3ff4090",
+                      "id": "010377c",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Commercial Solar – Manchester, NH",
+                        "title": "Featured Utility-Scale Project",
                         "header_size": "h3",
                         "_css_classes": "pes-proj-title"
                       },
                       "elements": []
                     },
                     {
-                      "id": "f0a65da",
+                      "id": "e73dc22",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>TownePlace Suites by Marriott</p>",
+                        "editor": "<p>1.4 MW DC | EPC project</p>",
                         "_css_classes": "pes-proj-summary"
                       },
                       "elements": []
                     },
                     {
-                      "id": "e73dc22",
+                      "id": "4f0ee4e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Completed November 2026 | In operation</p>",
+                        "_css_classes": "pes-proj-spec"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "f0a65da",
                       "elType": "widget",
                       "widgetType": "toggle",
                       "isInner": false,
                       "settings": {
                         "tabs": [
                           {
-                            "_id": "010377c",
-                            "tab_title": "See Project Details",
-                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> 95.2 kW · 224 Trina Solar panels, 3 Solis inverters</li><li><strong>Location:</strong> Manchester, NH</li></ul><p>Rooftop solar array for TownePlace Suites by Marriott. [Add a short description of the project, goals and results.]</p>"
+                            "_id": "3ff4090",
+                            "tab_title": "Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Location:</strong> Northfield, NH</li><li><strong>Capacity:</strong> 1.4 MW DC</li><li><strong>Scope:</strong> Electrical construction for EPC</li><li><strong>Status:</strong> Completed November 2026, now in operation</li></ul><p>DC and AC electrical installation, including conduit, conductors, terminations and equipment integration.</p><p><a class=\"pes-proj-link\" href=\"/utility-scale-solar-farms/\">See the construction from ground to completion &rarr;</a></p>"
                           }
                         ],
                         "selected_icon": {
@@ -320,13 +326,13 @@
                   ]
                 },
                 {
-                  "id": "e5fabe6",
+                  "id": "710269e",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-proj-card pes-cat-commercial-solar"
+                    "css_classes": "pes-proj-card pes-cat-commercial-solar pes-photos-2"
                   },
                   "elements": [
                     {
@@ -335,7 +341,16 @@
                       "widgetType": "image-gallery",
                       "isInner": false,
                       "settings": {
-                        "wp_gallery": [],
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-towneplace-manchester-2.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-towneplace-manchester-1.webp"
+                          }
+                        ],
                         "thumbnail_size": "large",
                         "gallery_columns": "1",
                         "gallery_link": "file",
@@ -346,7 +361,7 @@
                       "elements": []
                     },
                     {
-                      "id": "6dc1505",
+                      "id": "0d4dd99",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -358,39 +373,50 @@
                       "elements": []
                     },
                     {
-                      "id": "c2ad097",
+                      "id": "91ab017",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Commercial Solar – Newbury, MA",
+                        "title": "TownePlace Suites by Marriott",
                         "header_size": "h3",
                         "_css_classes": "pes-proj-title"
                       },
                       "elements": []
                     },
                     {
-                      "id": "7a4e7bd",
+                      "id": "6dc1505",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>First Parish Church</p>",
+                        "editor": "<p>Manchester, NH</p>",
                         "_css_classes": "pes-proj-summary"
                       },
                       "elements": []
                     },
                     {
-                      "id": "91ab017",
+                      "id": "c2ad097",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>95.2 kW | Rooftop solar</p>",
+                        "_css_classes": "pes-proj-spec"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e5fabe6",
                       "elType": "widget",
                       "widgetType": "toggle",
                       "isInner": false,
                       "settings": {
                         "tabs": [
                           {
-                            "_id": "0d4dd99",
-                            "tab_title": "See Project Details",
-                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> 29.68 kW · 56 Silfab 530 W modules, Enphase IQ8P micro-inverters</li><li><strong>Location:</strong> Newbury, MA</li></ul><p>Ground-mount solar array for First Parish Church. [Add a short description of the project, goals and results.]</p>"
+                            "_id": "7a4e7bd",
+                            "tab_title": "Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>System:</strong> 95.2 kW rooftop solar</li><li><strong>Equipment:</strong> 224 Trina Solar panels, 3 Solis inverters</li><li><strong>Location:</strong> Manchester, NH</li></ul>"
                           }
                         ],
                         "selected_icon": {
@@ -410,28 +436,53 @@
                   ]
                 },
                 {
-                  "id": "9ffffb4",
+                  "id": "bdb3239",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-proj-card pes-cat-commercial-solar"
+                    "css_classes": "pes-proj-card pes-cat-commercial-solar pes-photos-3"
                   },
                   "elements": [
                     {
-                      "id": "710269e",
+                      "id": "9434351",
                       "elType": "widget",
                       "widgetType": "image-gallery",
                       "isInner": false,
                       "settings": {
-                        "wp_gallery": [],
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-first-parish-newbury-1.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-first-parish-newbury-2.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-first-parish-newbury-3.webp"
+                          }
+                        ],
                         "thumbnail_size": "large",
                         "gallery_columns": "1",
                         "gallery_link": "file",
                         "open_lightbox": "yes",
                         "gallery_rand": "",
                         "_css_classes": "pes-proj-gallery"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "757c863",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Commercial Solar",
+                        "header_size": "p",
+                        "_css_classes": "pes-proj-cat"
                       },
                       "elements": []
                     },
@@ -441,21 +492,20 @@
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Commercial Solar",
-                        "header_size": "p",
-                        "_css_classes": "pes-proj-cat"
+                        "title": "First Parish Church",
+                        "header_size": "h3",
+                        "_css_classes": "pes-proj-title"
                       },
                       "elements": []
                     },
                     {
                       "id": "8246bd1",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "title": "Commercial Solar – Barrington, NH",
-                        "header_size": "h3",
-                        "_css_classes": "pes-proj-title"
+                        "editor": "<p>Newbury, MA</p>",
+                        "_css_classes": "pes-proj-summary"
                       },
                       "elements": []
                     },
@@ -465,22 +515,22 @@
                       "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>Barrington Public Library</p>",
-                        "_css_classes": "pes-proj-summary"
+                        "editor": "<p>29.68 kW | Ground-mount solar</p>",
+                        "_css_classes": "pes-proj-spec"
                       },
                       "elements": []
                     },
                     {
-                      "id": "757c863",
+                      "id": "455be09",
                       "elType": "widget",
                       "widgetType": "toggle",
                       "isInner": false,
                       "settings": {
                         "tabs": [
                           {
-                            "_id": "9434351",
-                            "tab_title": "See Project Details",
-                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> 68.715 kW · 111 solar panels (540 W), 3 Fronius inverters</li><li><strong>Location:</strong> Barrington, NH</li></ul><p>Rooftop solar for the Barrington Public Library. [Add a short description of the project, goals and results.]</p>"
+                            "_id": "9ffffb4",
+                            "tab_title": "Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>System:</strong> 29.68 kW ground-mount solar</li><li><strong>Equipment:</strong> 56 Silfab 530 W modules, Enphase IQ8P micro-inverters</li><li><strong>Location:</strong> Newbury, MA</li></ul>"
                           }
                         ],
                         "selected_icon": {
@@ -502,7 +552,7 @@
               ]
             },
             {
-              "id": "4859f54",
+              "id": "6ab2237",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -519,22 +569,35 @@
               },
               "elements": [
                 {
-                  "id": "983b3c7",
+                  "id": "49fe93c",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-proj-card pes-cat-residential-solar"
+                    "css_classes": "pes-proj-card pes-cat-commercial-solar pes-sec-municipal-government pes-photos-3"
                   },
                   "elements": [
                     {
-                      "id": "455be09",
+                      "id": "b23e18b",
                       "elType": "widget",
                       "widgetType": "image-gallery",
                       "isInner": false,
                       "settings": {
-                        "wp_gallery": [],
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-barrington-library-1.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-barrington-library-2.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-barrington-library-3.webp"
+                          }
+                        ],
                         "thumbnail_size": "large",
                         "gallery_columns": "1",
                         "gallery_link": "file",
@@ -550,7 +613,7 @@
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Residential Solar",
+                        "title": "Commercial Solar",
                         "header_size": "p",
                         "_css_classes": "pes-proj-cat"
                       },
@@ -562,7 +625,7 @@
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Residential Solar – [Town], NH",
+                        "title": "Barrington Public Library",
                         "header_size": "h3",
                         "_css_classes": "pes-proj-title"
                       },
@@ -574,22 +637,33 @@
                       "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>[Short one-line summary]</p>",
+                        "editor": "<p>Barrington, NH</p>",
                         "_css_classes": "pes-proj-summary"
                       },
                       "elements": []
                     },
                     {
-                      "id": "b23e18b",
+                      "id": "983b3c7",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>44.9 kW | Rooftop &amp; ground-mount solar</p>",
+                        "_css_classes": "pes-proj-spec"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "19500de",
                       "elType": "widget",
                       "widgetType": "toggle",
                       "isInner": false,
                       "settings": {
                         "tabs": [
                           {
-                            "_id": "bdb3239",
-                            "tab_title": "See Project Details",
-                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> [Size] kW · [panels / inverters]</li><li><strong>Location:</strong> [Town, State]</li></ul><p>[Project description.]</p>"
+                            "_id": "e589688",
+                            "tab_title": "Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>System:</strong> 44.9 kW rooftop &amp; ground-mount solar</li><li><strong>Location:</strong> Barrington, NH</li></ul>"
                           }
                         ],
                         "selected_icon": {
@@ -609,40 +683,37 @@
                   ]
                 },
                 {
-                  "id": "8eff454",
+                  "id": "ee2c504",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-proj-card pes-cat-solar-farms"
+                    "css_classes": "pes-proj-card pes-cat-commercial-solar pes-sec-schools-universities pes-photos-2"
                   },
                   "elements": [
                     {
-                      "id": "e589688",
+                      "id": "9e3e700",
                       "elType": "widget",
                       "widgetType": "image-gallery",
                       "isInner": false,
                       "settings": {
-                        "wp_gallery": [],
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-dover-middle-school-2.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-dover-middle-school-1.webp"
+                          }
+                        ],
                         "thumbnail_size": "large",
                         "gallery_columns": "1",
                         "gallery_link": "file",
                         "open_lightbox": "yes",
                         "gallery_rand": "",
                         "_css_classes": "pes-proj-gallery"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "9e3e700",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Solar Farms",
-                        "header_size": "p",
-                        "_css_classes": "pes-proj-cat"
                       },
                       "elements": []
                     },
@@ -652,110 +723,43 @@
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Solar Farm – [Town], NH",
-                        "header_size": "h3",
-                        "_css_classes": "pes-proj-title"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "0d74587",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "isInner": false,
-                      "settings": {
-                        "editor": "<p>[Short one-line summary]</p>",
-                        "_css_classes": "pes-proj-summary"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "49fe93c",
-                      "elType": "widget",
-                      "widgetType": "toggle",
-                      "isInner": false,
-                      "settings": {
-                        "tabs": [
-                          {
-                            "_id": "19500de",
-                            "tab_title": "See Project Details",
-                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> [Size] kW · [panels / inverters]</li><li><strong>Location:</strong> [Town, State]</li></ul><p>[Project description.]</p>"
-                          }
-                        ],
-                        "selected_icon": {
-                          "value": "fas fa-chevron-down",
-                          "library": "fa-solid"
-                        },
-                        "selected_active_icon": {
-                          "value": "fas fa-chevron-up",
-                          "library": "fa-solid"
-                        },
-                        "icon_align": "right",
-                        "title_html_tag": "div",
-                        "_css_classes": "pes-proj-toggle"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "2db5bfd",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 33.333,
-                    "css_classes": "pes-proj-card pes-cat-battery-storage"
-                  },
-                  "elements": [
-                    {
-                      "id": "c83a206",
-                      "elType": "widget",
-                      "widgetType": "image-gallery",
-                      "isInner": false,
-                      "settings": {
-                        "wp_gallery": [],
-                        "thumbnail_size": "large",
-                        "gallery_columns": "1",
-                        "gallery_link": "file",
-                        "open_lightbox": "yes",
-                        "gallery_rand": "",
-                        "_css_classes": "pes-proj-gallery"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "ee2c504",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Battery Storage",
+                        "title": "Schools &amp; Universities",
                         "header_size": "p",
                         "_css_classes": "pes-proj-cat"
                       },
                       "elements": []
                     },
                     {
-                      "id": "109c4c4",
+                      "id": "0d74587",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Battery Storage – [Town], NH",
+                        "title": "Dover Middle School",
                         "header_size": "h3",
                         "_css_classes": "pes-proj-title"
                       },
                       "elements": []
                     },
                     {
-                      "id": "39bb961",
+                      "id": "8eff454",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>[Short one-line summary]</p>",
+                        "editor": "<p>Dover, NH</p>",
                         "_css_classes": "pes-proj-summary"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c83a206",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>400 kW DC solar PV</p>",
+                        "_css_classes": "pes-proj-spec"
                       },
                       "elements": []
                     },
@@ -768,8 +772,114 @@
                         "tabs": [
                           {
                             "_id": "8571e47",
-                            "tab_title": "See Project Details",
-                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> [Size] kWh · [battery system]</li><li><strong>Location:</strong> [Town, State]</li></ul><p>[Project description.]</p>"
+                            "tab_title": "Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>System:</strong> 400 kW DC solar PV</li><li><strong>Interconnection:</strong> No export to utility</li><li><strong>Location:</strong> Dover, NH</li></ul>"
+                          }
+                        ],
+                        "selected_icon": {
+                          "value": "fas fa-chevron-down",
+                          "library": "fa-solid"
+                        },
+                        "selected_active_icon": {
+                          "value": "fas fa-chevron-up",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "title_html_tag": "div",
+                        "_css_classes": "pes-proj-toggle"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "12d4b91",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-proj-card pes-cat-commercial-solar pes-cat-battery-storage pes-sec-schools-universities pes-photos-1"
+                  },
+                  "elements": [
+                    {
+                      "id": "109c4c4",
+                      "elType": "widget",
+                      "widgetType": "image-gallery",
+                      "isInner": false,
+                      "settings": {
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Hollis-Progress.webp"
+                          }
+                        ],
+                        "thumbnail_size": "large",
+                        "gallery_columns": "1",
+                        "gallery_link": "file",
+                        "open_lightbox": "yes",
+                        "gallery_rand": "",
+                        "_css_classes": "pes-proj-gallery"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "39bb961",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Schools &amp; Universities",
+                        "header_size": "p",
+                        "_css_classes": "pes-proj-cat"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "2db5bfd",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Hollis Brookline High School",
+                        "header_size": "h3",
+                        "_css_classes": "pes-proj-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3b67d1c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Hollis, NH</p>",
+                        "_css_classes": "pes-proj-summary"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0ffe73d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Under construction | 489 kW DC solar PV</p>",
+                        "_css_classes": "pes-proj-spec"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "793801a",
+                      "elType": "widget",
+                      "widgetType": "toggle",
+                      "isInner": false,
+                      "settings": {
+                        "tabs": [
+                          {
+                            "_id": "d772392",
+                            "tab_title": "Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>System:</strong> 489 kW DC solar PV</li><li><strong>Battery storage:</strong> 699 kWh (BESS)</li><li><strong>Interconnection:</strong> Utility non-export agreement</li><li><strong>Location:</strong> Hollis, NH</li></ul>"
                           }
                         ],
                         "selected_icon": {
@@ -791,7 +901,7 @@
               ]
             },
             {
-              "id": "f4c3d40",
+              "id": "fa8ed5b",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -804,26 +914,31 @@
                 },
                 "css_classes": "pes-proj-row",
                 "_title": "Projects row (3 cards)",
-                "structure": "20"
+                "structure": "30"
               },
               "elements": [
                 {
-                  "id": "8df986c",
+                  "id": "8977ba6",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-proj-card pes-cat-ev-infrastructure"
+                    "css_classes": "pes-proj-card pes-cat-commercial-solar pes-sec-municipal-government pes-photos-1"
                   },
                   "elements": [
                     {
-                      "id": "3b67d1c",
+                      "id": "9fc80ae",
                       "elType": "widget",
                       "widgetType": "image-gallery",
                       "isInner": false,
                       "settings": {
-                        "wp_gallery": [],
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/hinsdale.webp"
+                          }
+                        ],
                         "thumbnail_size": "large",
                         "gallery_columns": "1",
                         "gallery_link": "file",
@@ -834,51 +949,62 @@
                       "elements": []
                     },
                     {
-                      "id": "793801a",
+                      "id": "8df986c",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "EV Infrastructure",
+                        "title": "Municipal &amp; Government",
                         "header_size": "p",
                         "_css_classes": "pes-proj-cat"
                       },
                       "elements": []
                     },
                     {
-                      "id": "12d4b91",
+                      "id": "619a272",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "EV Charging – [Town], NH",
+                        "title": "Hinsdale Transfer Station",
                         "header_size": "h3",
                         "_css_classes": "pes-proj-title"
                       },
                       "elements": []
                     },
                     {
-                      "id": "9fc80ae",
+                      "id": "aa2c6c3",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>[Short one-line summary]</p>",
+                        "editor": "<p>Hinsdale, NH</p>",
                         "_css_classes": "pes-proj-summary"
                       },
                       "elements": []
                     },
                     {
-                      "id": "d772392",
+                      "id": "deeb1a5",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>60 kW DC solar PV</p>",
+                        "_css_classes": "pes-proj-spec"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "48b6942",
                       "elType": "widget",
                       "widgetType": "toggle",
                       "isInner": false,
                       "settings": {
                         "tabs": [
                           {
-                            "_id": "0ffe73d",
-                            "tab_title": "See Project Details",
-                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> [Number] chargers · [Level 2 / DC fast]</li><li><strong>Location:</strong> [Town, State]</li></ul><p>[Project description.]</p>"
+                            "_id": "716a7c8",
+                            "tab_title": "Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>System:</strong> 60 kW DC solar PV, grid-tied</li><li><strong>Location:</strong> Hinsdale, NH</li></ul>"
                           }
                         ],
                         "selected_icon": {
@@ -898,22 +1024,27 @@
                   ]
                 },
                 {
-                  "id": "e87a8c5",
+                  "id": "6dd6bcd",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-proj-card pes-cat-electrical-infrastructure"
+                    "css_classes": "pes-proj-card pes-cat-battery-storage pes-photos-1"
                   },
                   "elements": [
                     {
-                      "id": "619a272",
+                      "id": "e87a8c5",
                       "elType": "widget",
                       "widgetType": "image-gallery",
                       "isInner": false,
                       "settings": {
-                        "wp_gallery": [],
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-commercial-battery-120kwh.webp"
+                          }
+                        ],
                         "thumbnail_size": "large",
                         "gallery_columns": "1",
                         "gallery_link": "file",
@@ -924,64 +1055,207 @@
                       "elements": []
                     },
                     {
-                      "id": "716a7c8",
+                      "id": "4508a51",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Electrical Infrastructure",
+                        "title": "Commercial Battery Storage",
                         "header_size": "p",
                         "_css_classes": "pes-proj-cat"
                       },
                       "elements": []
                     },
                     {
-                      "id": "48b6942",
+                      "id": "4859f54",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "title": "Electrical Infrastructure – [Town], NH",
+                        "title": "Commercial Battery Systems",
                         "header_size": "h3",
                         "_css_classes": "pes-proj-title"
                       },
                       "elements": []
                     },
                     {
-                      "id": "8977ba6",
+                      "id": "f4c3d40",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "editor": "<p>[Short one-line summary]</p>",
+                        "editor": "<p>120 kWh | High-voltage battery storage</p>",
                         "_css_classes": "pes-proj-summary"
                       },
                       "elements": []
                     },
                     {
-                      "id": "deeb1a5",
+                      "id": "267c671",
                       "elType": "widget",
-                      "widgetType": "toggle",
+                      "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "tabs": [
+                        "editor": "<p>Integrated with solar</p>",
+                        "_css_classes": "pes-proj-spec"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2a37b6d",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-proj-card pes-cat-residential-solar pes-photos-1"
+                  },
+                  "elements": [
+                    {
+                      "id": "53fc446",
+                      "elType": "widget",
+                      "widgetType": "image-gallery",
+                      "isInner": false,
+                      "settings": {
+                        "wp_gallery": [
                           {
-                            "_id": "aa2c6c3",
-                            "tab_title": "See Project Details",
-                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> [Service size / scope]</li><li><strong>Location:</strong> [Town, State]</li></ul><p>[Project description.]</p>"
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-residential-solar-12kw.webp"
                           }
                         ],
-                        "selected_icon": {
-                          "value": "fas fa-chevron-down",
-                          "library": "fa-solid"
-                        },
-                        "selected_active_icon": {
-                          "value": "fas fa-chevron-up",
-                          "library": "fa-solid"
-                        },
-                        "icon_align": "right",
-                        "title_html_tag": "div",
-                        "_css_classes": "pes-proj-toggle"
+                        "thumbnail_size": "large",
+                        "gallery_columns": "1",
+                        "gallery_link": "file",
+                        "open_lightbox": "yes",
+                        "gallery_rand": "",
+                        "_css_classes": "pes-proj-gallery"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "a67b31c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Residential Solar",
+                        "header_size": "p",
+                        "_css_classes": "pes-proj-cat"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "f777e91",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Residential Solar Project",
+                        "header_size": "h3",
+                        "_css_classes": "pes-proj-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "6f4998f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>12.32 kW | Rooftop solar</p>",
+                        "_css_classes": "pes-proj-summary"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "e491b5a",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-proj-row pes-proj-row-short",
+                "_title": "Projects row (3 cards)",
+                "structure": "10"
+              },
+              "elements": [
+                {
+                  "id": "12e180b",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-proj-card pes-cat-battery-storage pes-photos-2"
+                  },
+                  "elements": [
+                    {
+                      "id": "f19d7a1",
+                      "elType": "widget",
+                      "widgetType": "image-gallery",
+                      "isInner": false,
+                      "settings": {
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-residential-battery-1.webp"
+                          },
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-residential-battery-2.webp"
+                          }
+                        ],
+                        "thumbnail_size": "large",
+                        "gallery_columns": "1",
+                        "gallery_link": "file",
+                        "open_lightbox": "yes",
+                        "gallery_rand": "",
+                        "_css_classes": "pes-proj-gallery"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "cd80fba",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Residential Battery Storage",
+                        "header_size": "p",
+                        "_css_classes": "pes-proj-cat"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0d528b9",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Residential Battery Project",
+                        "header_size": "h3",
+                        "_css_classes": "pes-proj-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "64d9e9f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>30 kWh | Residential battery storage</p>",
+                        "_css_classes": "pes-proj-summary"
                       },
                       "elements": []
                     }
@@ -994,7 +1268,7 @@
       ]
     },
     {
-      "id": "0d528b9",
+      "id": "c41db73",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1005,76 +1279,84 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-cta",
-        "_title": "CTA – Schedule a consultation",
-        "structure": "20",
+        "css_classes": "pes-section pes-band pes-cta-band",
+        "_title": "Have a project in mind",
         "column_position": "middle",
         "padding": {
           "unit": "px",
-          "top": "48",
+          "top": "100",
           "right": "0",
-          "bottom": "48",
+          "bottom": "70",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.7)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-sunset-solar-farm.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
-          "id": "2a37b6d",
+          "id": "9514996",
           "elType": "column",
           "isInner": false,
           "settings": {
-            "_column_size": 50,
-            "_inline_size": 70,
-            "content_position": "center"
+            "_column_size": 100,
+            "_inline_size": 100
           },
           "elements": [
             {
-              "id": "6f4998f",
+              "id": "c0568a3",
               "elType": "widget",
-              "widgetType": "icon-box",
+              "widgetType": "heading",
               "isInner": false,
               "settings": {
-                "selected_icon": {
-                  "value": "far fa-calendar-alt",
-                  "library": "fa-regular"
-                },
-                "view": "default",
-                "position": "left",
-                "title_text": "Book An Appointment Today",
-                "description_text": "Powering Progress. Building Confidence.",
-                "title_size": "h2",
-                "content_vertical_alignment": "middle",
-                "_css_classes": "pes-cta-box"
+                "title": "Have A Project <span class=\"pes-accent\">In Mind?</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
               },
               "elements": []
-            }
-          ]
-        },
-        {
-          "id": "cd80fba",
-          "elType": "column",
-          "isInner": false,
-          "settings": {
-            "_column_size": 50,
-            "_inline_size": 30,
-            "content_position": "center"
-          },
-          "elements": [
+            },
             {
-              "id": "f19d7a1",
+              "id": "50e82f5",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Connect with Porter Energy Systems to discuss your upcoming solar, storage or EV charging project.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "283e208",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
               "settings": {
-                "text": "Book An Appointment",
+                "text": "Discuss Your Project",
+                "align": "center",
                 "link": {
                   "url": "/contact-us/#book-appointment",
                   "is_external": "",
                   "nofollow": "",
                   "custom_attributes": ""
                 },
-                "_css_classes": "pes-btn-pill pes-align-right"
+                "_css_classes": "pes-btn-solid pes-align-center"
               },
               "elements": []
             }

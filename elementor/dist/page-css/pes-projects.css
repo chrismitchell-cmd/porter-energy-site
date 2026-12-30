@@ -200,6 +200,52 @@ body:not(.elementor-editor-active) .elementor .pes-proj-row > .elementor-contain
   text-transform: uppercase;
   color: var(--pes-amber);
 }
+.elementor .pes-photos-1 .pes-proj-gallery .gallery-icon a::after { content: "1 photo"; }
+.elementor .pes-photos-2 .pes-proj-gallery .gallery-icon a::after { content: "2 photos"; }
+.elementor .pes-photos-3 .pes-proj-gallery .gallery-icon a::after { content: "3 photos"; }
+.elementor .pes-photos-4 .pes-proj-gallery .gallery-icon a::after { content: "4 photos"; }
+.elementor .pes-proj-spec { padding: 0 20px; margin-top: 6px; }
+.elementor .pes-proj-spec, .elementor .pes-proj-spec p {
+  font-family: var(--pes-font-ui);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--pes-gold);
+}
+.elementor .pes-proj-spec p:last-child { margin-bottom: 0; }
+.elementor .pes-proj-link { font-family: var(--pes-font-ui); font-weight: 600; color: var(--pes-amber) !important; }
+.elementor .pes-proj-link:hover { color: var(--pes-gold) !important; }
+.elementor .pes-sector {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 30px;
+  padding: 0 0 0 16px;
+  font: 600 14px/1 var(--pes-font-ui);
+  color: rgba(255, 255, 255, 0.75);
+  background: #232121;
+  border: 1px solid rgba(234, 162, 78, 0.35);
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+.elementor .pes-sector select {
+  appearance: none;
+  -webkit-appearance: none;
+  min-width: 210px;
+  padding: 11px 40px 11px 2px;
+  border: 0;
+  border-radius: 0;
+  font: 600 14px/1.2 var(--pes-font-ui);
+  color: var(--pes-white);
+  background: transparent;
+  cursor: pointer;
+}
+.elementor .pes-sector select:focus-visible { outline: 2px solid var(--pes-gold); outline-offset: -2px; }
+.elementor .pes-sector select option { color: var(--pes-white); background: #232121; }
+.elementor .pes-sector .pes-sector-ico { position: absolute; right: 14px; color: var(--pes-amber); font-size: 12px; pointer-events: none; }
+.elementor .pes-sector:hover { border-color: var(--pes-amber); }
+.elementor .pes-proj-empty { margin: 10px 0 0; font: 500 16px/1.5 var(--pes-font-body); color: var(--pes-text); }
+.elementor .pes-proj-grid:has(.pes-proj-row-short) > .elementor-widget-wrap { justify-content: center; }
 @media (max-width: 767px) {
   .elementor .pes-filter button { padding: 9px 14px; font-size: 13px; }
   .elementor .pes-proj-card > .elementor-widget-wrap { margin: 8px 0; }

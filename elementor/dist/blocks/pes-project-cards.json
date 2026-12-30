@@ -99,7 +99,7 @@
                       "elements": []
                     },
                     {
-                      "id": "394a8aa",
+                      "id": "b48ef6b",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -111,7 +111,7 @@
                       "elements": []
                     },
                     {
-                      "id": "024f36c",
+                      "id": "16b68fb",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -123,7 +123,7 @@
                       "elements": []
                     },
                     {
-                      "id": "4383869",
+                      "id": "394a8aa",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
@@ -134,14 +134,14 @@
                       "elements": []
                     },
                     {
-                      "id": "16b68fb",
+                      "id": "4383869",
                       "elType": "widget",
                       "widgetType": "toggle",
                       "isInner": false,
                       "settings": {
                         "tabs": [
                           {
-                            "_id": "b48ef6b",
+                            "_id": "024f36c",
                             "tab_title": "See Project Details",
                             "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> 400 kW DC solar PV</li><li><strong>Location:</strong> Dover, NH</li></ul><p>No export to utility.</p>"
                           }
@@ -194,7 +194,7 @@
                       "elements": []
                     },
                     {
-                      "id": "ea497a7",
+                      "id": "25ea2e7",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -206,7 +206,7 @@
                       "elements": []
                     },
                     {
-                      "id": "a05e8d8",
+                      "id": "4078ea5",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -218,7 +218,7 @@
                       "elements": []
                     },
                     {
-                      "id": "7e7b318",
+                      "id": "ea497a7",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
@@ -229,14 +229,14 @@
                       "elements": []
                     },
                     {
-                      "id": "4078ea5",
+                      "id": "7e7b318",
                       "elType": "widget",
                       "widgetType": "toggle",
                       "isInner": false,
                       "settings": {
                         "tabs": [
                           {
-                            "_id": "25ea2e7",
+                            "_id": "a05e8d8",
                             "tab_title": "See Project Details",
                             "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> 489 kW DC solar PV</li><li><strong>Location:</strong> Hollis, NH</li></ul><p>699 kWh battery storage (BESS). Utility non-export agreement.</p>"
                           }
@@ -289,7 +289,7 @@
                       "elements": []
                     },
                     {
-                      "id": "19cbadd",
+                      "id": "5113b6f",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -301,7 +301,7 @@
                       "elements": []
                     },
                     {
-                      "id": "720d3c7",
+                      "id": "108a296",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -313,7 +313,7 @@
                       "elements": []
                     },
                     {
-                      "id": "1c8c923",
+                      "id": "19cbadd",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
@@ -324,14 +324,14 @@
                       "elements": []
                     },
                     {
-                      "id": "108a296",
+                      "id": "1c8c923",
                       "elType": "widget",
                       "widgetType": "toggle",
                       "isInner": false,
                       "settings": {
                         "tabs": [
                           {
-                            "_id": "5113b6f",
+                            "_id": "720d3c7",
                             "tab_title": "See Project Details",
                             "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> 60 kW DC solar PV</li><li><strong>Location:</strong> Hinsdale, NH</li></ul><p>Grid-tied system.</p>"
                           }

@@ -653,24 +653,35 @@ FILTER_JS = """<script>
     var sec = bar.closest('.pes-projects');
     bar.querySelectorAll('button').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var f = btn.dataset.filter;
         bar.querySelectorAll('button').forEach(function (b) {
           b.classList.toggle('is-active', b === btn); b.setAttribute('aria-pressed', b === btn);
         });
-        sec.querySelectorAll('.pes-proj-card').forEach(function (card) {
-          var show = f === 'all' || card.classList.contains('pes-cat-' + f);
-          card.classList.toggle('is-hidden', !show);
-        });
+        apply();
       });
     });
+    var sel = sec.querySelector('.pes-sector select');
+    if (sel) sel.addEventListener('change', apply);
+    function apply() {
+      var on = bar.querySelector('button.is-active'), f = on ? on.dataset.filter : 'all';
+      var x = sel ? sel.value : 'all', n = 0;
+      sec.querySelectorAll('.pes-proj-card').forEach(function (card) {
+        var show = (f === 'all' || card.classList.contains('pes-cat-' + f)) &&
+                   (x === 'all' || card.classList.contains('pes-sec-' + x));
+        card.classList.toggle('is-hidden', !show); if (show) n++;
+      });
+      var empty = sec.querySelector('.pes-proj-empty');
+      if (empty) empty.hidden = n > 0;
+    }
   }
   // links like /projects/#battery-storage open the page with that filter selected
   function fromHash() {
     var key = (location.hash || '').replace('#', '');
     if (!key) return;
     var btn = document.querySelector('.pes-filter button[data-filter="' + key + '"]');
+    var opt = document.querySelector('.pes-sector option[value="' + key + '"]');
+    if (opt) { opt.parentNode.value = key; opt.parentNode.dispatchEvent(new Event('change')); btn = opt.parentNode; }
     if (!btn) return;
-    btn.click();
+    if (!opt) btn.click();
     var sec = btn.closest('.pes-projects');
     if (sec) setTimeout(function () { sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
   }
@@ -688,25 +699,33 @@ def slug(t):
 
 def project_card(ids, pr, cats, k):
     """Photo gallery (first photo shows, click opens all in the lightbox), category, title,
-    short line, and a See Project Details toggle with size / location / description."""
-    cat = pr["category"]
+    short line(s), and a Project Details toggle (hidden when there is nothing more to say)."""
+    types = pr.get("types") or [pr["category"]]
     pics = pr.get("images") or []
     gallery = widget(ids, "image-gallery", "pes-proj-gallery",
                      wp_gallery=[{"id": "", "url": u} for u in pics], thumbnail_size="large",
                      gallery_columns="1", gallery_link="file", open_lightbox="yes", gallery_rand="")
-    PREVIEW_SRC[gallery["id"]] = pr.get("preview", [])
-    details = (f'<ul class="pes-proj-facts"><li><strong>Size:</strong> {pr["size"]}</li>'
-               f'<li><strong>Location:</strong> {pr["location"]}</li></ul><p>{pr["description"]}</p>')
-    toggle = widget(ids, "toggle", "pes-proj-toggle", tabs=[{"_id": ids(), "tab_title": "See Project Details",
+    PREVIEW_SRC[gallery["id"]] = pr.get("preview") or pics
+    if "facts" in pr:  # [[label, value], ...] – only the fields we actually have
+        details = ('<ul class="pes-proj-facts">' + "".join(f"<li><strong>{l}:</strong> {v}</li>" for l, v in pr["facts"])
+                   + "</ul>" + (f'<p>{pr["description"]}</p>' if pr.get("description") else "")
+                   + (f'<p><a class="pes-proj-link" href="{pr["link"]["url"]}">{pr["link"]["text"]} &rarr;</a></p>'
+                      if pr.get("link") else ""))
+    else:
+        details = (f'<ul class="pes-proj-facts"><li><strong>Size:</strong> {pr["size"]}</li>'
+                   f'<li><strong>Location:</strong> {pr["location"]}</li></ul><p>{pr["description"]}</p>')
+    body = [gallery, heading(ids, pr.get("label") or cats[types[0]], "p", "pes-proj-cat"),
+            heading(ids, pr["title"], "h3", "pes-proj-title"), text(ids, pr["summary"], "pes-proj-summary")]
+    if pr.get("spec"):
+        body.append(text(ids, pr["spec"], "pes-proj-spec"))
+    if pr.get("facts") != []:
+        body.append(widget(ids, "toggle", "pes-proj-toggle", tabs=[{"_id": ids(), "tab_title": pr.get("toggle", "See Project Details"),
                     "tab_content": details}], selected_icon=fa("fas fa-chevron-down"),
-                    selected_active_icon=fa("fas fa-chevron-up"), icon_align="right", title_html_tag="div")
-    return column(ids, 33.333, [
-        gallery,
-        heading(ids, cats[cat], "p", "pes-proj-cat"),
-        heading(ids, pr["title"], "h3", "pes-proj-title"),
-        text(ids, pr["summary"], "pes-proj-summary"),
-        toggle,
-    ], f"pes-proj-card pes-cat-{cat}")
+                    selected_active_icon=fa("fas fa-chevron-up"), icon_align="right", title_html_tag="div"))
+    classes = " ".join(f"pes-cat-{t}" for t in types) + "".join(f" pes-sec-{x}" for x in pr.get("sectors", []))
+    if pr.get("images") and "types" in pr:
+        classes += f" pes-photos-{min(len(pics), 9)}"
+    return column(ids, 33.333, body, f"pes-proj-card {classes}")
 
 
 def block_project_gallery(ids, b):
@@ -715,9 +734,17 @@ def block_project_gallery(ids, b):
     btns = '<button type="button" class="is-active" data-filter="all" aria-pressed="true">All</button>' + "".join(
         f'<button type="button" data-filter="{c["key"]}" aria-pressed="false">{c["label"]}</button>'
         for c in b["categories"])
-    bar = widget(ids, "html", "pes-filter-widget", html=f'<div class="pes-filter" role="group" aria-label="Filter projects">{btns}</div>\n{FILTER_JS}')
+    sec = ""
+    if b.get("sectors"):
+        opts = '<option value="all">All sectors</option>' + "".join(
+            f'<option value="{x["key"]}">{x["label"]}</option>' for x in b["sectors"])
+        sec = (f'<label class="pes-sector"><span>Industry:</span><select aria-label="Filter projects by industry">{opts}</select>'
+               f'{fa_svg("fas fa-chevron-down", "pes-sector-ico")}</label>'
+               '<p class="pes-proj-empty" hidden>No projects match these filters yet.</p>')
+    bar = widget(ids, "html", "pes-filter-widget", html=f'<div class="pes-filter" role="group" aria-label="Filter projects">{btns}</div>{sec}\n{FILTER_JS}')
     cards = [project_card(ids, pr, cats, k) for k, pr in enumerate(b["projects"])]
-    rows = [section(ids, cards[i:i + 3], "pes-proj-row", inner=True, gap="extended", structure=f"{len(cards[i:i + 3])}0",
+    rows = [section(ids, cards[i:i + 3], "pes-proj-row" + (" pes-proj-row-short" if len(cards[i:i + 3]) < 3 else ""),
+                    inner=True, gap="extended", structure=f"{len(cards[i:i + 3])}0",
                     title="Projects row (3 cards)") for i in range(0, len(cards), 3)]
     return section(ids, [column(ids, 100, section_intro(ids, b) + [bar] + rows, "pes-proj-grid")],
                    "pes-section pes-projects", title="Projects – filter + cards", padding=box(90, 0, 110, 0))
@@ -2205,7 +2232,9 @@ def class_usage():
 
 # kept in the site stylesheet even if only one page uses them now, so it needn't be re-pasted
 PIN_SITE = {"pes-card-note"}
-PIN_SITE_SELECTORS = {".elementor .pes-feature .pes-body + .pes-why-row"}
+PIN_SITE_SELECTORS = {".elementor .pes-feature .pes-body + .pes-why-row",
+                      ".elementor .pes-hero-center .pes-btn-inline",
+                      ".elementor .pes-hero-center .elementor-widget-wrap:has(> .pes-btn-inline)"}
 
 
 def rule_dest(selector, use):
@@ -2226,8 +2255,8 @@ def rule_dest(selector, use):
         return [groups.pop()]
     # e.g. ".pes-cta-band .pes-btn-inline": only applies where every class appears together
     common = set.intersection(*(use.get(c, set()) for c in classes - HEADER_ONLY))
-    if len(classes) > 1 and common == {"about"} and "service" in groups:
-        return ["about"]
+    if len(classes) > 1 and len(common) == 1 and common <= {"about", "projects"} and "service" in groups:
+        return sorted(common)  # e.g. ".pes-photos-2 .pes-proj-gallery": only the Projects page has both
     if len(classes) > 1 and "service" in common and "site" not in common and len(common) <= 2:
         return sorted(common)  # a descendant rule only applies where all its classes meet
     # shared by the service pages and one other page -> a copy in each page file, so reusing a

@@ -7,182 +7,333 @@
       "align": "center",
       "height": 560,
       "kicker": "Our Projects",
-      "title": "Our Solar and Renewable Energy Projects",
-      "text": "We have successfully completed hundreds of solar and renewable energy projects throughout New Hampshire, Maine, and Massachusetts. Looking for your next project? Give us a call!",
+      "title": "Electrical &amp; Renewable",
+      "text": "Explore commercial and utility-scale solar, commercial battery storage, and energy projects for businesses, institutions and property owners.",
       "button": {
-        "text": "Book An Appointment",
+        "text": "Discuss Your Project",
         "url": "/contact-us/#book-appointment",
         "style": "pes-btn-solid pes-align-center"
       },
-      "button2": {
-        "text": "Call 603-340-0500",
-        "url": "tel:+16033400500"
-      },
-      "image": ""
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-array-construction-progress.webp",
+      "accent": "Energy Projects"
     },
     {
       "type": "project_gallery",
-      "kicker": "Our Projects",
-      "title": "Browse Our Solar &",
-      "accent": "Renewable Energy Projects",
-      "text": "Filter by type, click a photo to see more of the project, and open the details for size and location.",
+      "kicker": "Our Portfolio",
+      "title": "Explore Our",
+      "accent": "Projects",
       "categories": [
         {
           "key": "commercial-solar",
           "label": "Commercial Solar"
         },
         {
-          "key": "residential-solar",
-          "label": "Residential Solar"
+          "key": "utility-scale-solar",
+          "label": "Utility-Scale Solar"
         },
         {
-          "key": "solar-farms",
-          "label": "Solar Farms"
+          "key": "residential-solar",
+          "label": "Residential Solar"
         },
         {
           "key": "battery-storage",
           "label": "Battery Storage"
         },
         {
-          "key": "ev-infrastructure",
-          "label": "EV Infrastructure"
-        },
-        {
-          "key": "electrical-infrastructure",
-          "label": "Electrical Infrastructure"
+          "key": "ev-charging",
+          "label": "EV Charging"
         }
       ],
       "projects": [
         {
-          "category": "commercial-solar",
-          "title": "Commercial Solar – Manchester, NH",
-          "summary": "TownePlace Suites by Marriott",
-          "size": "95.2 kW · 224 Trina Solar panels, 3 Solis inverters",
-          "location": "Manchester, NH",
-          "description": "Rooftop solar array for TownePlace Suites by Marriott. [Add a short description of the project, goals and results.]",
-          "images": [],
-          "preview": [
-            "img/frame-1.jpg",
-            "img/frame-2.jpg",
-            "img/frame-3.jpg",
-            "img/sunset.jpg"
-          ]
+          "types": [
+            "utility-scale-solar"
+          ],
+          "sectors": [
+            "solar-developers-epcs"
+          ],
+          "label": "Utility-Scale Solar",
+          "title": "Featured Utility-Scale Project",
+          "summary": "1.4 MW DC | EPC project",
+          "spec": "Completed November 2026 | In operation",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-completed-array-aerial.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-array-construction-progress.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-inverter-row-aerial.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-switchgear-inverter-row.webp"
+          ],
+          "facts": [
+            [
+              "Location",
+              "Northfield, NH"
+            ],
+            [
+              "Capacity",
+              "1.4 MW DC"
+            ],
+            [
+              "Scope",
+              "Electrical construction for EPC"
+            ],
+            [
+              "Status",
+              "Completed November 2026, now in operation"
+            ]
+          ],
+          "description": "DC and AC electrical installation, including conduit, conductors, terminations and equipment integration.",
+          "link": {
+            "text": "See the construction from ground to completion",
+            "url": "/utility-scale-solar-farms/"
+          },
+          "toggle": "Project Details"
         },
         {
-          "category": "commercial-solar",
-          "title": "Commercial Solar – Newbury, MA",
-          "summary": "First Parish Church",
-          "size": "29.68 kW · 56 Silfab 530 W modules, Enphase IQ8P micro-inverters",
-          "location": "Newbury, MA",
-          "description": "Ground-mount solar array for First Parish Church. [Add a short description of the project, goals and results.]",
-          "images": [],
-          "preview": [
-            "img/frame-2.jpg",
-            "img/frame-3.jpg",
-            "img/sunset.jpg",
-            "img/hero.jpg"
-          ]
+          "types": [
+            "commercial-solar"
+          ],
+          "label": "Commercial Solar",
+          "title": "TownePlace Suites by Marriott",
+          "summary": "Manchester, NH",
+          "spec": "95.2 kW | Rooftop solar",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-towneplace-manchester-2.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-towneplace-manchester-1.webp"
+          ],
+          "facts": [
+            [
+              "System",
+              "95.2 kW rooftop solar"
+            ],
+            [
+              "Equipment",
+              "224 Trina Solar panels, 3 Solis inverters"
+            ],
+            [
+              "Location",
+              "Manchester, NH"
+            ]
+          ],
+          "toggle": "Project Details"
         },
         {
-          "category": "commercial-solar",
-          "title": "Commercial Solar – Barrington, NH",
-          "summary": "Barrington Public Library",
-          "size": "68.715 kW · 111 solar panels (540 W), 3 Fronius inverters",
-          "location": "Barrington, NH",
-          "description": "Rooftop solar for the Barrington Public Library. [Add a short description of the project, goals and results.]",
-          "images": [],
-          "preview": [
-            "img/frame-3.jpg",
-            "img/sunset.jpg",
-            "img/hero.jpg",
-            "img/frame-1.jpg"
-          ]
+          "types": [
+            "commercial-solar"
+          ],
+          "label": "Commercial Solar",
+          "title": "First Parish Church",
+          "summary": "Newbury, MA",
+          "spec": "29.68 kW | Ground-mount solar",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-first-parish-newbury-1.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-first-parish-newbury-2.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-first-parish-newbury-3.webp"
+          ],
+          "facts": [
+            [
+              "System",
+              "29.68 kW ground-mount solar"
+            ],
+            [
+              "Equipment",
+              "56 Silfab 530 W modules, Enphase IQ8P micro-inverters"
+            ],
+            [
+              "Location",
+              "Newbury, MA"
+            ]
+          ],
+          "toggle": "Project Details"
         },
         {
-          "category": "residential-solar",
-          "title": "Residential Solar – [Town], NH",
-          "summary": "[Short one-line summary]",
-          "size": "[Size] kW · [panels / inverters]",
-          "location": "[Town, State]",
-          "description": "[Project description.]",
-          "images": [],
-          "preview": [
-            "img/sunset.jpg",
-            "img/hero.jpg",
-            "img/frame-1.jpg",
-            "img/frame-2.jpg"
-          ]
+          "types": [
+            "commercial-solar"
+          ],
+          "sectors": [
+            "municipal-government"
+          ],
+          "label": "Commercial Solar",
+          "title": "Barrington Public Library",
+          "summary": "Barrington, NH",
+          "spec": "44.9 kW | Rooftop &amp; ground-mount solar",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-barrington-library-1.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-barrington-library-2.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-barrington-library-3.webp"
+          ],
+          "facts": [
+            [
+              "System",
+              "44.9 kW rooftop &amp; ground-mount solar"
+            ],
+            [
+              "Location",
+              "Barrington, NH"
+            ]
+          ],
+          "toggle": "Project Details"
         },
         {
-          "category": "solar-farms",
-          "title": "Solar Farm – [Town], NH",
-          "summary": "[Short one-line summary]",
-          "size": "[Size] kW · [panels / inverters]",
-          "location": "[Town, State]",
-          "description": "[Project description.]",
-          "images": [],
-          "preview": [
-            "img/hero.jpg",
-            "img/frame-1.jpg",
-            "img/frame-2.jpg",
-            "img/frame-3.jpg"
-          ]
+          "types": [
+            "commercial-solar"
+          ],
+          "sectors": [
+            "schools-universities"
+          ],
+          "label": "Schools &amp; Universities",
+          "title": "Dover Middle School",
+          "summary": "Dover, NH",
+          "spec": "400 kW DC solar PV",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-dover-middle-school-2.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-dover-middle-school-1.webp"
+          ],
+          "facts": [
+            [
+              "System",
+              "400 kW DC solar PV"
+            ],
+            [
+              "Interconnection",
+              "No export to utility"
+            ],
+            [
+              "Location",
+              "Dover, NH"
+            ]
+          ],
+          "toggle": "Project Details"
         },
         {
-          "category": "battery-storage",
-          "title": "Battery Storage – [Town], NH",
-          "summary": "[Short one-line summary]",
-          "size": "[Size] kWh · [battery system]",
-          "location": "[Town, State]",
-          "description": "[Project description.]",
-          "images": [],
-          "preview": [
-            "img/frame-1.jpg",
-            "img/frame-2.jpg",
-            "img/frame-3.jpg",
-            "img/sunset.jpg"
-          ]
+          "types": [
+            "commercial-solar",
+            "battery-storage"
+          ],
+          "sectors": [
+            "schools-universities"
+          ],
+          "label": "Schools &amp; Universities",
+          "title": "Hollis Brookline High School",
+          "summary": "Hollis, NH",
+          "spec": "Under construction | 489 kW DC solar PV",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/Hollis-Progress.webp"
+          ],
+          "facts": [
+            [
+              "System",
+              "489 kW DC solar PV"
+            ],
+            [
+              "Battery storage",
+              "699 kWh (BESS)"
+            ],
+            [
+              "Interconnection",
+              "Utility non-export agreement"
+            ],
+            [
+              "Location",
+              "Hollis, NH"
+            ]
+          ],
+          "toggle": "Project Details"
         },
         {
-          "category": "ev-infrastructure",
-          "title": "EV Charging – [Town], NH",
-          "summary": "[Short one-line summary]",
-          "size": "[Number] chargers · [Level 2 / DC fast]",
-          "location": "[Town, State]",
-          "description": "[Project description.]",
-          "images": [],
-          "preview": [
-            "img/frame-2.jpg",
-            "img/frame-3.jpg",
-            "img/sunset.jpg",
-            "img/hero.jpg"
-          ]
+          "types": [
+            "commercial-solar"
+          ],
+          "sectors": [
+            "municipal-government"
+          ],
+          "label": "Municipal &amp; Government",
+          "title": "Hinsdale Transfer Station",
+          "summary": "Hinsdale, NH",
+          "spec": "60 kW DC solar PV",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/hinsdale.webp"
+          ],
+          "facts": [
+            [
+              "System",
+              "60 kW DC solar PV, grid-tied"
+            ],
+            [
+              "Location",
+              "Hinsdale, NH"
+            ]
+          ],
+          "toggle": "Project Details"
         },
         {
-          "category": "electrical-infrastructure",
-          "title": "Electrical Infrastructure – [Town], NH",
-          "summary": "[Short one-line summary]",
-          "size": "[Service size / scope]",
-          "location": "[Town, State]",
-          "description": "[Project description.]",
-          "images": [],
-          "preview": [
-            "img/frame-3.jpg",
-            "img/sunset.jpg",
-            "img/hero.jpg",
-            "img/frame-1.jpg"
-          ]
+          "types": [
+            "battery-storage"
+          ],
+          "label": "Commercial Battery Storage",
+          "title": "Commercial Battery Systems",
+          "summary": "120 kWh | High-voltage battery storage",
+          "spec": "Integrated with solar",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-commercial-battery-120kwh.webp"
+          ],
+          "facts": []
+        },
+        {
+          "types": [
+            "residential-solar"
+          ],
+          "label": "Residential Solar",
+          "title": "Residential Solar Project",
+          "summary": "12.32 kW | Rooftop solar",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-residential-solar-12kw.webp"
+          ],
+          "facts": []
+        },
+        {
+          "types": [
+            "battery-storage"
+          ],
+          "label": "Residential Battery Storage",
+          "title": "Residential Battery Project",
+          "summary": "30 kWh | Residential battery storage",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-residential-battery-1.webp",
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-proj-residential-battery-2.webp"
+          ],
+          "facts": []
+        }
+      ],
+      "sectors": [
+        {
+          "key": "municipal-government",
+          "label": "Municipal &amp; Government"
+        },
+        {
+          "key": "schools-universities",
+          "label": "Schools &amp; Universities"
+        },
+        {
+          "key": "solar-developers-epcs",
+          "label": "Solar Developers &amp; EPCs"
         }
       ]
     },
     {
-      "type": "cta",
-      "title": "Book An Appointment Today",
-      "subtitle": "Powering Progress. Building Confidence.",
+      "type": "cta_band",
+      "label": "Have a project in mind",
+      "title": "Have A Project",
+      "accent": "In Mind?",
+      "text": "Connect with Porter Energy Systems to discuss your upcoming solar, storage or EV charging project.",
       "button": {
-        "text": "Book An Appointment",
+        "text": "Discuss Your Project",
         "url": "/contact-us/#book-appointment"
-      }
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-sunset-solar-farm.webp",
+      "overlay": "rgba(16,16,17,0.7)"
     }
-  ]
+  ],
+  "seo": {
+    "title": "Projects | Commercial Solar, Utility-Scale Solar &amp; Energy Systems | Porter Energy Systems",
+    "url": "/projects/"
+  }
 }

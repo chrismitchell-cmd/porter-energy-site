@@ -1,0 +1,285 @@
+{
+  "version": "0.4",
+  "title": "PES – Explainer",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "c49b7bd",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature",
+        "_title": "Explainer – What are orphaned",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "_element_id": "orphaned-solar-systems"
+      },
+      "elements": [
+        {
+          "id": "84627c9",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 56,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "f708169",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Orphaned Solar Systems",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "6de3cc9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "What are orphaned <span class=\"pes-accent\">solar systems?</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "431e7c5",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>An orphaned solar system is one whose original installer is no longer available, has gone out of business, or no longer provides ongoing service. Porter can evaluate existing systems and determine what support is available.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "660a0ef",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Orphaned Solar Systems brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "0825ebe",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Common misconceptions",
+                "header_size": "h3",
+                "_css_classes": "pes-subhead"
+              },
+              "elements": []
+            },
+            {
+              "id": "2be8604",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "default",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-points pes-myths",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "2ed6674",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50,
+                    "css_classes": "pes-myth"
+                  },
+                  "elements": [
+                    {
+                      "id": "a773414",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "MYTH",
+                        "header_size": "span",
+                        "_css_classes": "pes-myth-label"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "fd67b3c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Only the original installer can service a system.",
+                        "header_size": "h3",
+                        "_css_classes": "pes-h4 pes-accent-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "756f86b",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>A qualified contractor may be able to help, depending on access, documentation and manufacturer restrictions.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "8dc4de9",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50,
+                    "css_classes": "pes-myth"
+                  },
+                  "elements": [
+                    {
+                      "id": "a8ed677",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "MYTH",
+                        "header_size": "span",
+                        "_css_classes": "pes-myth-label"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "af70571",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "An unsupported system must be replaced.",
+                        "header_size": "h3",
+                        "_css_classes": "pes-h4 pes-accent-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "6dcc9a5",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Some issues can be resolved through diagnostics, repairs or selective upgrades.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f44e804",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 44,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "11c30b6",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/2154948c-ba73-4e46-9e92-ce880e815fdf-scaled.jpg",
+                  "id": "",
+                  "alt": "Porter technician working on a rooftop solar array",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-frame-blue"
+              },
+              "elements": []
+            },
+            {
+              "id": "8e6451b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Original installer no longer available? We can help you find a path forward.",
+                "header_size": "p",
+                "_css_classes": "pes-photo-caption"
+              },
+              "elements": []
+            },
+            {
+              "id": "974de9b",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "More About Us",
+                "link": {
+                  "url": "/about-us/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn pes-btn-more"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3028 @@
+{
+  "version": "0.4",
+  "title": "PES – Service & Maintenance",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_header_footer",
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#1B1A1A"
+  },
+  "content": [
+    {
+      "id": "79e8e9c",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-hero",
+        "_title": "Hero",
+        "height": "min-height",
+        "custom_height": {
+          "unit": "px",
+          "size": 640,
+          "sizes": []
+        },
+        "custom_height_mobile": {
+          "unit": "px",
+          "size": 520,
+          "sizes": []
+        },
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(0,0,0,0.78)",
+        "background_overlay_color_stop": {
+          "unit": "%",
+          "size": 0,
+          "sizes": []
+        },
+        "background_overlay_color_b": "rgba(0,0,0,0.05)",
+        "background_overlay_color_b_stop": {
+          "unit": "%",
+          "size": 80,
+          "sizes": []
+        },
+        "background_overlay_gradient_angle": {
+          "unit": "deg",
+          "size": 90,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-solar-farm-aerial.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "2a3b450",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "eaa4caf",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Solar Service <span class=\"pes-accent\">& Maintenance</span>",
+                "header_size": "h1",
+                "_css_classes": "pes-h1"
+              },
+              "elements": []
+            },
+            {
+              "id": "c95dffc",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Expert electrical support for existing solar and battery systems, from homes and businesses to large-scale energy assets.</p>",
+                "_css_classes": "pes-lead"
+              },
+              "elements": []
+            },
+            {
+              "id": "d64741a",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request Service",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b4455b",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-jump",
+        "_title": "Find the right service – jump links",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "13399c0",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "b678e74",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "<span>Find The Right <span class=\"pes-accent\">Service</span></span>",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "cc7aec8",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "46876d9",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-jump-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "0fa6731",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "01",
+                        "header_size": "span",
+                        "_css_classes": "pes-jump-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "7d6d7c4",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "#solar-service-support",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-solar-panel",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "Solar Service & Support",
+                        "description_text": "<span class=\"pes-jump-aud\">Residential &amp; commercial</span>System care, monitoring and support.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-jump-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "42ba23d",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-jump-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "69bc669",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "02",
+                        "header_size": "span",
+                        "_css_classes": "pes-jump-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "9b46b3c",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "#operations-maintenance",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-industry",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "Operations & Maintenance",
+                        "description_text": "<span class=\"pes-jump-aud\">Commercial, industrial &amp; utility-scale</span>Contracted asset care and performance support.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-jump-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0fc0f3e",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-jump-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "117937b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "03",
+                        "header_size": "span",
+                        "_css_classes": "pes-jump-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "018af77",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "#solar-battery-repairs",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-tools",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "Solar & Battery Repairs",
+                        "description_text": "<span class=\"pes-jump-aud\">Residential &amp; commercial</span>Troubleshooting, fault diagnosis and repair.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-jump-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7c4f50",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature pes-svc-section",
+        "_title": "Service – Solar Service & Support",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "120",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "_element_id": "solar-service-support"
+      },
+      "elements": [
+        {
+          "id": "5ac94d8",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 52,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "f706f68",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "01",
+                "header_size": "span",
+                "_css_classes": "pes-svc-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "4fcb848",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "For Homeowners & Commercial Solar Owners",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "5748f5c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Solar Service <span class=\"pes-accent\">& Support</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "fd803ed",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Keep your existing system working as intended. Ideal for customers who need routine upkeep, monitoring help or ongoing support.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "9b5fd88",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "isInner": false,
+              "settings": {
+                "icon_list": [
+                  {
+                    "_id": "d2224f3",
+                    "text": "System health checks and preventive inspections",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "6200fac",
+                    "text": "Monitoring setup, connectivity and performance review",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "8ed6112",
+                    "text": "Maintenance recommendations and equipment support",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "956945d",
+                    "text": "Residential and commercial service plans",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "_css_classes": "pes-checklist pes-checklist-diamond"
+              },
+              "elements": []
+            },
+            {
+              "id": "f8b8399",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request Solar Service",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "5c5cc03",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 48,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "9430451",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-porter-technicians.png",
+                  "id": "",
+                  "alt": "Porter Energy Systems technicians servicing solar inverters",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-frame-blue pes-svc-photo"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4795d3b",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-info",
+        "_title": "Solar Service & Support – who it's for",
+        "padding": {
+          "unit": "px",
+          "top": "10",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "5b98216",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "d00c7ae",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Whether your system needs a routine checkup, monitoring assistance or a new service provider, our licensed electrical professionals help you understand its condition and plan the next step.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "390134b",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "3bf479f",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50.0
+                  },
+                  "elements": [
+                    {
+                      "id": "ad6ae0e",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-home",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Residential solar owners",
+                        "description_text": "System checkups, production concerns, monitoring access and support when your original installer is unavailable.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "41cdee0",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50.0
+                  },
+                  "elements": [
+                    {
+                      "id": "00cc582",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "selected_icon": {
+                          "value": "fas fa-building",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Commercial solar owners",
+                        "description_text": "System assessments, production review, monitoring assistance and service planning for existing PV assets.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44fb0a5",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-band",
+        "_title": "Orphaned solar – Your installer disappeared",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.72)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/qtq80-45vu5l-30.jpeg",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "1380ca2",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "52bf81b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Solar Service & Support",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "04c7989",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Your Solar Installer Disappeared. <span class=\"pes-accent\">Your Investment Did Not.</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "a8e340d",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Solar system service, monitoring support and ongoing care for homeowners and businesses, including systems installed by other companies.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "dd9ad33",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Get Solar Support",
+                "align": "center",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid pes-align-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "208529a",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature",
+        "_title": "Explainer – What are orphaned",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "_element_id": "orphaned-solar-systems"
+      },
+      "elements": [
+        {
+          "id": "e5490b1",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 56,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "f4bd0f3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Orphaned Solar Systems",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "1b22372",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "What are orphaned <span class=\"pes-accent\">solar systems?</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "6229574",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>An orphaned solar system is one whose original installer is no longer available, has gone out of business, or no longer provides ongoing service. Porter can evaluate existing systems and determine what support is available.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "e45ab91",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Orphaned Solar Systems brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "0716728",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Common misconceptions",
+                "header_size": "h3",
+                "_css_classes": "pes-subhead"
+              },
+              "elements": []
+            },
+            {
+              "id": "9862f72",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "default",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-points pes-myths",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "ac06d27",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50,
+                    "css_classes": "pes-myth"
+                  },
+                  "elements": [
+                    {
+                      "id": "c98ace8",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "MYTH",
+                        "header_size": "span",
+                        "_css_classes": "pes-myth-label"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "f717535",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Only the original installer can service a system.",
+                        "header_size": "h3",
+                        "_css_classes": "pes-h4 pes-accent-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "96993e8",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>A qualified contractor may be able to help, depending on access, documentation and manufacturer restrictions.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "b1e78fa",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50,
+                    "css_classes": "pes-myth"
+                  },
+                  "elements": [
+                    {
+                      "id": "a00cc67",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "MYTH",
+                        "header_size": "span",
+                        "_css_classes": "pes-myth-label"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "ff1b6fc",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "An unsupported system must be replaced.",
+                        "header_size": "h3",
+                        "_css_classes": "pes-h4 pes-accent-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3c33597",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Some issues can be resolved through diagnostics, repairs or selective upgrades.</p>",
+                        "_css_classes": "pes-body"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "9a1c486",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 44,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "0702d4b",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/2154948c-ba73-4e46-9e92-ce880e815fdf-scaled.jpg",
+                  "id": "",
+                  "alt": "Porter technician working on a rooftop solar array",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-frame-blue"
+              },
+              "elements": []
+            },
+            {
+              "id": "09471d4",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Original installer no longer available? We can help you find a path forward.",
+                "header_size": "p",
+                "_css_classes": "pes-photo-caption"
+              },
+              "elements": []
+            },
+            {
+              "id": "a5e2178",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "More About Us",
+                "link": {
+                  "url": "/about-us/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn pes-btn-more"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59abda0",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-band",
+        "_title": "Problem band – Why it matters",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.72)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/qtq80-45vu5l-31.jpeg",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
+      },
+      "elements": [
+        {
+          "id": "e741685",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "2c9f683",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Why Orphaned System Support Matters",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "b5e620e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "A missing installer should not leave a working energy investment <span class=\"pes-accent\">without a future.</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "b459856",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e59c209",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature pes-feature-reverse",
+        "_title": "How we can help – good fit",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "802868e",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 45,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "2344981",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Porter-Energy-Systems-at-a-Solar-Farm.png",
+                  "id": "",
+                  "alt": "Porter Energy Systems technician at a solar farm",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "011e6a7",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 55,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "adacf54",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "How We Can <span class=\"pes-accent\">Help</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "8fc70f4",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Is this a good fit for your system?",
+                "header_size": "h3",
+                "_css_classes": "pes-subhead"
+              },
+              "elements": []
+            },
+            {
+              "id": "8a2e1d7",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Every project is different. We can help evaluate the following outcomes and determine an appropriate service path.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "2e48c0b",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "isInner": false,
+              "settings": {
+                "icon_list": [
+                  {
+                    "_id": "e079125",
+                    "text": "Regain access to qualified support",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "713b8e4",
+                    "text": "Understand system condition and production",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "94f8ec6",
+                    "text": "Identify repair and upgrade options",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "ad283b8",
+                    "text": "Reduce unnecessary downtime",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "09e06f1",
+                    "text": "Create a practical ongoing service path",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "_css_classes": "pes-checklist"
+              },
+              "elements": []
+            },
+            {
+              "id": "8a33d93",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Get Solar Support",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcc0ef8",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-info pes-divider",
+        "_title": "Solar service plans",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        },
+        "_element_id": "solar-service-plans"
+      },
+      "elements": [
+        {
+          "id": "9a6e883",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "8028f49",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Solar Service <span class=\"pes-accent\">Plans</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "b04063a",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Ongoing support designed around your system, its size and your operational needs.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "5b7a665",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "f3250bd",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "018301e",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "/contact-us/#book-appointment",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-home",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Residential",
+                        "description_text": "Solar monitoring, periodic system checks, preventive maintenance and ongoing support.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "e998ba3",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "a760e64",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "#operations-maintenance",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-building",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Commercial",
+                        "description_text": "Scheduled inspections, performance reviews, monitoring and maintenance tailored to the facility.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d0eb4c2",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333
+                  },
+                  "elements": [
+                    {
+                      "id": "3dffb16",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "#operations-maintenance",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-solar-panel",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Utility-scale",
+                        "description_text": "Site-specific O&amp;M agreements for solar farms and larger assets, with reporting and field support as scoped.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b8574cd",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Ask about service plan options and customized O&M proposals.",
+                "header_size": "p",
+                "_css_classes": "pes-info-note pes-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5204674",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature",
+        "_title": "Company video",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "49481f3",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 48,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "caddfd8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Your Investment <span class=\"pes-accent\">Did Not Disappear</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "deea97f",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches orphaned solar systems with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "505895a",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Schedule a Consultation",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "dfb7d3a",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 52,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "d985577",
+              "elType": "widget",
+              "widgetType": "video",
+              "isInner": false,
+              "settings": {
+                "video_type": "hosted",
+                "hosted_url": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4",
+                  "id": "",
+                  "source": "library"
+                },
+                "show_image_overlay": "yes",
+                "image_overlay": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-porter-technicians.png",
+                  "id": "",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4e703a",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section",
+        "_title": "Who it's for",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "8ee919b",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "05facd8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Solar Support For <span class=\"pes-accent\">Your Property</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "3703bc0",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "narrow",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-audience",
+                "structure": "50"
+              },
+              "elements": [
+                {
+                  "id": "2ecaede",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card",
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/462595ba-3c01-4406-aae8-a2234f21f4d3.jpg",
+                      "id": "",
+                      "source": "library"
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover"
+                  },
+                  "elements": [
+                    {
+                      "id": "b2ef6f4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Homeowners",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "27296de",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Residential solar and battery owners needing routine support.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "97dfe9a",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card",
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/A87FB7CB-C17F-40A9-98B5-23E20E0A46AA_1_105_c.jpeg",
+                      "id": "",
+                      "source": "library"
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover"
+                  },
+                  "elements": [
+                    {
+                      "id": "0bcaa80",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Commercial property owners",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5944a35",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Existing rooftop and ground-mount systems at commercial sites.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "1745ccb",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card",
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/READY-Aerial-solar-farm-beside-gravel-roads-1.png",
+                      "id": "",
+                      "source": "library"
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover"
+                  },
+                  "elements": [
+                    {
+                      "id": "9b29747",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Solar asset managers",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d13f1c6",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Monitoring and service coordination; larger assets may need O&amp;M.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "163c19f",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card",
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/b8cc8634-c265-4ede-b072-616e0e725f52.jpg",
+                      "id": "",
+                      "source": "library"
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover"
+                  },
+                  "elements": [
+                    {
+                      "id": "dd32ef4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Property managers",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "03d64fe",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Support for systems across managed properties.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "35e22a0",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-audience-card",
+                    "background_background": "classic",
+                    "background_image": {
+                      "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Porter-Energy-Systems-Jobsite.png",
+                      "id": "",
+                      "source": "library"
+                    },
+                    "background_position": "center center",
+                    "background_size": "cover"
+                  },
+                  "elements": [
+                    {
+                      "id": "664c1e2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Facilities with unsupported equipment",
+                        "header_size": "h3",
+                        "_css_classes": "pes-card-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3f7565a",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Assessment of existing equipment and available service paths.</p>",
+                        "_css_classes": "pes-card-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf7421f",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature pes-svc-section pes-feature-reverse",
+        "_title": "Service – Operations & Maintenance",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "120",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "_element_id": "operations-maintenance"
+      },
+      "elements": [
+        {
+          "id": "4575b8e",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 48,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "661f832",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-inverter-row.jpg",
+                  "id": "",
+                  "alt": "Row of string inverters at a commercial solar site",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-svc-photo"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "cda1cfd",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 52,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "25bec8d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "02",
+                "header_size": "span",
+                "_css_classes": "pes-svc-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "f6834af",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "For Commercial, Industrial & Utility-Scale Assets",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "d111c1f",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Operations <span class=\"pes-accent\">& Maintenance</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "617c0ad",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Structured O&amp;M for asset owners, facility managers, developers, EPCs and solar farm operators who need ongoing asset care.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "d4b9e33",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "isInner": false,
+              "settings": {
+                "icon_list": [
+                  {
+                    "_id": "c616c57",
+                    "text": "Scheduled preventive maintenance and inspections",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "5f353fb",
+                    "text": "Production monitoring, fault review and reporting",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "9f14dc5",
+                    "text": "Corrective maintenance and electrical troubleshooting",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "d467886",
+                    "text": "Custom commercial and utility-scale O&M plans",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "_css_classes": "pes-checklist pes-checklist-diamond"
+              },
+              "elements": []
+            },
+            {
+              "id": "f1463ba",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request an O&M Proposal",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aecb3cb",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature pes-svc-section",
+        "_title": "Service – Solar & Battery Repairs",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "120",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "_element_id": "solar-battery-repairs"
+      },
+      "elements": [
+        {
+          "id": "800dadd",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 52,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "ad01bfb",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "03",
+                "header_size": "span",
+                "_css_classes": "pes-svc-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "0e4f16e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "For Homeowners & Commercial System Owners",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "63a09e8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Solar & Battery <span class=\"pes-accent\">Repairs</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "3a75b13",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>When your solar system or battery is not working properly, we help identify the issue and determine the right repair or replacement.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "a342433",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "isInner": false,
+              "settings": {
+                "icon_list": [
+                  {
+                    "_id": "5dcbd7d",
+                    "text": "Inverter, microinverter and optimizer fault diagnosis",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "a787c08",
+                    "text": "Battery faults, backup issues and system communication",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "d17569c",
+                    "text": "Electrical wiring, protection and connection repairs",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "ee40163",
+                    "text": "Equipment replacement and warranty coordination where applicable",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "_css_classes": "pes-checklist pes-checklist-diamond"
+              },
+              "elements": []
+            },
+            {
+              "id": "e584e32",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request a Repair",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "cf34c18",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 48,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "2ca30f0",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-inverter-wiring.webp",
+                  "id": "",
+                  "alt": "Clean inverter wiring after a solar repair",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-frame-blue pes-svc-photo"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7062129",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-gallery-section",
+        "_title": "Gallery – Real Solar",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "_element_id": "repair-examples"
+      },
+      "elements": [
+        {
+          "id": "f8308e1",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "539ecc9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "<span>Real Solar <span class=\"pes-accent\">Repair Examples</span></span>",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "b8129f7",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Our electrical service team can assess damaged connections, troubleshoot inverter and optimizer faults, and replace affected equipment where appropriate.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "70284ef",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "narrow",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-gallery",
+                "structure": "50"
+              },
+              "elements": [
+                {
+                  "id": "2f4158c",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-gallery-item",
+                    "_inline_size_mobile": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "68d0c6e",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-melted-solar-connector.webp",
+                          "id": "",
+                          "alt": "Melted solar connector",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-gallery-img"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "7737031",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Melted solar connector",
+                        "header_size": "p",
+                        "_css_classes": "pes-gallery-cap"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "ac7dbf4",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-gallery-item",
+                    "_inline_size_mobile": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "6448853",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-burnt-pv-connections.webp",
+                          "id": "",
+                          "alt": "Burnt PV connections",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-gallery-img"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e04323e",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Burnt PV connections",
+                        "header_size": "p",
+                        "_css_classes": "pes-gallery-cap"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "9910862",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-gallery-item",
+                    "_inline_size_mobile": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "93465ad",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-missing-optimizer.webp",
+                          "id": "",
+                          "alt": "Missing optimizer (33 of 34)",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-gallery-img"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b248a48",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Missing optimizer (33 of 34)",
+                        "header_size": "p",
+                        "_css_classes": "pes-gallery-cap"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "8a4c830",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-gallery-item",
+                    "_inline_size_mobile": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "50ca6c1",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-optimizer-replacement.webp",
+                          "id": "",
+                          "alt": "Solar optimizer replacement",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-gallery-img"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "ecf6259",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Solar optimizer replacement",
+                        "header_size": "p",
+                        "_css_classes": "pes-gallery-cap"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "9cb4a09",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 20.0,
+                    "css_classes": "pes-gallery-item",
+                    "_inline_size_mobile": 50
+                  },
+                  "elements": [
+                    {
+                      "id": "3303ee1",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image_size": "full",
+                        "image": {
+                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-corrected-inverter-display.webp",
+                          "id": "",
+                          "alt": "Corrected inverter display",
+                          "source": "library"
+                        },
+                        "_css_classes": "pes-frame pes-gallery-img"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "19d2933",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Corrected inverter display",
+                        "header_size": "p",
+                        "_css_classes": "pes-gallery-cap"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4ae91f",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-info",
+        "_title": "Need help with your system",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.8)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/qtq80-45vu5l-32.jpeg",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "_element_id": "request-service"
+      },
+      "elements": [
+        {
+          "id": "fe5f47a",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "21da4ec",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Need Help With <span class=\"pes-accent\">Your System?</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "f80858a",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Ask about one-time service or ongoing service plans for residential, commercial and utility-scale solar. Tell us about your system and we will help identify the right level of support.</p>",
+                "_css_classes": "pes-lead pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "7de8839",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "20"
+              },
+              "elements": [
+                {
+                  "id": "be73a1b",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50.0
+                  },
+                  "elements": [
+                    {
+                      "id": "e334a73",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "/contact-us/#book-appointment",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-home",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Home or business",
+                        "description_text": "System type, equipment brand and issue",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "31f3976",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 50.0
+                  },
+                  "elements": [
+                    {
+                      "id": "1d9d1d2",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "/contact-us/#book-appointment",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-solar-panel",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "top",
+                        "title_text": "Commercial or solar farm",
+                        "description_text": "Site capacity, location and scope of support",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-info-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "675d387",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request Service",
+                "align": "center",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid pes-align-center"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e92179",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section",
+        "_title": "Testimonials",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "6ec0ecb",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "cca80b8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "What Our Customers Say",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "3d293eb",
+              "elType": "widget",
+              "widgetType": "shortcode",
+              "isInner": false,
+              "settings": {
+                "shortcode": "[trustindex no-registration=google]",
+                "_css_classes": "pes-reviews"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3d1f0a",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 960,
+          "sizes": []
+        },
+        "css_classes": "pes-section",
+        "_title": "FAQs",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "120",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "fa3a0ea",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "34e6f46",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "FAQs",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "35d412c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Frequently Asked <span class=\"pes-accent\">Questions</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2 pes-h2-mixed pes-center"
+              },
+              "elements": []
+            },
+            {
+              "id": "3fcd64f",
+              "elType": "widget",
+              "widgetType": "accordion",
+              "isInner": false,
+              "settings": {
+                "tabs": [
+                  {
+                    "_id": "c5ee4c2",
+                    "tab_title": "What does orphaned solar system support involve?",
+                    "tab_content": "<p>We help establish a path forward when your original installer is no longer available, starting with equipment and system information.</p>"
+                  },
+                  {
+                    "_id": "4e84f9e",
+                    "tab_title": "Can this be designed for a larger facility?",
+                    "tab_content": "<p>Porter works on residential and large-scale commercial renewable energy installations. Our role depends on project scope and technical requirements.</p>"
+                  },
+                  {
+                    "_id": "94ffa59",
+                    "tab_title": "How do we know whether this is right for our property or project?",
+                    "tab_content": "<p>We review your goals, existing infrastructure, site conditions and technical information before recommending a scope.</p>"
+                  },
+                  {
+                    "_id": "bc85228",
+                    "tab_title": "Can this work with existing equipment?",
+                    "tab_content": "<p>Sometimes. Compatibility, capacity, equipment condition and applicable codes must be assessed first.</p>"
+                  },
+                  {
+                    "_id": "9d187b2",
+                    "tab_title": "What affects project cost and schedule?",
+                    "tab_content": "<p>Scope, access, electrical capacity, equipment availability, permitting, utility coordination and commissioning requirements can affect cost and timeline.</p>"
+                  },
+                  {
+                    "_id": "2fc04ef",
+                    "tab_title": "Can you service a system installed by someone else?",
+                    "tab_content": "<p>Yes, subject to equipment eligibility, documentation, system condition, monitoring access and manufacturer requirements.</p>"
+                  }
+                ],
+                "selected_icon": {
+                  "value": "fas fa-plus",
+                  "library": "fa-solid"
+                },
+                "selected_active_icon": {
+                  "value": "fas fa-minus",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "title_html_tag": "h3",
+                "faq_schema": "yes",
+                "_css_classes": "pes-faq"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ae0e36",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-cta",
+        "_title": "CTA – Schedule a consultation",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "48",
+          "right": "0",
+          "bottom": "48",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "233a3fa",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 70,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "f97daef",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "isInner": false,
+              "settings": {
+                "selected_icon": {
+                  "value": "far fa-calendar-alt",
+                  "library": "fa-regular"
+                },
+                "view": "default",
+                "position": "left",
+                "title_text": "Build A Better Energy Plan",
+                "description_text": "Share your system, location and current concerns. Our team will help identify the next practical step.",
+                "title_size": "h2",
+                "content_vertical_alignment": "middle",
+                "_css_classes": "pes-cta-box"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "eeff199",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 30,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "75af06b",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Get Solar Support",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-pill pes-align-right"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

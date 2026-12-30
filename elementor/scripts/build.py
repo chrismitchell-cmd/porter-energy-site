@@ -108,11 +108,19 @@ def two_tone(title, accent=""):
     return f'{title} <span class="pes-accent">{accent}</span>' if accent else title
 
 
-def video(ids, url, classes, preview=None):
+def video(ids, url, classes, preview=None, poster=None):
     # No url -> Elementor's sample video shows until the real YouTube/Vimeo link is pasted in.
-    extra = {"youtube_url": url} if url else {}
-    w = widget(ids, "video", classes, video_type="youtube", **extra)
-    PREVIEW_SRC[w["id"]] = preview
+    # An .mp4 link plays from the Media Library ("Self hosted"); poster = cover image.
+    if url and url.lower().endswith((".mp4", ".webm", ".mov")):
+        extra = {"hosted_url": {"url": url, "id": "", "source": "library"}}
+        kind = "hosted"
+    else:
+        extra = {"youtube_url": url} if url else {}
+        kind = "youtube"
+    if poster:
+        extra.update(show_image_overlay="yes", image_overlay={"url": poster, "id": "", "source": "library"})
+    w = widget(ids, "video", classes, video_type=kind, **extra)
+    PREVIEW_SRC[w["id"]] = poster or preview
     return w
 
 
@@ -193,7 +201,7 @@ def block_hero(ids, b):
                    "background_overlay_color_b_stop": px(80, "%"),
                    "background_overlay_gradient_angle": px(90, "deg")}
     widgets = ([heading(ids, b["kicker"], "p", "pes-kicker")] if b.get("kicker") else []) + [
-        heading(ids, b["title"], "h1", "pes-h1"),
+        heading(ids, two_tone(b["title"], b.get("accent")), "h1", "pes-h1"),
         text(ids, b["text"], "pes-lead"),
     ] + ([heading(ids, b["note"], "p", "pes-hero-note")] if b.get("note") else [])
     btns = [button(ids, b["button"])] if b.get("button") else []
@@ -292,12 +300,12 @@ def block_intro(ids, b):
 
 def block_band(ids, b):
     """'Why it matters' – centred statement over a darkened photo, gradient lines top and bottom."""
-    return section(ids, [column(ids, 100, [
-        heading(ids, b["kicker"], "p", "pes-eyebrow pes-center"),
-        heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2 pes-h2-mixed pes-center"),
+    return section(ids, [column(ids, 100, (
+        [heading(ids, b["kicker"], "p", "pes-eyebrow pes-center")] if b.get("kicker") else []) + [
+        heading(ids, two_tone(b["title"], b.get("accent")), b.get("tag", "h2"), "pes-h2 pes-h2-mixed pes-center"),
         text(ids, b["text"], "pes-lead pes-center"),
     ] + ([button(ids, b["button"], "pes-btn-solid pes-align-center")] if b.get("button") else []))],
-        "pes-section pes-band", title=b.get("label", "Problem band – Why it matters"),
+        "pes-section pes-band" + (" " + b["classes"] if b.get("classes") else ""), title=b.get("label", "Problem band – Why it matters"),
         column_position="middle", padding=box(110, 0, 110, 0), padding_mobile=box(80, 0, 80, 0),
         **bg_image(b.get("image"), b.get("overlay", "rgba(16,16,17,0.82)")))
 
@@ -325,9 +333,10 @@ def block_media(ids, b):
     copy = column(ids, 48, ([heading(ids, b["kicker"], "p", "pes-eyebrow")] if b.get("kicker") else []) + [
         heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2"),
         text(ids, b["text"]),
-    ] + ([button(ids, b["button"], "pes-btn pes-btn-more")] if b.get("button") else []),
+    ] + ([button(ids, b["button"], b["button"].get("style", "pes-btn pes-btn-more"))] if b.get("button") else []),
         content_position="center")
-    media = column(ids, 52, [video(ids, b.get("video"), frame_classes(b), "img/video.jpg")], content_position="center")
+    media = column(ids, 52, [video(ids, b.get("video"), frame_classes(b), "img/video.jpg", b.get("poster"))],
+                   content_position="center")
     return section(ids, [copy, media], "pes-section pes-feature", title=b.get("label", "Punch line + video"),
                    gap="wider", structure="20", column_position="middle",
                    padding=box(110, 0, 110, 0), padding_mobile=box(70, 0, 70, 0))
@@ -353,10 +362,11 @@ def block_audience(ids, b):
             c["settings"]["_inline_size"] = round(100 / per, 3)
     rows = [section(ids, cards[i:i + per], "pes-audience", inner=True, gap="narrow", structure=f"{min(per, n - i)}0")
             for i in range(0, n, per)]
-    return section(ids, [column(ids, 100, [
-        heading(ids, b["kicker"], "p", "pes-eyebrow pes-center"),
-        heading(ids, b["title"], "h2", "pes-h2 pes-h2-mixed pes-center"),
-    ] + rows)], "pes-section", title="Who it's for", padding=box(100, 0, 110, 0))
+    return section(ids, [column(ids, 100, (
+        [heading(ids, b["kicker"], "p", "pes-eyebrow pes-center")] if b.get("kicker") else []) + [
+        heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2 pes-h2-mixed pes-center"),
+    ] + ([text(ids, b["text"], "pes-lead pes-center")] if b.get("text") else []) + rows)],
+        "pes-section", title="Who it's for", padding=box(100, 0, 110, 0))
 
 
 def block_contact_cards(ids, b):
@@ -835,8 +845,8 @@ def block_footer_bottom(ids, b):
 
 
 def block_testimonials(ids, b):
-    return section(ids, [column(ids, 100, [
-        heading(ids, b["kicker"], "p", "pes-eyebrow pes-center"),
+    return section(ids, [column(ids, 100, (
+        [heading(ids, b["kicker"], "p", "pes-eyebrow pes-center")] if b.get("kicker") else []) + [
         heading(ids, b["title"], "h2", "pes-title-circuit"),
         widget(ids, "shortcode", "pes-reviews", shortcode=b["shortcode"]),
     ])], "pes-section", title="Testimonials", padding=box(90, 0, 60, 0),
@@ -846,7 +856,7 @@ def block_testimonials(ids, b):
 def block_faq(ids, b):
     return section(ids, [column(ids, 100, [
         heading(ids, b["kicker"], "p", "pes-eyebrow pes-center"),
-        heading(ids, b["title"], "h2", "pes-h2 pes-h2-mixed pes-center"),
+        heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2 pes-h2-mixed pes-center"),
         accordion(ids, b["items"], "pes-faq"),
     ])], "pes-section", title="FAQs", content_width=px(960), padding=box(60, 0, 120, 0))
 
@@ -932,6 +942,130 @@ def header_css():
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------------------
+# Service & Maintenance (one page, three jump-linked service sections)
+# ---------------------------------------------------------------------------
+def anchor(b):
+    """Section id for jump links (#solar-service-support …)."""
+    return {"_element_id": b["anchor"]} if b.get("anchor") else {}
+
+
+def block_jump(ids, b):
+    """'Find the right service' – three angled cards; each whole card jumps to its section."""
+    cols = []
+    for c in b["cards"]:
+        desc = f'<span class="pes-jump-aud">{c["audience"]}</span>{c["text"]}'
+        cols.append(column(ids, round(100 / len(b["cards"]), 3), [
+            heading(ids, c["number"], "span", "pes-jump-num"),
+            icon_box(ids, c["icon"], "pes-contact-card pes-jump-card", c["title"], desc,
+                     position="left", link="#" + c["anchor"]),
+        ], "pes-jump-col"))
+    return section(ids, [column(ids, 100, [
+        heading(ids, f'<span>{two_tone(b["title"], b.get("accent"))}</span>', "h2", "pes-title-circuit"),
+        card_grid(ids, cols),
+    ])], "pes-section pes-jump", title="Find the right service – jump links", padding=box(80, 0, 90, 0))
+
+
+def block_service(ids, b):
+    """One core service: big number, audience eyebrow, two-tone heading, text, checklist, CTA | photo."""
+    reverse = b.get("layout") == "image-left"
+    copy = column(ids, 52, [
+        heading(ids, b["number"], "span", "pes-svc-num"),
+        heading(ids, b["kicker"], "p", "pes-eyebrow"),
+        heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2"),
+        text(ids, b["text"]),
+        icon_list(ids, b["items"], "pes-checklist pes-checklist-diamond", "fas fa-check"),
+        button(ids, b["button"], "pes-btn-solid"),
+    ], content_position="center")
+    media = column(ids, 48, [image(ids, b["image"], frame_classes(b) + " pes-svc-photo", b.get("alt", b["title"]))],
+                   content_position="center")
+    return section(ids, [media, copy] if reverse else [copy, media],
+                   "pes-section pes-feature pes-svc-section" + (" pes-feature-reverse" if reverse else ""),
+                   title=f"Service – {b['title']} {b.get('accent', '')}".strip(),
+                   gap="wider", structure="20", column_position="middle",
+                   padding=box(120, 0, 110, 0), padding_mobile=box(80, 0, 70, 0), **anchor(b))
+
+
+def block_info_cards(ids, b):
+    """Optional heading + lead, then cards (eyebrow title + text, optional link), note and button."""
+    n = len(b["cards"])
+    cols = [column(ids, round(100 / n, 3), [
+        icon_box(ids, c.get("icon", "fas fa-solar-panel"), "pes-contact-card pes-info-card",
+                 c["title"], c["text"], position="top", link=c.get("url", ""))]) for c in b["cards"]]
+    head = []
+    if b.get("kicker"):
+        head.append(heading(ids, b["kicker"], "p", "pes-eyebrow pes-center"))
+    if b.get("title"):
+        head.append(heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2 pes-h2-mixed pes-center"))
+    if b.get("text"):
+        head.append(text(ids, b["text"], "pes-lead pes-center"))
+    tail = [heading(ids, b["note"], "p", "pes-info-note pes-center")] if b.get("note") else []
+    tail += [button(ids, b["button"], "pes-btn-solid pes-align-center")] if b.get("button") else []
+    return section(ids, [column(ids, 100, head + [card_grid(ids, cols)] + tail)],
+                   "pes-section pes-info" + (" " + b["classes"] if b.get("classes") else ""),
+                   title=b.get("label", "Info cards"), padding=box(*b.get("padding", (90, 0, 100, 0))),
+                   **(bg_image(b["image"], b.get("overlay", "rgba(16,16,17,0.82)")) if b.get("image") else {}),
+                   **anchor(b))
+
+
+def block_explainer(ids, b):
+    """'What are …?' – eyebrow, heading, paragraphs, myth cards | framed photo, caption, button."""
+    myths = section(ids, [
+        column(ids, 50, [heading(ids, m["label"], "span", "pes-myth-label"),
+                         heading(ids, m["title"], "h3", "pes-h4 pes-accent-title"),
+                         text(ids, m["text"])], "pes-myth")
+        for m in b["points"]], "pes-points pes-myths", inner=True, gap="default", structure="20")
+    copy = column(ids, 56, [
+        heading(ids, b["kicker"], "p", "pes-eyebrow"),
+        heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2"),
+    ] + [text(ids, t) for t in b["paragraphs"]] + [
+        heading(ids, b["points_title"], "h3", "pes-subhead"),
+        myths,
+    ], content_position="center")
+    media = column(ids, 44, [
+        image(ids, b["image"], frame_classes(b, "blue"), b.get("alt", b["title"])),
+        heading(ids, b["caption"], "p", "pes-photo-caption"),
+    ] + ([button(ids, b["button"], "pes-btn pes-btn-more")] if b.get("button") else []),
+        content_position="center")
+    return section(ids, [copy, media], "pes-section pes-feature", title="Explainer – " + b["title"],
+                   gap="wider", structure="20", column_position="middle",
+                   padding=box(110, 0, 110, 0), padding_mobile=box(70, 0, 70, 0), **anchor(b))
+
+
+def block_checklist_split(ids, b):
+    """Framed photo | two-tone heading, subhead, text, checklist and CTA."""
+    media = column(ids, 45, [image(ids, b["image"], frame_classes(b), b.get("alt", b["title"]))],
+                   content_position="center")
+    copy = column(ids, 55, [
+        heading(ids, two_tone(b["title"], b.get("accent")), "h2", "pes-h2"),
+        heading(ids, b["subtitle"], "h3", "pes-subhead"),
+        text(ids, b["text"]),
+        icon_list(ids, b["items"], "pes-checklist"),
+        button(ids, b["button"], "pes-btn-solid"),
+    ], content_position="center")
+    return section(ids, [media, copy], "pes-section pes-feature pes-feature-reverse",
+                   title=b.get("label", "Checklist + photo"), gap="wider", structure="20",
+                   column_position="middle", padding=box(110, 0, 110, 0), padding_mobile=box(70, 0, 70, 0))
+
+
+def block_gallery(ids, b):
+    """Photo gallery – framed photos with captions, one row (two per row on phones)."""
+    n = len(b["photos"])
+    cols = []
+    for ph in b["photos"]:
+        col = column(ids, round(100 / n, 3), [
+            image(ids, ph["url"], "pes-frame pes-gallery-img", ph["caption"]),
+            heading(ids, ph["caption"], "p", "pes-gallery-cap"),
+        ], "pes-gallery-item", _inline_size_mobile=50)
+        cols.append(col)
+    return section(ids, [column(ids, 100, [
+        heading(ids, f'<span>{two_tone(b["title"], b.get("accent"))}</span>', "h2", "pes-title-circuit"),
+        text(ids, b["text"], "pes-lead pes-center"),
+        section(ids, cols, "pes-gallery", inner=True, gap="narrow", structure=f"{n}0"),
+    ])], "pes-section pes-gallery-section", title="Gallery – " + b["title"],
+        padding=box(100, 0, 110, 0), **anchor(b))
+
+
 BLOCKS = {
     "styles": block_styles,
     "hero": block_hero,
@@ -967,6 +1101,12 @@ BLOCKS = {
     "map": block_map,
     "cta": block_cta,
     "header": block_header,
+    "jump": block_jump,
+    "service": block_service,
+    "info_cards": block_info_cards,
+    "explainer": block_explainer,
+    "checklist_split": block_checklist_split,
+    "gallery": block_gallery,
 }
 
 STYLES_BLOCK = {"type": "styles"}
@@ -1117,7 +1257,8 @@ def render(el):
         layout = "elementor-section-full_width" if s.get("layout") == "full_width" else "elementor-section-boxed"
         middle = " pv-middle" if s.get("column_position") == "middle" else ""
         kids = "".join(render(c) for c in el["elements"])
-        return (f'<section class="elementor-section elementor-element {layout}{middle} {s.get("css_classes", "")}" '
+        sid = f' id="{s["_element_id"]}"' if s.get("_element_id") else ""
+        return (f'<section{sid} class="elementor-section elementor-element {layout}{middle} {s.get("css_classes", "")}" '
                 f'style="{";".join(style)}">{overlay}'
                 f'<div class="elementor-container elementor-column-gap-{s.get("gap", "default")}" style="{cstyle}">'
                 f'{kids}</div></section>')
@@ -1159,7 +1300,9 @@ def render(el):
         v = s["selected_icon"]["value"]
         icon_svg = next((svg for k, svg in PREVIEW_ICONS.items() if k in v),
                         PREVIEW_CALENDAR if "calendar" in v else PREVIEW_ICON)
-        title = (f'<{s["title_size"]} class="elementor-icon-box-title"><span>{s["title_text"]}</span>'
+        href = s.get("link", {}).get("url")
+        ttext = f'<a href="{html.escape(href)}">{s["title_text"]}</a>' if href else f'<span>{s["title_text"]}</span>'
+        title = (f'<{s["title_size"]} class="elementor-icon-box-title">{ttext}'
                  f'</{s["title_size"]}>' if s["title_text"] else "")
         body = (f'<div class="elementor-icon-box-wrapper"><div class="elementor-icon-box-icon">'
                 f'<span class="elementor-icon">{icon_svg}</span></div>'
@@ -1431,6 +1574,7 @@ PAGE_CSS_GROUPS = {
     "pes-about-us": "about", "pes-open-positions": "about",
     "pes-projects": "projects",
     "pes-blog": "blog", "pes-single-post": "blog",
+    "pes-service-maintenance": "service",
 }
 PAGE_CSS_WHERE = {
     "home": "the Home page",
@@ -1438,6 +1582,7 @@ PAGE_CSS_WHERE = {
     "about": "the About Us page AND the Open Positions page",
     "projects": "the Projects page",
     "blog": "the Blog page AND the Single Post template (Theme Builder)",
+    "service": "the Service & Maintenance page",
 }
 HEADER_ONLY = {"pes-header", "pes-header-cta", "pes-header-styles", "pes-logo", "pes-mega", "pes-nav", "pes-nav-col"}
 

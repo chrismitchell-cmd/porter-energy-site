@@ -1,0 +1,404 @@
+{
+  "title": "PES – Service & Maintenance",
+  "slug": "pes-service-maintenance",
+  "seo": {
+    "title": "Solar Service & Maintenance | Porter Energy Systems",
+    "url": "/service-maintenance/"
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "title": "Solar Service",
+      "accent": "& Maintenance",
+      "text": "Expert electrical support for existing solar and battery systems, from homes and businesses to large-scale energy assets.",
+      "button": {
+        "text": "Request Service",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid"
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-solar-farm-aerial.webp"
+    },
+    {
+      "type": "jump",
+      "title": "Find The Right",
+      "accent": "Service",
+      "cards": [
+        {
+          "number": "01",
+          "anchor": "solar-service-support",
+          "icon": "fas fa-solar-panel",
+          "title": "Solar Service & Support",
+          "audience": "Residential &amp; commercial",
+          "text": "System care, monitoring and support."
+        },
+        {
+          "number": "02",
+          "anchor": "operations-maintenance",
+          "icon": "fas fa-industry",
+          "title": "Operations & Maintenance",
+          "audience": "Commercial, industrial &amp; utility-scale",
+          "text": "Contracted asset care and performance support."
+        },
+        {
+          "number": "03",
+          "anchor": "solar-battery-repairs",
+          "icon": "fas fa-tools",
+          "title": "Solar & Battery Repairs",
+          "audience": "Residential &amp; commercial",
+          "text": "Troubleshooting, fault diagnosis and repair."
+        }
+      ]
+    },
+    {
+      "type": "service",
+      "anchor": "solar-service-support",
+      "number": "01",
+      "kicker": "For Homeowners & Commercial Solar Owners",
+      "title": "Solar Service",
+      "accent": "& Support",
+      "text": "Keep your existing system working as intended. Ideal for customers who need routine upkeep, monitoring help or ongoing support.",
+      "items": [
+        "System health checks and preventive inspections",
+        "Monitoring setup, connectivity and performance review",
+        "Maintenance recommendations and equipment support",
+        "Residential and commercial service plans"
+      ],
+      "button": {
+        "text": "Request Solar Service",
+        "url": "/contact-us/#book-appointment"
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-porter-technicians.png",
+      "alt": "Porter Energy Systems technicians servicing solar inverters",
+      "frame": "blue"
+    },
+    {
+      "type": "info_cards",
+      "label": "Solar Service & Support – who it's for",
+      "text": "Whether your system needs a routine checkup, monitoring assistance or a new service provider, our licensed electrical professionals help you understand its condition and plan the next step.",
+      "cards": [
+        {
+          "icon": "fas fa-home",
+          "title": "Residential solar owners",
+          "text": "System checkups, production concerns, monitoring access and support when your original installer is unavailable."
+        },
+        {
+          "icon": "fas fa-building",
+          "title": "Commercial solar owners",
+          "text": "System assessments, production review, monitoring assistance and service planning for existing PV assets."
+        }
+      ],
+      "padding": [
+        10,
+        0,
+        100,
+        0
+      ]
+    },
+    {
+      "type": "band",
+      "label": "Orphaned solar – Your installer disappeared",
+      "kicker": "Solar Service & Support",
+      "tag": "h2",
+      "title": "Your Solar Installer Disappeared.",
+      "accent": "Your Investment Did Not.",
+      "text": "Solar system service, monitoring support and ongoing care for homeowners and businesses, including systems installed by other companies.",
+      "button": {
+        "text": "Get Solar Support",
+        "url": "/contact-us/#book-appointment"
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/qtq80-45vu5l-30.jpeg",
+      "overlay": "rgba(16,16,17,0.72)"
+    },
+    {
+      "type": "explainer",
+      "anchor": "orphaned-solar-systems",
+      "kicker": "Orphaned Solar Systems",
+      "title": "What are orphaned",
+      "accent": "solar systems?",
+      "paragraphs": [
+        "An orphaned solar system is one whose original installer is no longer available, has gone out of business, or no longer provides ongoing service. Porter can evaluate existing systems and determine what support is available.",
+        "Orphaned Solar Systems brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts."
+      ],
+      "points_title": "Common misconceptions",
+      "points": [
+        {
+          "label": "MYTH",
+          "title": "Only the original installer can service a system.",
+          "text": "A qualified contractor may be able to help, depending on access, documentation and manufacturer restrictions."
+        },
+        {
+          "label": "MYTH",
+          "title": "An unsupported system must be replaced.",
+          "text": "Some issues can be resolved through diagnostics, repairs or selective upgrades."
+        }
+      ],
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/2154948c-ba73-4e46-9e92-ce880e815fdf-scaled.jpg",
+      "alt": "Porter technician working on a rooftop solar array",
+      "caption": "Original installer no longer available? We can help you find a path forward.",
+      "button": {
+        "text": "More About Us",
+        "url": "/about-us/"
+      }
+    },
+    {
+      "type": "band",
+      "kicker": "Why Orphaned System Support Matters",
+      "title": "A missing installer should not leave a working energy investment",
+      "accent": "without a future.",
+      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/qtq80-45vu5l-31.jpeg",
+      "overlay": "rgba(16,16,17,0.72)"
+    },
+    {
+      "type": "checklist_split",
+      "label": "How we can help – good fit",
+      "title": "How We Can",
+      "accent": "Help",
+      "subtitle": "Is this a good fit for your system?",
+      "text": "Every project is different. We can help evaluate the following outcomes and determine an appropriate service path.",
+      "items": [
+        "Regain access to qualified support",
+        "Understand system condition and production",
+        "Identify repair and upgrade options",
+        "Reduce unnecessary downtime",
+        "Create a practical ongoing service path"
+      ],
+      "button": {
+        "text": "Get Solar Support",
+        "url": "/contact-us/#book-appointment"
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/Porter-Energy-Systems-at-a-Solar-Farm.png",
+      "alt": "Porter Energy Systems technician at a solar farm"
+    },
+    {
+      "type": "info_cards",
+      "label": "Solar service plans",
+      "anchor": "solar-service-plans",
+      "title": "Solar Service",
+      "accent": "Plans",
+      "text": "Ongoing support designed around your system, its size and your operational needs.",
+      "cards": [
+        {
+          "icon": "fas fa-home",
+          "title": "Residential",
+          "text": "Solar monitoring, periodic system checks, preventive maintenance and ongoing support.",
+          "url": "/contact-us/#book-appointment"
+        },
+        {
+          "icon": "fas fa-building",
+          "title": "Commercial",
+          "text": "Scheduled inspections, performance reviews, monitoring and maintenance tailored to the facility.",
+          "url": "#operations-maintenance"
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Utility-scale",
+          "text": "Site-specific O&amp;M agreements for solar farms and larger assets, with reporting and field support as scoped.",
+          "url": "#operations-maintenance"
+        }
+      ],
+      "note": "Ask about service plan options and customized O&M proposals.",
+      "divider": true
+    },
+    {
+      "type": "media",
+      "label": "Company video",
+      "title": "Your Investment",
+      "accent": "Did Not Disappear",
+      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches orphaned solar systems with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
+      "button": {
+        "text": "Schedule a Consultation",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid"
+      },
+      "video": "https://porterenergysystems.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4",
+      "poster": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-porter-technicians.png"
+    },
+    {
+      "type": "audience",
+      "title": "Solar Support For",
+      "accent": "Your Property",
+      "per_row": 5,
+      "cards": [
+        {
+          "title": "Homeowners",
+          "text": "Residential solar and battery owners needing routine support.",
+          "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/462595ba-3c01-4406-aae8-a2234f21f4d3.jpg"
+        },
+        {
+          "title": "Commercial property owners",
+          "text": "Existing rooftop and ground-mount systems at commercial sites.",
+          "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/A87FB7CB-C17F-40A9-98B5-23E20E0A46AA_1_105_c.jpeg"
+        },
+        {
+          "title": "Solar asset managers",
+          "text": "Monitoring and service coordination; larger assets may need O&amp;M.",
+          "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/READY-Aerial-solar-farm-beside-gravel-roads-1.png"
+        },
+        {
+          "title": "Property managers",
+          "text": "Support for systems across managed properties.",
+          "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/b8cc8634-c265-4ede-b072-616e0e725f52.jpg"
+        },
+        {
+          "title": "Facilities with unsupported equipment",
+          "text": "Assessment of existing equipment and available service paths.",
+          "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/Porter-Energy-Systems-Jobsite.png"
+        }
+      ]
+    },
+    {
+      "type": "service",
+      "anchor": "operations-maintenance",
+      "number": "02",
+      "layout": "image-left",
+      "kicker": "For Commercial, Industrial & Utility-Scale Assets",
+      "title": "Operations",
+      "accent": "& Maintenance",
+      "text": "Structured O&amp;M for asset owners, facility managers, developers, EPCs and solar farm operators who need ongoing asset care.",
+      "items": [
+        "Scheduled preventive maintenance and inspections",
+        "Production monitoring, fault review and reporting",
+        "Corrective maintenance and electrical troubleshooting",
+        "Custom commercial and utility-scale O&M plans"
+      ],
+      "button": {
+        "text": "Request an O&M Proposal",
+        "url": "/contact-us/#book-appointment"
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-inverter-row.jpg",
+      "alt": "Row of string inverters at a commercial solar site"
+    },
+    {
+      "type": "service",
+      "anchor": "solar-battery-repairs",
+      "number": "03",
+      "kicker": "For Homeowners & Commercial System Owners",
+      "title": "Solar & Battery",
+      "accent": "Repairs",
+      "text": "When your solar system or battery is not working properly, we help identify the issue and determine the right repair or replacement.",
+      "items": [
+        "Inverter, microinverter and optimizer fault diagnosis",
+        "Battery faults, backup issues and system communication",
+        "Electrical wiring, protection and connection repairs",
+        "Equipment replacement and warranty coordination where applicable"
+      ],
+      "button": {
+        "text": "Request a Repair",
+        "url": "/contact-us/#book-appointment"
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-inverter-wiring.webp",
+      "alt": "Clean inverter wiring after a solar repair",
+      "frame": "blue"
+    },
+    {
+      "type": "gallery",
+      "anchor": "repair-examples",
+      "title": "Real Solar",
+      "accent": "Repair Examples",
+      "text": "Our electrical service team can assess damaged connections, troubleshoot inverter and optimizer faults, and replace affected equipment where appropriate.",
+      "photos": [
+        {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-melted-solar-connector.webp",
+          "caption": "Melted solar connector"
+        },
+        {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-burnt-pv-connections.webp",
+          "caption": "Burnt PV connections"
+        },
+        {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-missing-optimizer.webp",
+          "caption": "Missing optimizer (33 of 34)"
+        },
+        {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-optimizer-replacement.webp",
+          "caption": "Solar optimizer replacement"
+        },
+        {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-corrected-inverter-display.webp",
+          "caption": "Corrected inverter display"
+        }
+      ]
+    },
+    {
+      "type": "info_cards",
+      "label": "Need help with your system",
+      "anchor": "request-service",
+      "title": "Need Help With",
+      "accent": "Your System?",
+      "text": "Ask about one-time service or ongoing service plans for residential, commercial and utility-scale solar. Tell us about your system and we will help identify the right level of support.",
+      "cards": [
+        {
+          "icon": "fas fa-home",
+          "title": "Home or business",
+          "text": "System type, equipment brand and issue",
+          "url": "/contact-us/#book-appointment"
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Commercial or solar farm",
+          "text": "Site capacity, location and scope of support",
+          "url": "/contact-us/#book-appointment"
+        }
+      ],
+      "button": {
+        "text": "Request Service",
+        "url": "/contact-us/#book-appointment"
+      },
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/qtq80-45vu5l-32.jpeg",
+      "overlay": "rgba(16,16,17,0.8)",
+      "padding": [
+        100,
+        0,
+        110,
+        0
+      ]
+    },
+    {
+      "type": "testimonials",
+      "title": "What Our Customers Say",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "type": "faq",
+      "kicker": "FAQs",
+      "title": "Frequently Asked",
+      "accent": "Questions",
+      "items": [
+        {
+          "q": "What does orphaned solar system support involve?",
+          "a": "We help establish a path forward when your original installer is no longer available, starting with equipment and system information."
+        },
+        {
+          "q": "Can this be designed for a larger facility?",
+          "a": "Porter works on residential and large-scale commercial renewable energy installations. Our role depends on project scope and technical requirements."
+        },
+        {
+          "q": "How do we know whether this is right for our property or project?",
+          "a": "We review your goals, existing infrastructure, site conditions and technical information before recommending a scope."
+        },
+        {
+          "q": "Can this work with existing equipment?",
+          "a": "Sometimes. Compatibility, capacity, equipment condition and applicable codes must be assessed first."
+        },
+        {
+          "q": "What affects project cost and schedule?",
+          "a": "Scope, access, electrical capacity, equipment availability, permitting, utility coordination and commissioning requirements can affect cost and timeline."
+        },
+        {
+          "q": "Can you service a system installed by someone else?",
+          "a": "Yes, subject to equipment eligibility, documentation, system condition, monitoring access and manufacturer requirements."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Build A Better Energy Plan",
+      "subtitle": "Share your system, location and current concerns. Our team will help identify the next practical step.",
+      "button": {
+        "text": "Get Solar Support",
+        "url": "/contact-us/#book-appointment"
+      }
+    }
+  ]
+}

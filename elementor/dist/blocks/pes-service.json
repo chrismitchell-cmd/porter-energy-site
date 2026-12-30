@@ -1,0 +1,194 @@
+{
+  "version": "0.4",
+  "title": "PES – Service",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "27bd9f8",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "wider",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-feature pes-svc-section",
+        "_title": "Service – Solar Service & Support",
+        "structure": "20",
+        "column_position": "middle",
+        "padding": {
+          "unit": "px",
+          "top": "120",
+          "right": "0",
+          "bottom": "110",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "_element_id": "solar-service-support"
+      },
+      "elements": [
+        {
+          "id": "3c32d29",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 52,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "40264d0",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "01",
+                "header_size": "span",
+                "_css_classes": "pes-svc-num"
+              },
+              "elements": []
+            },
+            {
+              "id": "86fcb36",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "For Homeowners & Commercial Solar Owners",
+                "header_size": "p",
+                "_css_classes": "pes-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "f0357c5",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Solar Service <span class=\"pes-accent\">& Support</span>",
+                "header_size": "h2",
+                "_css_classes": "pes-h2"
+              },
+              "elements": []
+            },
+            {
+              "id": "854df19",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Keep your existing system working as intended. Ideal for customers who need routine upkeep, monitoring help or ongoing support.</p>",
+                "_css_classes": "pes-body"
+              },
+              "elements": []
+            },
+            {
+              "id": "e1b66ab",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "isInner": false,
+              "settings": {
+                "icon_list": [
+                  {
+                    "_id": "c059726",
+                    "text": "System health checks and preventive inspections",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "0e31272",
+                    "text": "Monitoring setup, connectivity and performance review",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "14fd14e",
+                    "text": "Maintenance recommendations and equipment support",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "b4afb03",
+                    "text": "Residential and commercial service plans",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "_css_classes": "pes-checklist pes-checklist-diamond"
+              },
+              "elements": []
+            },
+            {
+              "id": "0b8c0ce",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request Solar Service",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "b762a34",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 48,
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "27ce784",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image_size": "full",
+                "image": {
+                  "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-porter-technicians.png",
+                  "id": "",
+                  "alt": "Porter Energy Systems technicians servicing solar inverters",
+                  "source": "library"
+                },
+                "_css_classes": "pes-frame pes-frame-blue pes-svc-photo"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

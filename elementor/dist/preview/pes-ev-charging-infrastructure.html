@@ -2329,6 +2329,105 @@ body:not(.elementor-editor-active) .elementor .pes-proj-row > .elementor-contain
 }
 
 /* --------------------------------------------------------------------------
+   Service & Maintenance page (one page, three jump-linked services)
+   pes-jump / pes-jump-card – "Find the right service" cards; the whole card jumps
+   pes-svc-section / pes-svc-num – a core service section and its big outline number
+   pes-info-card            – small angled info cards (owners, plans, next step)
+   pes-myth / pes-myth-label – misconception cards with a gradient MYTH tag
+   pes-gallery-img / -cap   – repair photo gallery
+   -------------------------------------------------------------------------- */
+html:has(.pes-jump) { scroll-behavior: smooth; }
+.elementor .pes-svc-section,
+.elementor .pes-anchor,
+.elementor .pes-gallery-section,
+.elementor .pes-info { scroll-margin-top: 96px; }
+
+.elementor .pes-jump-col > .elementor-widget-wrap { position: relative; }
+.elementor .pes-jump-num {
+  position: absolute !important; top: -26px; right: 14px; z-index: 2; width: auto !important; pointer-events: none;
+}
+.elementor .pes-jump-num .elementor-heading-title {
+  font-family: var(--pes-font-head); font-size: 64px; font-weight: 800; line-height: 1;
+  color: transparent !important; -webkit-text-stroke: 1.5px rgba(234, 162, 78, 0.55);
+}
+.elementor .pes-jump-card.elementor-widget { padding: 34px 28px 30px; cursor: pointer; }
+.elementor .pes-jump-card .elementor-icon-box-wrapper { display: flex; align-items: flex-start; gap: 18px; text-align: left; }
+.elementor .pes-jump-card .elementor-icon-box-icon { margin: 4px 0 0 !important; flex: 0 0 auto; }
+.elementor .pes-jump-card.elementor-widget-icon-box .elementor-icon { font-size: 34px; }
+.elementor .pes-jump-card.elementor-widget-icon-box .elementor-icon-box-title { font-size: 23px; margin-bottom: 6px; }
+.elementor .pes-jump-card .elementor-icon-box-title a::after { content: ""; position: absolute; inset: 0; z-index: 3; }
+.elementor .pes-jump-card.elementor-widget-icon-box .elementor-icon-box-description { font-size: 15px; line-height: 1.6; }
+.elementor .pes-jump-card.elementor-widget-icon-box .elementor-icon-box-description::after {
+  content: "Jump to section \2193"; display: block; margin-top: 16px;
+  font-family: var(--pes-font-ui); font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--pes-amber);
+}
+.elementor .pes-jump-aud {
+  display: block; margin-bottom: 6px; font-family: var(--pes-font-ui); font-size: 12px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--pes-amber);
+}
+.elementor .pes-jump-card:hover { box-shadow: 0 0 34px rgba(234, 162, 78, 0.18); }
+
+.elementor .pes-svc-section { /* gradient rule that opens each core service */
+  border-top: 2px solid transparent;
+  border-image: linear-gradient(90deg, transparent, var(--pes-orange) 20%, var(--pes-gold) 80%, transparent) 1;
+}
+.elementor .pes-svc-num { margin-bottom: 10px !important; }
+.elementor .pes-svc-num .elementor-heading-title {
+  display: block; font-family: var(--pes-font-head); font-size: 110px; font-weight: 800; line-height: 0.9;
+  color: transparent !important; -webkit-text-stroke: 2px rgba(234, 162, 78, 0.45);
+}
+.elementor .pes-svc-photo img { min-height: 420px; }
+
+.elementor .pes-info-card.elementor-widget { padding: 32px 26px; }
+.elementor .pes-info-card .elementor-icon-box-wrapper { text-align: left; }
+.elementor .pes-info-card .elementor-icon-box-icon { margin-bottom: 14px; }
+.elementor .pes-info-card.elementor-widget-icon-box .elementor-icon { font-size: 30px; }
+.elementor .pes-info-card.elementor-widget-icon-box .elementor-icon-box-title { font-size: 22px; color: var(--pes-amber) !important; }
+.elementor .pes-info-card.elementor-widget-icon-box .elementor-icon-box-description { font-size: 15px; line-height: 1.65; color: var(--pes-text) !important; }
+.elementor .pes-info-card:hover .elementor-icon-box-title { color: var(--pes-gold) !important; }
+.elementor .pes-info-note { margin-top: 28px; }
+.elementor .pes-info-note .elementor-heading-title {
+  font-family: var(--pes-font-ui); font-size: 15px; font-weight: 600; color: var(--pes-white) !important;
+}
+.elementor .pes-info-note + .elementor-widget-button { margin-top: 18px; }
+
+.elementor .pes-myths { margin-top: 6px; }
+.elementor .pes-myths > .elementor-container { gap: 16px; }
+.elementor .pes-myths > .elementor-container > .pes-myth { width: calc(50% - 8px) !important; }
+.elementor .pes-myth > .elementor-widget-wrap {
+  --pes-cut: 14px; padding: 22px 20px 8px !important; background: #232121;
+  clip-path: polygon(var(--pes-cut) 0, 100% 0, 100% calc(100% - var(--pes-cut)), calc(100% - var(--pes-cut)) 100%, 0 100%, 0 var(--pes-cut));
+}
+.elementor .pes-myth-label .elementor-heading-title {
+  display: inline-block; padding: 4px 10px; font-family: var(--pes-font-ui); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.12em; color: #111 !important; background: var(--pes-gradient);
+}
+.elementor .pes-myth .elementor-widget-heading:not(.pes-myth-label) .elementor-heading-title { font-size: 19px; margin-top: 4px; }
+.elementor .pes-myth .elementor-widget-text-editor { font-size: 15px; }
+.elementor .pes-photo-caption { margin-top: 16px; }
+.elementor .pes-photo-caption .elementor-heading-title {
+  font-family: var(--pes-font-body); font-size: 15px; font-style: italic; color: var(--pes-text) !important;
+}
+
+.elementor .pes-gallery { margin-top: 30px; }
+.elementor .pes-gallery-item > .elementor-widget-wrap { padding: 0 8px !important; }
+.elementor .pes-gallery-img img { width: 100%; min-height: 0; aspect-ratio: 3 / 4; object-fit: cover; }
+.elementor .pes-gallery-img img { transition: transform 0.35s ease, filter 0.35s ease; }
+.elementor .pes-gallery-item:hover .pes-gallery-img img { transform: scale(1.04); filter: brightness(1.08); }
+.elementor .pes-gallery-cap { margin-top: 12px; }
+.elementor .pes-gallery-cap .elementor-heading-title {
+  font-family: var(--pes-font-ui); font-size: 14px; font-weight: 700; text-align: center; color: var(--pes-amber) !important;
+}
+@media (max-width: 767px) {
+  .elementor .pes-svc-num .elementor-heading-title { font-size: 76px; }
+  .elementor .pes-jump-col { margin-bottom: 28px; }
+  .elementor .pes-gallery-item { margin-bottom: 14px; }
+  .elementor .pes-svc-photo img { min-height: 260px; }
+  .elementor .pes-myths > .elementor-container > .pes-myth { width: 100% !important; }
+}
+
+/* --------------------------------------------------------------------------
    Colour lock
    Elementor can stamp the site's Global Colours (orange primary, grey text)
    onto widgets when a template is inserted, and those per-element rules beat

@@ -1,0 +1,225 @@
+{
+  "version": "0.4",
+  "title": "PES – Jump",
+  "type": "section",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "7a1605f",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "boxed",
+        "gap": "default",
+        "content_width": {
+          "unit": "px",
+          "size": 1140,
+          "sizes": []
+        },
+        "css_classes": "pes-section pes-jump",
+        "_title": "Find the right service – jump links",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "7d8abad",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "ffc904b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "<span>Find The Right <span class=\"pes-accent\">Service</span></span>",
+                "header_size": "h2",
+                "_css_classes": "pes-title-circuit"
+              },
+              "elements": []
+            },
+            {
+              "id": "ee6076e",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "extended",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
+                },
+                "css_classes": "pes-card-grid",
+                "structure": "30"
+              },
+              "elements": [
+                {
+                  "id": "f767a95",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-jump-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "a624c4f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "01",
+                        "header_size": "span",
+                        "_css_classes": "pes-jump-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "65197f4",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "#solar-service-support",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-solar-panel",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "Solar Service & Support",
+                        "description_text": "<span class=\"pes-jump-aud\">Residential &amp; commercial</span>System care, monitoring and support.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-jump-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "aae230d",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-jump-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "a124018",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "02",
+                        "header_size": "span",
+                        "_css_classes": "pes-jump-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e15998e",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "#operations-maintenance",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-industry",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "Operations & Maintenance",
+                        "description_text": "<span class=\"pes-jump-aud\">Commercial, industrial &amp; utility-scale</span>Contracted asset care and performance support.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-jump-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "15c819f",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-jump-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "b8fcfba",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "03",
+                        "header_size": "span",
+                        "_css_classes": "pes-jump-num"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "fbbaaf3",
+                      "elType": "widget",
+                      "widgetType": "icon-box",
+                      "isInner": false,
+                      "settings": {
+                        "link": {
+                          "url": "#solar-battery-repairs",
+                          "is_external": "",
+                          "nofollow": "",
+                          "custom_attributes": ""
+                        },
+                        "selected_icon": {
+                          "value": "fas fa-tools",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "Solar & Battery Repairs",
+                        "description_text": "<span class=\"pes-jump-aud\">Residential &amp; commercial</span>Troubleshooting, fault diagnosis and repair.",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-contact-card pes-jump-card"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1459,9 +1459,14 @@ def block_peak_chart(ids, b):
 
 def block_cta_band(ids, b):
     """Closing band – heading, line, two buttons over a darkened photo; optional facts strip below."""
-    widgets = head_widgets(ids, b) + buttons(ids, b, "center")
+    widgets = head_widgets(ids, b) + ([] if b.get("buttons_last") else buttons(ids, b, "center"))
+    if b.get("list_title"):
+        widgets.append(heading(ids, b["list_title"], "p", "pes-list-title pes-center"))
     if b.get("items"):
-        widgets.append(diamonds(ids, b["items"], "pes-checklist pes-center-list"))
+        widgets.append(diamonds(ids, b["items"], "pes-checklist pes-center-list"
+                                + (" pes-checklist-2col" if b.get("list_cols") == 2 else "")))
+    if b.get("buttons_last"):
+        widgets += buttons(ids, b, "center")
     if b.get("small"):
         widgets.append(heading(ids, b["small"], "p", "pes-band-small"))
     if b.get("facts"):
@@ -1472,7 +1477,134 @@ def block_cta_band(ids, b):
                    padding=box(100, 0, 70, 0), padding_mobile=box(70, 0, 50, 0),
                    **bg_image(b.get("image"), b.get("overlay", "rgba(16,16,17,0.84)")))
 
+
+def block_featured_project(ids, b):
+    """Featured project – heading, then a framed photo beside location, size figure, scope and status."""
+    facts = [heading(ids, f'{fa_svg("fas fa-map-marker-alt")} {b["location"]}', "h3", "pes-fp-loc"),
+             heading(ids, b["size"], "p", "pes-fp-size"),
+             heading(ids, b["scope"], "h3", "pes-fp-scope")]
+    facts += [text(ids, t) for t in b["text"]]
+    if b.get("status"):
+        facts.append(heading(ids, f'{fa_svg("fas fa-check-circle")} {b["status"]}', "p", "pes-fp-status"))
+    photo = column(ids, 52, [image(ids, b["image"], frame_classes(b) + " pes-split-photo pes-fp-photo", b.get("alt", ""))],
+                   content_position="center")
+    inner = section(ids, [photo, column(ids, 48, facts, "pes-fp-facts", content_position="center")],
+                    "pes-fp-row", inner=True, gap="wider", structure="20", column_position="middle")
+    head = head_widgets(ids, {k: b[k] for k in ("kicker", "title", "accent") if k in b}, center=False)
+    return section(ids, [column(ids, 100, head + [inner])],
+                   "pes-section pes-feature pes-fp", title=b.get("label", "Featured project"),
+                   padding=box(100, 0, 100, 0), padding_mobile=box(70, 0, 70, 0), **anchor(b))
+
+
+PROGRESS_JS = """<script>
+(function () {
+  function init(box) {
+    if (box.dataset.ready) return; box.dataset.ready = '1';
+    var tabs = [].slice.call(box.querySelectorAll('.pes-prog-step')),
+        panels = [].slice.call(box.querySelectorAll('.pes-prog-panel')),
+        fill = box.querySelector('.pes-prog-fill'), of = box.querySelector('.pes-prog-of'),
+        prev = box.querySelector('.pes-prog-prev'), next = box.querySelector('.pes-prog-next'),
+        n = tabs.length, cur = 0;
+    function show(i, focus) {
+      cur = Math.max(0, Math.min(n - 1, i));
+      tabs.forEach(function (t, k) {
+        t.classList.toggle('is-active', k === cur); t.classList.toggle('is-done', k < cur);
+        t.setAttribute('aria-selected', k === cur ? 'true' : 'false'); t.tabIndex = k === cur ? 0 : -1;
+      });
+      panels.forEach(function (p, k) { p.hidden = k !== cur; p.classList.toggle('is-active', k === cur); });
+      fill.style.width = (n > 1 ? cur / (n - 1) * 100 : 100) + '%';
+      of.textContent = 'Step ' + (cur + 1) + ' of ' + n;
+      prev.disabled = cur === 0; next.disabled = cur === n - 1;
+      if (focus) tabs[cur].focus();
+    }
+    tabs.forEach(function (t, k) {
+      t.addEventListener('click', function () { show(k); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1, true); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1, true); }
+      });
+    });
+    prev.addEventListener('click', function () { show(cur - 1); });
+    next.addEventListener('click', function () { show(cur + 1); });
+    /* lightbox: steps through every photo of the project, ground to completion */
+    var shots = [].slice.call(box.querySelectorAll('.pes-prog-ph button')), lb = box.querySelector('.pes-lb'),
+        img = lb.querySelector('img'), cap = lb.querySelector('.pes-lb-cap'), at = 0, opener = null;
+    document.body.appendChild(lb);
+    function open(i) {
+      at = (i + shots.length) % shots.length; var s = shots[at];
+      img.src = s.dataset.full; img.alt = s.querySelector('img').alt;
+      cap.innerHTML = '<span>' + s.dataset.step + '</span>' + s.dataset.cap + '<em>' + (at + 1) + ' / ' + shots.length + '</em>';
+      if (lb.hidden) { opener = document.activeElement; lb.hidden = false; document.documentElement.classList.add('pes-lb-open');
+        lb.querySelector('.pes-lb-close').focus(); }
+      show(+s.dataset.panel);
+    }
+    function close() { lb.hidden = true; document.documentElement.classList.remove('pes-lb-open'); if (opener) opener.focus(); }
+    shots.forEach(function (s, i) { s.addEventListener('click', function () { open(i); }); });
+    lb.querySelector('.pes-lb-prev').addEventListener('click', function () { open(at - 1); });
+    lb.querySelector('.pes-lb-next').addEventListener('click', function () { open(at + 1); });
+    lb.querySelector('.pes-lb-close').addEventListener('click', close);
+    lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') open(at + 1); if (e.key === 'ArrowLeft') open(at - 1);
+    });
+    show(0);
+  }
+  function run() { document.querySelectorAll('.pes-prog').forEach(init); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+  window.addEventListener('elementor/frontend/init', run);
+})();
+</script>"""
+
+
+def block_progress(ids, b):
+    """Ground to completion – a numbered stepper; each step opens its photo set; photos open a lightbox."""
+    uid = "pes-prog-" + ids()
+    steps, panels, k = [], [], 0
+    for i, st in enumerate(b["steps"]):
+        num = f"{i + 1:02d}"
+        last = i == len(b["steps"]) - 1
+        steps.append(
+            f'<button type="button" class="pes-prog-step" role="tab" id="{uid}-t{i}" aria-controls="{uid}-p{i}">'
+            f'<span class="pes-prog-dot"><b>{num}</b>{fa_svg(st["icon"], "pes-prog-ico")}</span>'
+            f'<span class="pes-prog-name">{st["title"]}</span>'
+            f'<span class="pes-prog-count">{len(st["photos"])} photos</span></button>')
+        figs = []
+        for ph in st["photos"]:
+            figs.append(
+                f'<figure class="pes-prog-ph"><button type="button" data-full="{ph["src"]}" data-cap="{ph["cap"]}" '
+                f'data-step="{num} {st["title"]}" data-panel="{i}" aria-label="Enlarge: {ph["cap"]}">'
+                f'<img src="{ph["src"]}" alt="{ph["alt"]}" loading="lazy" decoding="async">'
+                f'<span class="pes-prog-zoom">{fa_svg("fas fa-expand")}</span></button>'
+                f'<figcaption>{ph["cap"]}</figcaption></figure>')
+            k += 1
+        panels.append(
+            f'<div class="pes-prog-panel" role="tabpanel" id="{uid}-p{i}" aria-labelledby="{uid}-t{i}"'
+            f'{"" if i == 0 else " hidden"}>'
+            f'<p class="pes-prog-ptitle"><span>{num}</span>{st["title"]}</p>'
+            f'<div class="pes-prog-grid pes-prog-n{len(st["photos"])}">{"".join(figs)}</div></div>')
+    html = (f'<div class="pes-prog" id="{uid}">'
+            f'<div class="pes-prog-track" role="tablist" aria-label="{b.get("aria", "Construction stages")}">'
+            f'<span class="pes-prog-line"><span class="pes-prog-fill"></span></span>{"".join(steps)}</div>'
+            f'{"".join(panels)}'
+            f'<div class="pes-prog-nav"><button type="button" class="pes-prog-prev">{fa_svg("fas fa-arrow-left")} Previous step</button>'
+            f'<span class="pes-prog-of">Step 1 of {len(steps)}</span>'
+            f'<button type="button" class="pes-prog-next">Next step {fa_svg("fas fa-arrow-right")}</button></div>'
+            f'<div class="pes-lb" role="dialog" aria-modal="true" aria-label="Project photos" hidden>'
+            f'<button type="button" class="pes-lb-close" aria-label="Close">{fa_svg("fas fa-times")}</button>'
+            f'<button type="button" class="pes-lb-prev" aria-label="Previous photo">{fa_svg("fas fa-chevron-left")}</button>'
+            f'<figure><img src="" alt=""><figcaption class="pes-lb-cap"></figcaption></figure>'
+            f'<button type="button" class="pes-lb-next" aria-label="Next photo">{fa_svg("fas fa-chevron-right")}</button>'
+            f'</div></div>\n{PROGRESS_JS}')
+    body = head_widgets(ids, b, center=True) + [widget(ids, "html", "pes-prog-widget", html=html)]
+    return section(ids, [column(ids, 100, body)], "pes-section pes-prog-section",
+                   title=b.get("label", "Ground to completion"),
+                   padding=box(90, 0, 100, 0), padding_mobile=box(64, 0, 70, 0), **anchor(b))
+
+
 BLOCKS = {
+    "featured_project": block_featured_project,
+    "progress": block_progress,
     "text_panel": block_text_panel,
     "styles": block_styles,
     "hero": block_hero,
@@ -2079,6 +2211,8 @@ PIN_SITE_SELECTORS = {".elementor .pes-feature .pes-body + .pes-why-row"}
 def rule_dest(selector, use):
     """Where a rule belongs: "site", a page group, or None (header-only / unused)."""
     classes = set(re.findall(r"\.(pes-[a-z0-9-]+)", selector))
+    if (m := re.match(r"\s*@keyframes\s+(pes-[a-z0-9-]+)", selector)) and m.group(1) in use:
+        classes = {m.group(1)}  # a keyframes block goes with the component of the same name
     if not classes:
         return None if "elementor-location-header" in selector else ["site"]
     if classes <= HEADER_ONLY:

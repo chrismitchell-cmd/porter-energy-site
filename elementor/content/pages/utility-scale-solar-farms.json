@@ -1,190 +1,326 @@
 {
-  "title": "PES – Utility-Scale & Solar Farms",
+  "title": "PES – Utility-Scale Solar Construction",
   "slug": "pes-utility-scale-solar-farms",
+  "seo": {
+    "title": "Utility-Scale Solar Electrical Contractor | Porter Energy Systems",
+    "url": "/utility-scale-solar-farms/",
+    "meta": "Utility-scale solar electrical construction for developers and EPCs. DC and AC balance of system, underground infrastructure and equipment integration."
+  },
   "blocks": [
     {
       "type": "hero",
       "align": "center",
-      "title": "Large-Scale Solar Demands More Than Installation Capacity.",
-      "text": "Bring experienced electrical execution to ground-mounted solar and solar farm projects where coordination, safety, and quality matter.",
+      "height": 640,
+      "kicker": "Solar Farm Electrical Construction",
+      "title": "Utility-Scale Solar",
+      "accent": "Construction",
+      "text": "Electrical construction and solar farm installation for developers, EPCs and project owners. Defined scopes, coordinated field execution and dependable project delivery.",
       "button": {
-        "text": "Discuss a Solar Project",
+        "text": "Submit a Project for Bid",
         "url": "/contact-us/#book-appointment",
-        "style": "pes-btn-solid pes-align-center"
+        "style": "pes-btn-solid"
       },
-      "image": "",
-      "video": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/Porter-Electrical-Team-Video.mp4"
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-solar-array-aerial.webp"
     },
     {
-      "type": "intro",
-      "kicker": "Utility-Scale & Solar Farms",
-      "title": "What Is",
-      "accent": "Utility-Scale Solar",
-      "text": "Utility-Scale & Solar Farms brings practical energy solutions to the needs of real properties and operations. Porter Energy Systems combines licensed electrical expertise with more than 20 years of renewable energy installation experience to assess project requirements, explain options, and deliver the appropriate scope in New Hampshire and, where applicable, Maine and Massachusetts.",
-      "points_title": "Common Misconceptions of Utility-Scale & Solar Farms",
-      "points": [
+      "type": "stats",
+      "items": [
         {
-          "title": "A solar farm is simply a bigger rooftop project",
-          "text": "This isn’t true. Large ground-mount projects add civil, electrical, interconnection, and schedule coordination challenges."
+          "value": "20+",
+          "label": "Years",
+          "sub": "Electrical experience"
         },
         {
-          "title": "The lowest bid guarantees the best project outcome",
-          "text": "This isn’t true. Execution quality, safety, commissioning, and long-term maintainability also matter."
-        }
-      ],
-      "media": "image",
-      "image": "",
-      "button": {
-        "text": "More About Us",
-        "url": "/about/"
-      }
-    },
-    {
-      "type": "band",
-      "kicker": "Why Utility-Scale & Solar Farms Matters",
-      "title": "On large solar projects, electrical execution problems",
-      "accent": "can ripple through the entire schedule.",
-      "text": "We evaluate the underlying operating and electrical conditions before recommending equipment or a project scope.",
-      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-      "overlay": "rgba(16,16,17,0.72)"
-    },
-    {
-      "type": "benefits",
-      "kicker": "Key Benefits",
-      "title": "Is This A Good Fit",
-      "accent": "For Your Project",
-      "text": "Every project is different. These are the outcomes worth evaluating when deciding whether utility-scale & solar farms fits your needs:",
-      "list_title": "How Utility-Scale & Solar Farms Can Help You:",
-      "items": [
-        "Experienced renewable electrical execution",
-        "Coordinated project delivery",
-        "Attention to safety and quality",
-        "Infrastructure designed for long service",
-        "Support for complex project stakeholders"
-      ],
-      "button": {
-        "text": "Discuss a Solar Project",
-        "url": "/contact-us/#book-appointment"
-      },
-      "frame": "orange",
-      "image": ""
-    },
-    {
-      "type": "process",
-      "label": "Process – Doing business with us is easy",
-      "title": "Doing Business With Us Is Easy!",
-      "subtitle": "Our work starts with the site conditions and ends with verified results and a clear support plan.",
-      "steps": [
+          "value": "10+",
+          "label": "Years",
+          "sub": "Renewable energy experience"
+        },
         {
-          "icon": "fas fa-file-invoice-dollar",
-          "title": "Connect",
-          "text": "Tell us about the site, system, priorities, and desired timeline."
+          "value": "Licensed",
+          "label": "Electrical Professionals",
+          "sub": "NH | MA | ME | VT | VA"
+        }
+      ]
+    },
+    {
+      "type": "info_cards",
+      "label": "What we do",
+      "title": "What",
+      "accent": "We Do",
+      "pop": true,
+      "per_row": 3,
+      "text": "Flexible installation scopes to complement your project team, from defined electrical packages to comprehensive field installation.",
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-inverter-row-aerial.webp",
+      "overlay": "rgba(16,16,17,0.8)",
+      "cards": [
+        {
+          "icon": "fas fa-bolt",
+          "title": "Electrical Balance of System",
+          "text": "DC string wiring, cable management, AC collection wiring, feeders and terminations."
+        },
+        {
+          "icon": "fas fa-layer-group",
+          "title": "Underground Electrical Infrastructure",
+          "text": "Conduit and raceway systems, grounding, trench coordination and equipment stub-ups."
         },
         {
           "icon": "fas fa-solar-panel",
-          "title": "Assess",
-          "text": "Review available site information, equipment, and technical requirements."
+          "title": "Solar Array Installation",
+          "text": "Racking and module installation, equipment placement and mechanical assembly, as scoped."
         },
         {
-          "icon": "far fa-handshake",
-          "title": "Plan & Execute",
-          "text": "Define the appropriate scope and carry out approved work with qualified electrical professionals."
+          "icon": "fas fa-plug",
+          "title": "Power Distribution &amp; Interconnection",
+          "text": "Inverters, transformers, switchgear, protection equipment and utility point-of-interconnection work."
         },
         {
-          "icon": "far fa-calendar-alt",
-          "title": "Verify & Support",
-          "text": "Review outcomes, document next steps, and discuss ongoing support when appropriate."
+          "icon": "fas fa-clipboard-check",
+          "title": "Testing &amp; Commissioning",
+          "text": "Electrical testing, system verification, commissioning support and turnover documentation."
+        },
+        {
+          "icon": "fas fa-hard-hat",
+          "title": "Project Execution &amp; Coordination",
+          "text": "Mobilization, material and equipment coordination, field reporting, quality control and schedule alignment."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "layout": "image-left",
+      "label": "Your solar construction partner",
+      "title": "Your Solar Construction",
+      "accent": "Partner",
+      "subtitle": "Built for developers and EPCs",
+      "text": "Our electrical construction experience enables us to work within your contract scope, procurement strategy and project schedule.",
+      "items": [
+        "Licensed electricians and experienced field crews",
+        "Electrical-only or broader installation packages",
+        "Labor-only or material-and-labor scopes, as agreed",
+        "Coordination with EPCs, GCs and other trades"
+      ],
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-about-porter-crew.webp",
+      "image_full": true,
+      "frame": "blue",
+      "image_width": 48,
+      "alt": "Porter Energy Systems electrical crew at a utility-scale solar site"
+    },
+    {
+      "type": "featured_project",
+      "label": "Featured utility-scale project",
+      "title": "Featured",
+      "accent": "Utility-Scale Project",
+      "location": "Northfield, NH",
+      "size": "1.4 MW DC",
+      "scope": "Electrical Construction for EPC",
+      "text": [
+        "DC and AC electrical installation, including conduit, conductors, terminations and equipment integration.",
+        "A look at the fieldwork behind the array, from underground infrastructure through inverter and switchgear installation."
+      ],
+      "status": "Completed November 2026 | Now in operation",
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-completed-array-aerial.webp",
+      "frame": "blue",
+      "alt": "Completed 1.4 MW DC solar array in Northfield, NH",
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-array-construction-progress.webp",
+      "overlay": "rgba(16,16,17,0.86)"
+    },
+    {
+      "type": "progress",
+      "label": "Project construction – ground to completion",
+      "kicker": "Electrical construction in the field",
+      "title": "Project Construction |",
+      "accent": "Ground To Completion",
+      "aria": "Northfield, NH construction stages",
+      "steps": [
+        {
+          "title": "Underground Construction",
+          "icon": "fas fa-layer-group",
+          "photos": [
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-underground-secondary-conduit.webp",
+              "cap": "Underground secondary conduit installation",
+              "alt": "Underground secondary conduit installation at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-conduit-spacers.webp",
+              "cap": "Conduit spacers and alignment",
+              "alt": "Conduit spacers and alignment at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-conduit-sweeps-stub-ups.webp",
+              "cap": "Conduit sweeps and stub-ups",
+              "alt": "Conduit sweeps and stub-ups at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-concrete-encased-raceway.webp",
+              "cap": "Concrete encased raceway",
+              "alt": "Concrete encased raceway at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-equipment-pad-reinforcement.webp",
+              "cap": "Equipment pad reinforcement",
+              "alt": "Equipment pad reinforcement at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-finished-equipment-pad.webp",
+              "cap": "Finished equipment pad",
+              "alt": "Finished equipment pad at the 1.4 MW DC Northfield, NH solar farm"
+            }
+          ]
+        },
+        {
+          "title": "Equipment Placement",
+          "icon": "fas fa-truck-loading",
+          "photos": [
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-switchgear-placement.webp",
+              "cap": "Switchgear placement",
+              "alt": "Switchgear placement at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-transformer-setting.webp",
+              "cap": "Transformer setting",
+              "alt": "Transformer setting at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-ct-cabinet-placement.webp",
+              "cap": "CT cabinet placement",
+              "alt": "CT cabinet placement at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-transformer-placement.webp",
+              "cap": "Transformer placement",
+              "alt": "Transformer placement at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-ct-metering-equipment.webp",
+              "cap": "CT and metering equipment",
+              "alt": "CT and metering equipment at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-disconnect-ct-cabinet.webp",
+              "cap": "Disconnect and CT cabinet",
+              "alt": "Disconnect and CT cabinet at the 1.4 MW DC Northfield, NH solar farm"
+            }
+          ]
+        },
+        {
+          "title": "Electrical Installation",
+          "icon": "fas fa-bolt",
+          "photos": [
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-field-cable-installation.webp",
+              "cap": "Field cable installation",
+              "alt": "Field cable installation at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-inverter-row-aerial.webp",
+              "cap": "Inverter row aerial",
+              "alt": "Inverter row aerial at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-inverter-string-terminations.webp",
+              "cap": "Inverter string terminations",
+              "alt": "Inverter string terminations at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-switchgear-inverter-row.webp",
+              "cap": "Switchgear and inverter row",
+              "alt": "Switchgear and inverter row at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-switchgear-interior.webp",
+              "cap": "Switchgear interior",
+              "alt": "Switchgear interior at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-main-disconnect-interior.webp",
+              "cap": "Main disconnect interior",
+              "alt": "Main disconnect interior at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-power-conductor-terminations.webp",
+              "cap": "Power conductor terminations",
+              "alt": "Power conductor terminations at the 1.4 MW DC Northfield, NH solar farm"
+            }
+          ]
+        },
+        {
+          "title": "Array Progress And Completion",
+          "icon": "fas fa-solar-panel",
+          "photos": [
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-array-construction-progress.webp",
+              "cap": "Array construction progress",
+              "alt": "Array construction progress at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-solar-array-aerial.webp",
+              "cap": "Solar array aerial",
+              "alt": "Solar array aerial at the 1.4 MW DC Northfield, NH solar farm"
+            },
+            {
+              "src": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-completed-array-aerial.webp",
+              "cap": "Completed array aerial",
+              "alt": "Completed array aerial at the 1.4 MW DC Northfield, NH solar farm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "process",
+      "label": "From bid to turnover",
+      "title": "<span>From Bid <span class=\"pes-accent\">To Turnover</span></span>",
+      "lead": "A clear process that aligns our installation scope with your development and construction schedule.",
+      "overlay": "rgba(16,16,17,0.84)",
+      "steps": [
+        {
+          "icon": "fas fa-file-upload",
+          "title": "Submit Plans &amp; Schedule",
+          "text": "Send the plan set, required scope and target construction milestones."
+        },
+        {
+          "icon": "fas fa-search-dollar",
+          "title": "Scope Review &amp; Pricing",
+          "text": "We review the drawings, responsibilities, assumptions and bid requirements."
+        },
+        {
+          "icon": "fas fa-hard-hat",
+          "title": "Mobilization &amp; Installation",
+          "text": "Coordinate site readiness, crews, materials and field execution."
+        },
+        {
+          "icon": "fas fa-clipboard-check",
+          "title": "Testing &amp; Turnover",
+          "text": "Complete the agreed electrical verification, closeout and commissioning support."
         }
       ],
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-switchgear-inverter-row.webp"
+    },
+    {
+      "type": "cta_band",
+      "label": "Your next utility-scale partner",
+      "title": "Your Next Utility-Scale Solar",
+      "accent": "Construction Partner",
+      "text": "Electrical construction and infrastructure solutions for solar developers and EPCs throughout New England. Send us your plans and schedule so we can review your installation needs.",
+      "list_title": "What to provide",
+      "list_cols": 2,
+      "buttons_last": true,
+      "items": [
+        "Site address and project capacity",
+        "Target start date and milestones",
+        "Project plan set (PDF)",
+        "Equipment / material responsibilities",
+        "Requested installation scope",
+        "Bid due date and any special requirements"
+      ],
       "button": {
-        "text": "Schedule a Project Consultation",
+        "text": "Submit a Project for Bid",
         "url": "/contact-us/#book-appointment"
       },
-      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
-      "overlay": "rgba(16,16,17,0.4)"
-    },
-    {
-      "type": "media",
-      "title": "Large-Scale Solar Demands More Than",
-      "accent": "Installation Capacity.",
-      "text": "Energy decisions deserve more than a quick sales pitch. Hear how Porter approaches utility-scale & solar farms with practical electrical knowledge, attention to project requirements, and a commitment to long-term performance.",
-      "video": ""
-    },
-    {
-      "type": "audience",
-      "kicker": "Who We Serve",
-      "title": "Built for the People Who Depend on Power",
-      "cards": [
-        {
-          "title": "Solar developers",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of solar developers.",
-          "image": ""
-        },
-        {
-          "title": "EPC contractors",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of epc contractors.",
-          "image": ""
-        },
-        {
-          "title": "Independent power producers",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of independent power producers.",
-          "image": ""
-        },
-        {
-          "title": "Large landowners",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of large landowners.",
-          "image": ""
-        },
-        {
-          "title": "Infrastructure investors",
-          "text": "Solutions can be evaluated around the specific energy needs, site constraints, and operational priorities of infrastructure investors.",
-          "image": ""
-        }
-      ]
-    },
-    {
-      "type": "testimonials",
-      "kicker": "Hear From Our Customers",
-      "title": "What Our Customers Say About Us",
-      "shortcode": "[trustindex no-registration=google]",
-      "image": "https://1289595.us25.myftpupload.com/wp-content/uploads/2026/10/qtq80-45vu5l.jpeg",
+      "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-us-sunset-solar-farm.webp",
       "overlay": "rgba(16,16,17,0.7)"
-    },
-    {
-      "type": "faq",
-      "kicker": "Frequently Asked Questions",
-      "title": "FAQs About Utility-Scale & Solar Farms",
-      "items": [
-        {
-          "q": "What does a utility-scale solar project involve?",
-          "a": "Bring experienced electrical execution to ground-mounted solar and solar farm projects where coordination, safety, and quality matter."
-        },
-        {
-          "q": "Can this be designed for a larger project?",
-          "a": "Porter works on residential and large-scale commercial renewable energy installations. Feasibility and the exact role Porter can perform depend on the project scope and technical requirements."
-        },
-        {
-          "q": "How do we know whether this is right for our property or project?",
-          "a": "We begin with your goals, existing infrastructure, site conditions, and relevant technical information. Recommendations depend on what the assessment shows."
-        },
-        {
-          "q": "Can this work with existing equipment?",
-          "a": "Sometimes. Compatibility, capacity, equipment condition, and applicable codes must be evaluated before recommending integration or upgrades."
-        },
-        {
-          "q": "What affects project cost and schedule?",
-          "a": "Scope, site access, electrical capacity, equipment availability, permitting, utility coordination, and commissioning requirements all influence cost and timing."
-        }
-      ]
-    },
-    {
-      "type": "cta",
-      "title": "Build a Better Energy Plan",
-      "subtitle": "Share your site, goals and current challenges. We will help identify the next practical step and the information needed to evaluate it.",
-      "button": {
-        "text": "Schedule Now",
-        "url": "/contact-us/#book-appointment"
-      }
     }
   ]
 }

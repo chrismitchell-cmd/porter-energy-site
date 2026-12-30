@@ -103,6 +103,19 @@ def image(ids, url, classes, alt="", preview=None):
     return w
 
 
+FA_ICONS = json.loads((ROOT / "scripts" / "preview-fa" / "icons.json").read_text())  # Font Awesome 5 Free (CC BY 4.0)
+
+
+def fa_svg(fa_class, cls="pes-ico"):
+    """A Font Awesome icon as inline SVG – no icon font needed (HTML widgets and the preview)."""
+    key = " ".join(fa_class.split()[:2])
+    if key not in FA_ICONS:
+        raise KeyError(f"unknown Font Awesome icon: {fa_class}")
+    vb, d = FA_ICONS[key]
+    paths = "".join(f'<path d="{x}"/>' for x in (d if isinstance(d, list) else [d]))
+    return f'<svg class="{cls}" viewBox="{vb}" width="1em" height="1em" fill="currentColor" aria-hidden="true">{paths}</svg>'
+
+
 def two_tone(title, accent=""):
     """White heading text with an optional gold-gradient part ("SAY IT IN YOUR OWN WAY")."""
     return f'{title} <span class="pes-accent">{accent}</span>' if accent else title
@@ -1006,7 +1019,8 @@ def block_info_cards(ids, b):
     tail += [button(ids, b["button"], "pes-btn-solid pes-align-center")] if b.get("button") else []
     grids = [card_grid(ids, cols[i:i + per]) for i in range(0, n, per)]
     return section(ids, [column(ids, 100, head + grids + tail)],
-                   "pes-section pes-info" + (" " + b["classes"] if b.get("classes") else ""),
+                   "pes-section pes-info" + (" pes-info-pop" if b.get("pop") else "")
+                   + (" " + b["classes"] if b.get("classes") else ""),
                    title=b.get("label", "Info cards"), padding=box(*b.get("padding", (90, 0, 100, 0))),
                    **(bg_image(b["image"], b.get("overlay", "rgba(16,16,17,0.82)")) if b.get("image") else {}),
                    **anchor(b))
@@ -1103,8 +1117,9 @@ def buttons(ids, b, align=""):
     return out
 
 
-def diamonds(ids, items, classes="pes-checklist pes-diamonds"):
-    return icon_list(ids, items, classes, "fas fa-square")
+def diamonds(ids, items, classes="pes-checklist"):
+    """Bullet list in the site's style: orange check marks."""
+    return icon_list(ids, items, classes, "fas fa-check")
 
 
 def block_hero_split(ids, b):
@@ -1123,7 +1138,15 @@ def block_hero_split(ids, b):
 
 
 def stat_widgets(ids, s):
-    out = [heading(ids, s["value"], "p", "pes-stat-num"), heading(ids, s["label"], "p", "pes-stat-label")]
+    """Figure + label. A number ("20+", "~25") counts up from 0 (Elementor Counter widget)."""
+    m = re.fullmatch(r"(\D*)(\d+)(\D*)", s["value"])
+    if m:
+        num = widget(ids, "counter", "pes-stat-num pes-stat-counter", starting_number=0,
+                     ending_number=int(m.group(2)), prefix=m.group(1), suffix=m.group(3),
+                     duration=2000, thousand_separator="", title="")
+    else:
+        num = heading(ids, s["value"], "p", "pes-stat-num")
+    out = [num, heading(ids, s["label"], "p", "pes-stat-label")]
     if s.get("sub"):
         out.append(heading(ids, s["sub"], "p", "pes-stat-sub"))
     return out
@@ -1146,22 +1169,25 @@ def block_stats(ids, b):
 
 COUNTDOWN_JS = """<script>
 (function () {
-  function run() {
-    document.querySelectorAll('.pes-countdown:not([data-ready])').forEach(function (box) {
-      box.setAttribute('data-ready', '1');
-      var end = box.dataset.deadline.split('-').map(Number);            /* counted in Eastern Time */
-      var today = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/New_York'}).format(new Date());
-      var t = today.split('-').map(Number);
-      var days = Math.round((Date.UTC(end[0], end[1] - 1, end[2]) - Date.UTC(t[0], t[1] - 1, t[2])) / 864e5);
-      var num = box.querySelector('.pes-countdown-num'), lab = box.querySelector('.pes-countdown-label');
-      var asof = box.querySelector('.pes-countdown-asof');
-      asof.textContent = 'As of ' + new Date(Date.UTC(t[0], t[1] - 1, t[2], 12)).toLocaleDateString('en-US',
-        {month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'});
-      if (days > 0) { num.textContent = days; lab.textContent = (days === 1 ? 'Day' : 'Days') + ' until ' + box.dataset.label; }
-      else if (days === 0) { num.textContent = 'Today'; lab.textContent = 'Deadline today'; }
-      else { box.classList.add('is-past'); num.textContent = ''; lab.textContent = box.dataset.expired; asof.textContent = ''; }
-    });
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function etDate(d) { return new Intl.DateTimeFormat('en-CA', {timeZone: 'America/New_York'}).format(d); }
+  function start(box) {
+    if (box.dataset.ready) return; box.dataset.ready = '1';
+    var end = new Date(box.dataset.end).getTime(), last = box.dataset.lastDay;
+    var f = {}; ['d', 'h', 'm', 's'].forEach(function (k) { f[k] = box.querySelector('[data-u="' + k + '"]'); });
+    var flag = box.querySelector('.pes-cd-flag');
+    function tick() {
+      var now = new Date(), left = Math.max(0, end - now.getTime());
+      if (!left) { box.classList.add('is-past'); box.querySelector('.pes-cd-grid').innerHTML =
+        '<p class="pes-cd-expired">' + box.dataset.expired + '</p>'; clearInterval(timer); return; }
+      var t = Math.floor(left / 1000);
+      f.d.textContent = Math.floor(t / 86400); f.h.textContent = pad(Math.floor(t % 86400 / 3600));
+      f.m.textContent = pad(Math.floor(t % 3600 / 60)); f.s.textContent = pad(t % 60);
+      if (etDate(now) === last) flag.hidden = false;
+    }
+    var timer = setInterval(tick, 1000); tick();
   }
+  function run() { document.querySelectorAll('.pes-countdown').forEach(start); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
   window.addEventListener('elementor/frontend/init', run);
 })();
@@ -1169,23 +1195,28 @@ COUNTDOWN_JS = """<script>
 
 
 def block_countdown(ids, b):
-    """Tax-credit window – live day counter (Eastern Time) beside the credit explanation."""
+    """Tax-credit window – a live countdown (days / hours / minutes / seconds, Eastern Time)."""
     import datetime
     y, m, d = map(int, b["deadline"].split("-"))
-    days = (datetime.date(y, m, d) - datetime.date.today()).days
+    end = datetime.date(y, m, d) + datetime.timedelta(days=1)  # counts to the end of the deadline day
+    days = (end - datetime.date.today()).days
+    units = "".join(f'<div class="pes-cd-unit"><span class="pes-cd-num" data-u="{k}">{v}</span>'
+                    f'<span class="pes-cd-lab">{lab}</span></div>'
+                    for k, v, lab in (("d", days, "Days"), ("h", "00", "Hours"), ("m", "00", "Minutes"), ("s", "00", "Seconds")))
     counter = widget(ids, "html", "pes-countdown-widget", html=(
-        f'<div class="pes-countdown" data-deadline="{b["deadline"]}" data-label="{b["deadline_label"]}" '
+        f'<div class="pes-countdown" data-end="{end:%Y-%m-%d}T00:00:00-05:00" data-last-day="{b["deadline"]}" '
         f'data-expired="{html.escape(b["expired"])}">'
-        f'<span class="pes-countdown-num">{days}</span>'
-        f'<span class="pes-countdown-label">Days until {b["deadline_label"]}</span>'
-        f'<span class="pes-countdown-asof">As of {datetime.date.today():%b %-d, %Y}</span></div>\n{COUNTDOWN_JS}'))
-    copy = column(ids, 66, [heading(ids, b["subtitle"], "h3", "pes-h4 pes-accent-title"),
+        f'<p class="pes-cd-flag" hidden>Deadline today</p>'
+        f'<div class="pes-cd-grid">{units}</div>'
+        f'<p class="pes-cd-caption">{fa_svg("far fa-clock")} Until {b["deadline_label"]}</p></div>\n{COUNTDOWN_JS}'))
+    copy = column(ids, 46, [heading(ids, b["subtitle"], "h3", "pes-h4 pes-accent-title pes-cd-title"),
                             text(ids, b["body"]), heading(ids, b["note"], "p", "pes-countdown-note")],
-                  content_position="center")
-    row = section(ids, [column(ids, 34, [counter], content_position="center"), copy],
-                  "pes-countdown-row", inner=True, gap="extended", structure="20")
+                  "pes-cd-copy", content_position="center")
+    row = section(ids, [column(ids, 54, [counter], content_position="center"), copy],
+                  "pes-countdown-row", inner=True, gap="wider", structure="20", column_position="middle")
     return section(ids, [column(ids, 100, head_widgets(ids, b, center=False) + [row])],
-                   "pes-section pes-countdown-section", title="Tax credit countdown", padding=box(80, 0, 80, 0))
+                   "pes-section pes-countdown-section", title="Tax credit countdown",
+                   padding=box(100, 0, 100, 0), padding_mobile=box(70, 0, 70, 0))
 
 
 def block_split(ids, b):
@@ -1198,11 +1229,12 @@ def block_split(ids, b):
     if b.get("list_title"):
         copy.append(heading(ids, b["list_title"], "p", "pes-list-title"))
     if b.get("metrics"):
+        icons = b.get("metric_icons", ["fas fa-piggy-bank", "fas fa-hourglass-half", "fas fa-chart-line"])
         copy.append(widget(ids, "html", "pes-metrics-widget", html='<div class="pes-metrics">' + "".join(
-            f'<div class="pes-metric"><i class="fas fa-chart-line" aria-hidden="true"></i><span>{m}</span></div>'
-            for m in b["metrics"]) + "</div>"))
+            f'<div class="pes-metric"><span class="pes-metric-ico">{fa_svg(icons[i % len(icons)])}</span>'
+            f'<span class="pes-metric-txt">{m}</span></div>' for i, m in enumerate(b["metrics"])) + "</div>"))
     if b.get("items"):
-        copy.append(diamonds(ids, b["items"]) if b.get("diamond", True) else icon_list(ids, b["items"], "pes-checklist"))
+        copy.append(diamonds(ids, b["items"]))
     for f in b.get("features", []):
         copy.append(icon_box(ids, f.get("icon", "fas fa-bolt"), "pes-why-row", f["title"], f["text"],
                              position="left", title_tag="h3"))
@@ -1230,7 +1262,10 @@ def block_lead(ids, b):
         copy.append(diamonds(ids, b["items"]))
     copy = column(ids, b.get("width", 72), copy, content_position="center")
     btn_style = b["button"].get("style", "pes-btn pes-btn-more") + " pes-align-right"
-    side = column(ids, 100 - b.get("width", 72), [button(ids, b["button"], btn_style)]
+    side = column(ids, 100 - b.get("width", 72),
+                  ([image(ids, b["side_image"], frame_classes(b) + " pes-side-photo", b.get("alt", ""))]
+                   if b.get("side_image") else [])
+                  + [button(ids, b["button"], btn_style)]
                   + ([heading(ids, b["note"], "p", "pes-side-note")] if b.get("note") else []),
                   "pes-lead-side", content_position="center")
     return section(ids, [copy, side], "pes-section pes-lead-section", title=b.get("label", "Statement"),
@@ -1239,21 +1274,19 @@ def block_lead(ids, b):
 
 
 def block_project_cards(ids, b):
-    """Recent projects – framed photo, name, spec lines (last line highlighted when it's a status)."""
-    cols = []
-    for p in b["projects"]:
-        specs = "".join(f'<li class="{"pes-proj-status" if s == p.get("status") else ""}">{s}</li>' for s in p["specs"])
-        cols.append(column(ids, round(100 / len(b["projects"]), 3), [
-            image(ids, p["image"], "pes-frame pes-proj-photo", p.get("alt", p["title"])),
-            heading(ids, p["title"], "h3", "pes-proj-name"),
-            widget(ids, "html", "pes-proj-specs-widget", html=f'<ul class="pes-proj-specs">{specs}</ul>'),
-        ], "pes-proj-col"))
-    tail = buttons(ids, b, "center")
+    """Recent projects – the same cards as the Projects page (photo, category, title, details toggle)."""
+    cats = {c["key"]: c["label"] for c in b["categories"]}
+    cards = []
+    for k, p in enumerate(b["projects"]):
+        p = dict(p, preview=p.get("preview", p.get("images", [])))
+        cards.append(project_card(ids, p, cats, k))
+    row = section(ids, cards, "pes-proj-row", inner=True, gap="extended", structure=f"{len(cards)}0",
+                  title="Projects row")
     return section(ids, [column(ids, 100, [
         heading(ids, f'<span>{two_tone(b["title"], b.get("accent"))}</span>', "h2", "pes-title-circuit"),
     ] + ([text(ids, b["text"], "pes-lead pes-center")] if b.get("text") else [])
-        + [card_grid(ids, cols)] + tail)], "pes-section pes-proj-section", title="Recent projects",
-        padding=box(100, 0, 100, 0))
+        + [row] + buttons(ids, b, "center"), "pes-proj-grid")],
+        "pes-section pes-projects pes-proj-section", title="Recent projects", padding=box(100, 0, 100, 0))
 
 
 def block_industries(ids, b):
@@ -1296,8 +1329,13 @@ def block_timeline(ids, b):
 
 def block_two_lists(ids, b):
     """Two diamond lists side by side (What you provide / What we evaluate), optional button."""
-    cols = [column(ids, 50, ([heading(ids, l["title"], "h3", "pes-list-title")] if l.get("title") else [])
-                   + [diamonds(ids, l["items"])]) for l in b["lists"]]
+    if b.get("panels"):
+        cols = [column(ids, 50, ([icon_box(ids, l.get("icon", "fas fa-clipboard-list"), "pes-panel-head", l["title"],
+                                           "", position="left", title_tag="h3")] if l.get("title") else [])
+                       + [diamonds(ids, l["items"])], "pes-list-panel") for l in b["lists"]]
+    else:
+        cols = [column(ids, 50, ([heading(ids, l["title"], "h3", "pes-list-title")] if l.get("title") else [])
+                       + [diamonds(ids, l["items"])]) for l in b["lists"]]
     return section(ids, [column(ids, 100, head_widgets(ids, b, center=False) + [
         section(ids, cols, "pes-two-lists", inner=True, gap="extended", structure="20"),
     ] + buttons(ids, b))], "pes-section pes-lists-section" + (" " + b["classes"] if b.get("classes") else ""),
@@ -1308,7 +1346,7 @@ def block_two_lists(ids, b):
 def block_flow(ids, b):
     """How backup works – three boxes joined by arrows, then two Q&A columns."""
     steps = '<span class="pes-flow-arrow" aria-hidden="true"></span>'.join(
-        f'<div class="pes-flow-box"><i class="{s["icon"]}" aria-hidden="true"></i><strong>{s["title"]}</strong>'
+        f'<div class="pes-flow-box">{fa_svg(s["icon"])}<strong>{s["title"]}</strong>'
         f'<span>{s["text"]}</span></div>' for s in b["steps"])
     qa = [column(ids, 50, [heading(ids, q["q"], "h3", "pes-h4 pes-accent-title"), text(ids, q["a"])])
           for q in b["qa"]]
@@ -1336,7 +1374,7 @@ def block_steps_split(ids, b):
 def block_quotes(ids, b):
     """Review quotes (cards), warranty badges and a note."""
     cards = [column(ids, round(100 / len(b["quotes"]), 3), [widget(ids, "html", "pes-quote-widget", html=(
-        f'<figure class="pes-quote"><span class="pes-quote-src"><i class="fab fa-google" aria-hidden="true"></i> '
+        f'<figure class="pes-quote"><span class="pes-quote-src">{fa_svg("fab fa-google")} '
         f'{q["source"]} <span class="pes-stars" aria-label="5 stars">★★★★★</span></span>'
         f'<blockquote>“{q["text"]}”</blockquote><figcaption>{q["name"]}</figcaption></figure>'))])
         for q in b["quotes"]]
@@ -1397,7 +1435,7 @@ def block_cta_band(ids, b):
     """Closing band – heading, line, two buttons over a darkened photo; optional facts strip below."""
     widgets = head_widgets(ids, b) + buttons(ids, b, "center")
     if b.get("items"):
-        widgets.append(diamonds(ids, b["items"], "pes-checklist pes-diamonds pes-center-list"))
+        widgets.append(diamonds(ids, b["items"], "pes-checklist pes-center-list"))
     if b.get("small"):
         widgets.append(heading(ids, b["small"], "p", "pes-band-small"))
     if b.get("facts"):
@@ -1509,6 +1547,9 @@ def build(content_path, seen_blocks):
     content = []
     for b in page["blocks"]:
         sec = BLOCKS[b["type"]](ids, b)
+        if b.get("band"):  # darkened photo behind the section, gradient lines top and bottom
+            sec["settings"].update(bg_image(b["band"], b.get("overlay", "rgba(16,16,17,0.86)")))
+            sec["settings"]["css_classes"] = sec["settings"].get("css_classes", "") + " pes-band pes-band-photo"
         if b.get("divider"):
             sec["settings"]["css_classes"] = (sec["settings"].get("css_classes", "") + " pes-divider").strip()
         content.append(sec)
@@ -1655,7 +1696,7 @@ def render(el):
         extra = f" elementor-position-{s['position']} elementor-view-default"
         v = s["selected_icon"]["value"]
         icon_svg = next((svg for k, svg in PREVIEW_ICONS.items() if k in v),
-                        PREVIEW_CALENDAR if "calendar" in v else f'<i class="{v}" aria-hidden="true"></i>')
+                        PREVIEW_CALENDAR if "calendar" in v else fa_svg(v, ""))
         href = s.get("link", {}).get("url")
         ttext = f'<a href="{html.escape(href)}">{s["title_text"]}</a>' if href else f'<span>{s["title_text"]}</span>'
         title = (f'<{s["title_size"]} class="elementor-icon-box-title">{ttext}'
@@ -1686,7 +1727,7 @@ def render(el):
         pin = "map" in (s["icon_list"][0]["selected_icon"]["value"] if s["icon_list"] else "")
         body = f'<ul class="elementor-icon-list-items{inline}">' + "".join(
             f'<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon">'
-            f'<i class="{i["selected_icon"]["value"]}" aria-hidden="true"></i></span>'
+            f'{fa_svg(i["selected_icon"]["value"], "")}</span>'
             f'<span class="elementor-icon-list-text">{i["text"]}</span></li>'
             if "check" not in i["selected_icon"]["value"] and not pin else
             f'<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon">'
@@ -1697,6 +1738,12 @@ def render(el):
             f'<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon">{PREVIEW_ICONS["map"]}</span>'
             f'<span class="elementor-icon-list-text">{i["text"]}</span></li>'
             for i in s["icon_list"]) + "</ul>"
+    elif kind == "counter":
+        body = (f'<div class="elementor-counter"><div class="elementor-counter-number-wrapper">'
+                f'<span class="elementor-counter-number-prefix">{s["prefix"]}</span>'
+                f'<span class="elementor-counter-number" data-to-value="{s["ending_number"]}" '
+                f'data-duration="{s["duration"]}">{s["starting_number"]}</span>'
+                f'<span class="elementor-counter-number-suffix">{s["suffix"]}</span></div></div>')
     elif kind == "accordion":
         body = '<div class="elementor-accordion">' + "".join(
             f'<div class="elementor-accordion-item"><div class="elementor-tab-title{" elementor-active" if n == 0 else ""}">'
@@ -1904,19 +1951,21 @@ PREVIEW_BASE_CSS = """
 """
 
 
-FA_DIR = ROOT / "scripts" / "preview-fa"  # Font Awesome 5 Free (fonts: SIL OFL 1.1, CSS: MIT)
-
-
-def preview_font_awesome():
-    """Font Awesome 5 with the fonts inlined, so previews show the same icons Elementor loads."""
-    faces = "".join(
-        f'@font-face{{font-family:"{fam}";font-style:normal;font-weight:{w};font-display:block;'
-        f'src:url(data:font/woff2;base64,{base64.b64encode((FA_DIR / f).read_bytes()).decode()}) format("woff2")}}'
-        f'.{cls}{{font-family:"{fam}";font-weight:{w}}}'
-        for fam, w, f, cls in (("Font Awesome 5 Free", 900, "fa-solid-900.woff2", "fas"),
-                               ("Font Awesome 5 Free", 400, "fa-regular-400.woff2", "far"),
-                               ("Font Awesome 5 Brands", 400, "fa-brands-400.woff2", "fab")))
-    return (FA_DIR / "fontawesome.min.css").read_text() + faces
+PREVIEW_JS = """<script>/* preview only: Elementor animates its Counter widget the same way */
+(function () {
+  var els = document.querySelectorAll('.elementor-counter-number[data-to-value]');
+  if (!els.length) return;
+  function run(el) {
+    var to = +el.dataset.toValue, dur = +el.dataset.duration || 2000, t0 = null;
+    function step(t) { t0 = t0 || t; var k = Math.min(1, (t - t0) / dur);
+      el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) {
+    if (e.isIntersecting) { run(e.target); io.unobserve(e.target); } }); }, {threshold: 0.4});
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>"""
 
 
 def write_preview(path, title, sections):
@@ -1932,13 +1981,12 @@ def write_preview(path, title, sections):
         mime = "image/png" if f.suffix == ".png" else "image/jpeg"
         return f"{m.group(1)}data:{mime};base64,{base64.b64encode(f.read_bytes()).decode()}"
     body = re.sub(r'(src="|url\()img/([\w.-]+)', embed, body)
-    fa_css = preview_font_awesome() if re.search(r'class="fa[srb] ', body) else ""
     path.write_text(
         f"<!doctype html><html><head><meta charset='utf-8'>"
         f"<meta name='viewport' content='width=device-width,initial-scale=1'>"
         f"<title>{html.escape(re.sub('<[^>]+>', ' ', title))} – preview</title>"
-        f"<style>{fa_css}{PREVIEW_BASE_CSS}</style></head>"
-        f"<body><div class='elementor elementor-preview'>{body}</div></body></html>\n")
+        f"<style>{PREVIEW_BASE_CSS}</style></head>"
+        f"<body><div class='elementor elementor-preview'>{body}</div>{PREVIEW_JS}</body></html>\n")
     print("wrote", path.relative_to(ROOT.parent))
 
 

@@ -5,7 +5,7 @@
   "page_settings": [],
   "content": [
     {
-      "id": "5113b6f",
+      "id": "400159a",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -16,7 +16,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-proj-section",
+        "css_classes": "pes-section pes-projects pes-proj-section",
         "_title": "Recent projects",
         "padding": {
           "unit": "px",
@@ -29,16 +29,17 @@
       },
       "elements": [
         {
-          "id": "c7bab28",
+          "id": "3b406a6",
           "elType": "column",
           "isInner": false,
           "settings": {
             "_column_size": 100,
-            "_inline_size": 100
+            "_inline_size": 100,
+            "css_classes": "pes-proj-grid"
           },
           "elements": [
             {
-              "id": "7e7b318",
+              "id": "554b993",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -50,7 +51,7 @@
               "elements": []
             },
             {
-              "id": "f7c7d2a",
+              "id": "a33c61f",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -61,167 +62,314 @@
                   "size": 1140,
                   "sizes": []
                 },
-                "css_classes": "pes-card-grid",
+                "css_classes": "pes-proj-row",
+                "_title": "Projects row",
                 "structure": "30"
               },
               "elements": [
                 {
-                  "id": "394a8aa",
+                  "id": "0462bd1",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-proj-col"
+                    "css_classes": "pes-proj-card pes-cat-commercial-solar"
                   },
                   "elements": [
                     {
                       "id": "a5cc4ff",
                       "elType": "widget",
-                      "widgetType": "image",
+                      "widgetType": "image-gallery",
                       "isInner": false,
                       "settings": {
-                        "image_size": "full",
-                        "image": {
-                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Dover-MS.webp",
-                          "id": "",
-                          "alt": "Dover Middle School 400 kW DC rooftop solar PV",
-                          "source": "library"
-                        },
-                        "_css_classes": "pes-frame pes-proj-photo"
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Dover-MS.webp"
+                          }
+                        ],
+                        "thumbnail_size": "large",
+                        "gallery_columns": "1",
+                        "gallery_link": "file",
+                        "open_lightbox": "yes",
+                        "gallery_rand": "",
+                        "_css_classes": "pes-proj-gallery"
                       },
                       "elements": []
                     },
                     {
-                      "id": "b48ef6b",
+                      "id": "394a8aa",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Commercial Solar",
+                        "header_size": "p",
+                        "_css_classes": "pes-proj-cat"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "024f36c",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
                       "settings": {
                         "title": "Dover Middle School",
                         "header_size": "h3",
-                        "_css_classes": "pes-proj-name"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "16b68fb",
-                      "elType": "widget",
-                      "widgetType": "html",
-                      "isInner": false,
-                      "settings": {
-                        "html": "<ul class=\"pes-proj-specs\"><li class=\"\">400 kW DC solar PV</li><li class=\"\">No export to utility</li></ul>",
-                        "_css_classes": "pes-proj-specs-widget"
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "9b88ab8",
-                  "elType": "column",
-                  "isInner": true,
-                  "settings": {
-                    "_column_size": 50,
-                    "_inline_size": 33.333,
-                    "css_classes": "pes-proj-col"
-                  },
-                  "elements": [
-                    {
-                      "id": "024f36c",
-                      "elType": "widget",
-                      "widgetType": "image",
-                      "isInner": false,
-                      "settings": {
-                        "image_size": "full",
-                        "image": {
-                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Hollis-Progress.webp",
-                          "id": "",
-                          "alt": "Hollis Brookline High School rooftop solar and battery storage under construction",
-                          "source": "library"
-                        },
-                        "_css_classes": "pes-frame pes-proj-photo"
+                        "_css_classes": "pes-proj-title"
                       },
                       "elements": []
                     },
                     {
                       "id": "4383869",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "text-editor",
                       "isInner": false,
                       "settings": {
-                        "title": "Hollis Brookline High School",
-                        "header_size": "h3",
-                        "_css_classes": "pes-proj-name"
+                        "editor": "<p>400 kW DC solar PV</p>",
+                        "_css_classes": "pes-proj-summary"
                       },
                       "elements": []
                     },
                     {
-                      "id": "0462bd1",
+                      "id": "16b68fb",
                       "elType": "widget",
-                      "widgetType": "html",
+                      "widgetType": "toggle",
                       "isInner": false,
                       "settings": {
-                        "html": "<ul class=\"pes-proj-specs\"><li class=\"\">489 kW DC solar PV</li><li class=\"\">699 kWh battery storage (BESS)</li><li class=\"\">Utility non-export agreement</li><li class=\"pes-proj-status\">Under Construction</li></ul>",
-                        "_css_classes": "pes-proj-specs-widget"
+                        "tabs": [
+                          {
+                            "_id": "b48ef6b",
+                            "tab_title": "See Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> 400 kW DC solar PV</li><li><strong>Location:</strong> Dover, NH</li></ul><p>No export to utility.</p>"
+                          }
+                        ],
+                        "selected_icon": {
+                          "value": "fas fa-chevron-down",
+                          "library": "fa-solid"
+                        },
+                        "selected_active_icon": {
+                          "value": "fas fa-chevron-up",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "title_html_tag": "div",
+                        "_css_classes": "pes-proj-toggle"
                       },
                       "elements": []
                     }
                   ]
                 },
                 {
-                  "id": "a05e8d8",
+                  "id": "f7c7d2a",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
                     "_inline_size": 33.333,
-                    "css_classes": "pes-proj-col"
+                    "css_classes": "pes-proj-card pes-cat-commercial-solar"
                   },
                   "elements": [
                     {
-                      "id": "25ea2e7",
+                      "id": "9b88ab8",
                       "elType": "widget",
-                      "widgetType": "image",
+                      "widgetType": "image-gallery",
                       "isInner": false,
                       "settings": {
-                        "image_size": "full",
-                        "image": {
-                          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/hinsdale.webp",
-                          "id": "",
-                          "alt": "Hinsdale Transfer Station 60 kW DC ground-mounted solar",
-                          "source": "library"
-                        },
-                        "_css_classes": "pes-frame pes-proj-photo"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "4078ea5",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "isInner": false,
-                      "settings": {
-                        "title": "Hinsdale Transfer Station",
-                        "header_size": "h3",
-                        "_css_classes": "pes-proj-name"
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Hollis-Progress.webp"
+                          }
+                        ],
+                        "thumbnail_size": "large",
+                        "gallery_columns": "1",
+                        "gallery_link": "file",
+                        "open_lightbox": "yes",
+                        "gallery_rand": "",
+                        "_css_classes": "pes-proj-gallery"
                       },
                       "elements": []
                     },
                     {
                       "id": "ea497a7",
                       "elType": "widget",
-                      "widgetType": "html",
+                      "widgetType": "heading",
                       "isInner": false,
                       "settings": {
-                        "html": "<ul class=\"pes-proj-specs\"><li class=\"\">60 kW DC solar PV</li><li class=\"\">Grid-tied system</li></ul>",
-                        "_css_classes": "pes-proj-specs-widget"
+                        "title": "Commercial Solar",
+                        "header_size": "p",
+                        "_css_classes": "pes-proj-cat"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "a05e8d8",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Hollis Brookline High School",
+                        "header_size": "h3",
+                        "_css_classes": "pes-proj-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "7e7b318",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Under Construction · 489 kW DC solar PV</p>",
+                        "_css_classes": "pes-proj-summary"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "4078ea5",
+                      "elType": "widget",
+                      "widgetType": "toggle",
+                      "isInner": false,
+                      "settings": {
+                        "tabs": [
+                          {
+                            "_id": "25ea2e7",
+                            "tab_title": "See Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> 489 kW DC solar PV</li><li><strong>Location:</strong> Hollis, NH</li></ul><p>699 kWh battery storage (BESS). Utility non-export agreement.</p>"
+                          }
+                        ],
+                        "selected_icon": {
+                          "value": "fas fa-chevron-down",
+                          "library": "fa-solid"
+                        },
+                        "selected_active_icon": {
+                          "value": "fas fa-chevron-up",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "title_html_tag": "div",
+                        "_css_classes": "pes-proj-toggle"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c743bb6",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-proj-card pes-cat-commercial-solar"
+                  },
+                  "elements": [
+                    {
+                      "id": "c7bab28",
+                      "elType": "widget",
+                      "widgetType": "image-gallery",
+                      "isInner": false,
+                      "settings": {
+                        "wp_gallery": [
+                          {
+                            "id": "",
+                            "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/hinsdale.webp"
+                          }
+                        ],
+                        "thumbnail_size": "large",
+                        "gallery_columns": "1",
+                        "gallery_link": "file",
+                        "open_lightbox": "yes",
+                        "gallery_rand": "",
+                        "_css_classes": "pes-proj-gallery"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "19cbadd",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Commercial Solar",
+                        "header_size": "p",
+                        "_css_classes": "pes-proj-cat"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "720d3c7",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Hinsdale Transfer Station",
+                        "header_size": "h3",
+                        "_css_classes": "pes-proj-title"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "1c8c923",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>60 kW DC solar PV</p>",
+                        "_css_classes": "pes-proj-summary"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "108a296",
+                      "elType": "widget",
+                      "widgetType": "toggle",
+                      "isInner": false,
+                      "settings": {
+                        "tabs": [
+                          {
+                            "_id": "5113b6f",
+                            "tab_title": "See Project Details",
+                            "tab_content": "<ul class=\"pes-proj-facts\"><li><strong>Size:</strong> 60 kW DC solar PV</li><li><strong>Location:</strong> Hinsdale, NH</li></ul><p>Grid-tied system.</p>"
+                          }
+                        ],
+                        "selected_icon": {
+                          "value": "fas fa-chevron-down",
+                          "library": "fa-solid"
+                        },
+                        "selected_active_icon": {
+                          "value": "fas fa-chevron-up",
+                          "library": "fa-solid"
+                        },
+                        "icon_align": "right",
+                        "title_html_tag": "div",
+                        "_css_classes": "pes-proj-toggle"
                       },
                       "elements": []
                     }
                   ]
                 }
               ]
+            },
+            {
+              "id": "5fec65f",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "View All Projects",
+                "link": {
+                  "url": "/projects/",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn"
+              },
+              "elements": []
             }
           ]
         }

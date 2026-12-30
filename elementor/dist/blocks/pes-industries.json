@@ -85,7 +85,7 @@
                             "_id": "f7c136b",
                             "text": "Manufacturing &amp; industrial",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -93,7 +93,7 @@
                             "_id": "7901a9d",
                             "text": "Schools &amp; universities",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
@@ -124,7 +124,7 @@
                             "_id": "763c282",
                             "text": "Warehousing &amp; distribution",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -132,7 +132,7 @@
                             "_id": "f56a764",
                             "text": "Commercial property owners",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
@@ -163,7 +163,7 @@
                             "_id": "8f76acc",
                             "text": "Municipal &amp; government",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -171,7 +171,7 @@
                             "_id": "f6eb414",
                             "text": "Energy-intensive businesses",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }

@@ -290,7 +290,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-industries",
+        "css_classes": "pes-section pes-industries pes-band pes-band-photo",
         "_title": "Industries we serve",
         "padding": {
           "unit": "px",
@@ -299,7 +299,17 @@
           "bottom": "80",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.86)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/d0c14d5c-bb31-4a1b-b7f2-5f8f86644795.jpg",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
@@ -359,7 +369,7 @@
                             "_id": "61f8485",
                             "text": "Industrial &amp; Manufacturing",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -367,7 +377,7 @@
                             "_id": "eeb7cc6",
                             "text": "Municipalities &amp; Government",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
@@ -398,7 +408,7 @@
                             "_id": "aa3ca74",
                             "text": "Commercial Facilities",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -406,7 +416,7 @@
                             "_id": "f6704d5",
                             "text": "Renewable Energy Developers",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
@@ -437,7 +447,7 @@
                             "_id": "3efb095",
                             "text": "General Contractors &amp; EPCs",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -445,7 +455,7 @@
                             "_id": "12038a0",
                             "text": "Schools &amp; Institutions",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
@@ -587,12 +597,17 @@
                     {
                       "id": "162d047",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "counter",
                       "isInner": false,
                       "settings": {
-                        "title": "~25",
-                        "header_size": "p",
-                        "_css_classes": "pes-stat-num"
+                        "starting_number": 0,
+                        "ending_number": 25,
+                        "prefix": "~",
+                        "suffix": "",
+                        "duration": 2000,
+                        "thousand_separator": "",
+                        "title": "",
+                        "_css_classes": "pes-stat-num pes-stat-counter"
                       },
                       "elements": []
                     },
@@ -623,12 +638,17 @@
                     {
                       "id": "f220a43",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "counter",
                       "isInner": false,
                       "settings": {
-                        "title": "10+",
-                        "header_size": "p",
-                        "_css_classes": "pes-stat-num"
+                        "starting_number": 0,
+                        "ending_number": 10,
+                        "prefix": "",
+                        "suffix": "+",
+                        "duration": 2000,
+                        "thousand_separator": "",
+                        "title": "",
+                        "_css_classes": "pes-stat-num pes-stat-counter"
                       },
                       "elements": []
                     },

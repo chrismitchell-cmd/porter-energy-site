@@ -181,12 +181,17 @@
             {
               "id": "1460096",
               "elType": "widget",
-              "widgetType": "heading",
+              "widgetType": "counter",
               "isInner": false,
               "settings": {
-                "title": "20+",
-                "header_size": "p",
-                "_css_classes": "pes-stat-num"
+                "starting_number": 0,
+                "ending_number": 20,
+                "prefix": "",
+                "suffix": "+",
+                "duration": 2000,
+                "thousand_separator": "",
+                "title": "",
+                "_css_classes": "pes-stat-num pes-stat-counter"
               },
               "elements": []
             },
@@ -217,12 +222,17 @@
             {
               "id": "53b043e",
               "elType": "widget",
-              "widgetType": "heading",
+              "widgetType": "counter",
               "isInner": false,
               "settings": {
-                "title": "10+",
-                "header_size": "p",
-                "_css_classes": "pes-stat-num"
+                "starting_number": 0,
+                "ending_number": 10,
+                "prefix": "",
+                "suffix": "+",
+                "duration": 2000,
+                "thousand_separator": "",
+                "title": "",
+                "_css_classes": "pes-stat-num pes-stat-counter"
               },
               "elements": []
             },
@@ -302,7 +312,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-info pes-choice",
+        "css_classes": "pes-section pes-info pes-info-pop pes-choice",
         "_title": "What we do – three choices",
         "padding": {
           "unit": "px",
@@ -707,7 +717,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-flow-section",
+        "css_classes": "pes-section pes-flow-section pes-band pes-band-photo",
         "_title": "How it works – diagram",
         "padding": {
           "unit": "px",
@@ -716,7 +726,17 @@
           "bottom": "90",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.86)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/battery-franklin-x-2.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
@@ -757,7 +777,7 @@
               "widgetType": "html",
               "isInner": false,
               "settings": {
-                "html": "<div class=\"pes-flow\"><div class=\"pes-flow-box\"><i class=\"fas fa-solar-panel\" aria-hidden=\"true\"></i><strong>Solar or Grid</strong><span>Charges the battery</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><i class=\"fas fa-car-battery\" aria-hidden=\"true\"></i><strong>Battery Storage</strong><span>Stores electricity</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><i class=\"fas fa-home\" aria-hidden=\"true\"></i><strong>Your Home</strong><span>Powers selected loads</span></div></div>",
+                "html": "<div class=\"pes-flow\"><div class=\"pes-flow-box\"><svg class=\"pes-ico\" viewBox=\"0 0 640 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M431.98 448.01l-47.97.05V416h-128v32.21l-47.98.05c-8.82.01-15.97 7.16-15.98 15.99l-.05 31.73c-.01 8.85 7.17 16.03 16.02 16.02l223.96-.26c8.82-.01 15.97-7.16 15.98-15.98l.04-31.73c.01-8.85-7.17-16.03-16.02-16.02zM585.2 26.74C582.58 11.31 568.99 0 553.06 0H86.93C71 0 57.41 11.31 54.79 26.74-3.32 369.16.04 348.08.03 352c-.03 17.32 14.29 32 32.6 32h574.74c18.23 0 32.51-14.56 32.59-31.79.02-4.08 3.35 16.95-54.76-325.47zM259.83 64h120.33l9.77 96H250.06l9.77-96zm-75.17 256H71.09L90.1 208h105.97l-11.41 112zm16.29-160H98.24l16.29-96h96.19l-9.77 96zm32.82 160l11.4-112h149.65l11.4 112H233.77zm195.5-256h96.19l16.29 96H439.04l-9.77-96zm26.06 256l-11.4-112H549.9l19.01 112H455.33z\"/></svg><strong>Solar or Grid</strong><span>Charges the battery</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><svg class=\"pes-ico\" viewBox=\"0 0 512 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M480 128h-32V80c0-8.84-7.16-16-16-16h-96c-8.84 0-16 7.16-16 16v48H192V80c0-8.84-7.16-16-16-16H80c-8.84 0-16 7.16-16 16v48H32c-17.67 0-32 14.33-32 32v256c0 17.67 14.33 32 32 32h448c17.67 0 32-14.33 32-32V160c0-17.67-14.33-32-32-32zM192 264c0 4.42-3.58 8-8 8H72c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h112c4.42 0 8 3.58 8 8v16zm256 0c0 4.42-3.58 8-8 8h-40v40c0 4.42-3.58 8-8 8h-16c-4.42 0-8-3.58-8-8v-40h-40c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h40v-40c0-4.42 3.58-8 8-8h16c4.42 0 8 3.58 8 8v40h40c4.42 0 8 3.58 8 8v16z\"/></svg><strong>Battery Storage</strong><span>Stores electricity</span></div><span class=\"pes-flow-arrow\" aria-hidden=\"true\"></span><div class=\"pes-flow-box\"><svg class=\"pes-ico\" viewBox=\"0 0 576 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M280.37 148.26L96 300.11V464a16 16 0 0 0 16 16l112.06-.29a16 16 0 0 0 15.92-16V368a16 16 0 0 1 16-16h64a16 16 0 0 1 16 16v95.64a16 16 0 0 0 16 16.05L464 480a16 16 0 0 0 16-16V300L295.67 148.26a12.19 12.19 0 0 0-15.3 0zM571.6 251.47L488 182.56V44.05a12 12 0 0 0-12-12h-56a12 12 0 0 0-12 12v72.61L318.47 43a48 48 0 0 0-61 0L4.34 251.47a12 12 0 0 0-1.6 16.9l25.5 31A12 12 0 0 0 45.15 301l235.22-193.74a12.19 12.19 0 0 1 15.3 0L530.9 301a12 12 0 0 0 16.9-1.6l25.5-31a12 12 0 0 0-1.7-16.93z\"/></svg><strong>Your Home</strong><span>Powers selected loads</span></div></div>",
                 "_css_classes": "pes-flow-widget"
               },
               "elements": []
@@ -938,12 +958,12 @@
                     "_id": "616c148",
                     "text": "We review compatible equipment, enrollment and your backup preferences.",
                     "selected_icon": {
-                      "value": "fas fa-square",
+                      "value": "fas fa-check",
                       "library": "fa-solid"
                     }
                   }
                 ],
-                "_css_classes": "pes-checklist pes-diamonds pes-center-list"
+                "_css_classes": "pes-checklist pes-center-list"
               },
               "elements": []
             },
@@ -1179,7 +1199,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-lists-section",
+        "css_classes": "pes-section pes-lists-section pes-band pes-band-photo",
         "_title": "What we need from you",
         "padding": {
           "unit": "px",
@@ -1188,7 +1208,17 @@
           "bottom": "90",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.86)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/PORTERVIDEO-mp4-image.jpg",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
@@ -1245,7 +1275,8 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50
+                    "_inline_size": 50,
+                    "css_classes": "pes-list-panel"
                   },
                   "elements": [
                     {
@@ -1259,7 +1290,7 @@
                             "_id": "feccc8d",
                             "text": "Your property address",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -1267,12 +1298,12 @@
                             "_id": "fd632a1",
                             "text": "Existing solar, battery or generator details",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
                         ],
-                        "_css_classes": "pes-checklist pes-diamonds"
+                        "_css_classes": "pes-checklist"
                       },
                       "elements": []
                     }
@@ -1284,7 +1315,8 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50
+                    "_inline_size": 50,
+                    "css_classes": "pes-list-panel"
                   },
                   "elements": [
                     {
@@ -1298,7 +1330,7 @@
                             "_id": "bc1a34d",
                             "text": "A recent electric bill (12 months if available)",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -1306,12 +1338,12 @@
                             "_id": "9034692",
                             "text": "Your goal: savings, outage backup, or both",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
                         ],
-                        "_css_classes": "pes-checklist pes-diamonds"
+                        "_css_classes": "pes-checklist"
                       },
                       "elements": []
                     }
@@ -1508,7 +1540,7 @@
                       "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><i class=\"fab fa-google\" aria-hidden=\"true\"></i> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“... a solution that exceeded our expectations by adding a Franklin back up battery system.”</blockquote><figcaption>Sheryl Anderson</figcaption></figure>",
+                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><svg class=\"pes-ico\" viewBox=\"0 0 488 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z\"/></svg> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“... a solution that exceeded our expectations by adding a Franklin back up battery system.”</blockquote><figcaption>Sheryl Anderson</figcaption></figure>",
                         "_css_classes": "pes-quote-widget"
                       },
                       "elements": []
@@ -1530,7 +1562,7 @@
                       "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><i class=\"fab fa-google\" aria-hidden=\"true\"></i> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“Their team was organized, efficient, and professional.”</blockquote><figcaption>Stephen Lee</figcaption></figure>",
+                        "html": "<figure class=\"pes-quote\"><span class=\"pes-quote-src\"><svg class=\"pes-ico\" viewBox=\"0 0 488 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z\"/></svg> Google Review <span class=\"pes-stars\" aria-label=\"5 stars\">★★★★★</span></span><blockquote>“Their team was organized, efficient, and professional.”</blockquote><figcaption>Stephen Lee</figcaption></figure>",
                         "_css_classes": "pes-quote-widget"
                       },
                       "elements": []

@@ -13,17 +13,34 @@
       "title": "Commercial &",
       "accent": "Industrial Solar",
       "text": "Commercial and industrial solar construction, electrical infrastructure and system integration for businesses, property owners, developers and EPC partners across New England.",
-      "button": {"text": "Request a Solar Proposal", "url": "/contact-us/#book-appointment", "style": "pes-btn-solid"},
-      "button2": {"text": "Submit a Project for Bid", "url": "/contact-us/#book-appointment", "style": "pes-btn"},
+      "button": {
+        "text": "Request a Solar Proposal",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid"
+      },
+      "button2": {
+        "text": "Submit a Project for Bid",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn"
+      },
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cs-commercial-array-wide.webp",
       "height": 620
     },
     {
       "type": "stats",
       "items": [
-        {"value": "20+", "label": "Years of Electrical Experience"},
-        {"value": "10+", "label": "Years in Renewable Energy"},
-        {"value": "Multi-State", "label": "Construction Capabilities"}
+        {
+          "value": "20+",
+          "label": "Years of Electrical Experience"
+        },
+        {
+          "value": "10+",
+          "label": "Years in Renewable Energy"
+        },
+        {
+          "value": "Multi-State",
+          "label": "Construction Capabilities"
+        }
       ]
     },
     {
@@ -35,7 +52,8 @@
       "subtitle": "Potential 30% Federal Tax Credit",
       "body": "Eligible projects may qualify for a Section 48E credit of 30% of qualified investment. Applicable solar projects beginning construction after July 4, 2026 must be placed in service by this deadline.",
       "note": "Start planning now. Confirm eligibility with your tax advisor.",
-      "expired": "The Dec 31, 2027 deadline has passed. Ask us about current incentive eligibility."
+      "expired": "The Dec 31, 2027 deadline has passed. Ask us about current incentive eligibility.",
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-solar-farm-aerial.webp"
     },
     {
       "type": "split",
@@ -45,7 +63,11 @@
       "subtitle": "A system sized to your business",
       "text": "We assess your building, electricity usage and utility rates to determine whether solar is a sound investment. Porter installs solar for businesses, industrial facilities and institutions across New England.",
       "list_title": "Key Financial Metrics",
-      "metrics": ["Projected annual savings", "Estimated payback period", "Long-term return on investment"],
+      "metrics": [
+        "Projected annual savings",
+        "Estimated payback period",
+        "Long-term return on investment"
+      ],
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cs-commercial-rooftop.webp",
       "alt": "Commercial rooftop solar installation in New England"
     },
@@ -56,11 +78,31 @@
       "accent": "We Do",
       "per_row": 2,
       "cards": [
-        {"icon": "fas fa-building", "title": "Commercial Rooftop Solar", "text": "Flat and pitched roof installations for new and existing commercial and industrial facilities."},
-        {"icon": "fas fa-solar-panel", "title": "On-Site Ground-Mounted Solar", "text": "For business properties with suitable land when rooftop space or roof conditions limit the available solar capacity."},
-        {"icon": "fas fa-car-battery", "title": "Solar + Battery Storage", "text": "Combine solar generation with compatible energy storage to support energy cost optimization and peak-demand management.", "url": "/commercial-battery-energy-storage/"},
-        {"icon": "fas fa-tools", "title": "Existing Solar System Upgrades", "text": "Evaluate expansions, inverter replacements, monitoring, troubleshooting and ongoing maintenance.", "url": "/service-maintenance/"}
-      ]
+        {
+          "icon": "fas fa-building",
+          "title": "Commercial Rooftop Solar",
+          "text": "Flat and pitched roof installations for new and existing commercial and industrial facilities."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "On-Site Ground-Mounted Solar",
+          "text": "For business properties with suitable land when rooftop space or roof conditions limit the available solar capacity."
+        },
+        {
+          "icon": "fas fa-car-battery",
+          "title": "Solar + Battery Storage",
+          "text": "Combine solar generation with compatible energy storage to support energy cost optimization and peak-demand management.",
+          "url": "/commercial-battery-energy-storage/"
+        },
+        {
+          "icon": "fas fa-tools",
+          "title": "Existing Solar System Upgrades",
+          "text": "Evaluate expansions, inverter replacements, monitoring, troubleshooting and ongoing maintenance.",
+          "url": "/service-maintenance/"
+        }
+      ],
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/PORTERVIDEO-mp4-image.jpg",
+      "pop": true
     },
     {
       "type": "split",
@@ -80,7 +122,10 @@
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-porter-technicians.png",
       "alt": "Porter Energy Systems electricians working on commercial inverters",
       "frame": "blue",
-      "media_button": {"text": "View Our Recent Projects", "url": "/projects/"}
+      "media_button": {
+        "text": "View Our Recent Projects",
+        "url": "/projects/"
+      }
     },
     {
       "type": "lead",
@@ -89,26 +134,85 @@
       "accent": "Contracting",
       "text": "For developers, EPCs, general contractors and project owners. We bid commercial solar installation and electrical construction based on your project plans and defined scope.",
       "list_title": "Submit Your Project",
-      "items": ["Project plan set (PDF)", "Anticipated construction timeline"],
+      "items": [
+        "Project plan set (PDF)",
+        "Anticipated construction timeline"
+      ],
       "width": 62,
-      "button": {"text": "Submit a Project for Bid", "url": "/contact-us/#book-appointment", "style": "pes-btn-solid"},
-      "note": "Include scope or bid deadline, if available."
+      "button": {
+        "text": "Submit a Project for Bid",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid"
+      },
+      "note": "Include scope or bid deadline, if available.",
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/Porter-Energy-Systems-Jobsite.png",
+      "side_image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-inverter-row.jpg",
+      "alt": "Row of string inverters at a commercial solar site"
     },
     {
       "type": "project_cards",
       "title": "Recent Commercial",
       "accent": "Projects",
       "projects": [
-        {"title": "Dover Middle School", "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/Dover-MS.webp", "alt": "Dover Middle School 400 kW DC rooftop solar PV", "specs": ["400 kW DC solar PV", "No export to utility"]},
-        {"title": "Hollis Brookline High School", "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/Hollis-Progress.webp", "alt": "Hollis Brookline High School rooftop solar and battery storage under construction", "specs": ["489 kW DC solar PV", "699 kWh battery storage (BESS)", "Utility non-export agreement", "Under Construction"], "status": "Under Construction"},
-        {"title": "Hinsdale Transfer Station", "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/hinsdale.webp", "alt": "Hinsdale Transfer Station 60 kW DC ground-mounted solar", "specs": ["60 kW DC solar PV", "Grid-tied system"]}
-      ]
+        {
+          "category": "commercial-solar",
+          "title": "Dover Middle School",
+          "summary": "400 kW DC solar PV",
+          "size": "400 kW DC solar PV",
+          "location": "Dover, NH",
+          "description": "No export to utility.",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/Dover-MS.webp"
+          ]
+        },
+        {
+          "category": "commercial-solar",
+          "title": "Hollis Brookline High School",
+          "summary": "Under Construction · 489 kW DC solar PV",
+          "size": "489 kW DC solar PV",
+          "location": "Hollis, NH",
+          "description": "699 kWh battery storage (BESS). Utility non-export agreement.",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/Hollis-Progress.webp"
+          ]
+        },
+        {
+          "category": "commercial-solar",
+          "title": "Hinsdale Transfer Station",
+          "summary": "60 kW DC solar PV",
+          "size": "60 kW DC solar PV",
+          "location": "Hinsdale, NH",
+          "description": "Grid-tied system.",
+          "images": [
+            "https://porterenergysystems.com/wp-content/uploads/2026/12/hinsdale.webp"
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "key": "commercial-solar",
+          "label": "Commercial Solar"
+        }
+      ],
+      "button": {
+        "text": "View All Projects",
+        "url": "/projects/",
+        "style": "pes-btn"
+      }
     },
     {
       "type": "industries",
       "title": "Industries",
       "accent": "We Serve",
-      "items": ["Small businesses &amp; retail", "Warehouses &amp; distribution", "Manufacturing &amp; industrial", "Commercial office properties", "Schools &amp; universities", "Municipal &amp; government"]
+      "items": [
+        "Small businesses &amp; retail",
+        "Warehouses &amp; distribution",
+        "Manufacturing &amp; industrial",
+        "Commercial office properties",
+        "Schools &amp; universities",
+        "Municipal &amp; government"
+      ],
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/Modern-Factory-and-Battery-Energy-Storage.png"
     },
     {
       "type": "timeline",
@@ -121,12 +225,44 @@
       "months": 12,
       "pto_at": 10.2,
       "phases": [
-        {"name": "Site + economic review", "duration": "2-4 weeks", "start": 0, "end": 0.7},
-        {"name": "Engineering + permits", "duration": "1-3 months", "start": 0.7, "end": 2.6},
-        {"name": "Utility interconnection", "duration": "3-6+ months", "start": 2.2, "end": 8, "long": true},
-        {"name": "Equipment + scheduling", "duration": "4-6 weeks", "start": 6.5, "end": 7.8},
-        {"name": "Rooftop construction", "duration": "1-2 months", "start": 7.8, "end": 9.3, "long": true},
-        {"name": "Inspection + utility PTO", "duration": "2-6 weeks", "start": 9.3, "end": 10.2}
+        {
+          "name": "Site + economic review",
+          "duration": "2-4 weeks",
+          "start": 0,
+          "end": 0.7
+        },
+        {
+          "name": "Engineering + permits",
+          "duration": "1-3 months",
+          "start": 0.7,
+          "end": 2.6
+        },
+        {
+          "name": "Utility interconnection",
+          "duration": "3-6+ months",
+          "start": 2.2,
+          "end": 8,
+          "long": true
+        },
+        {
+          "name": "Equipment + scheduling",
+          "duration": "4-6 weeks",
+          "start": 6.5,
+          "end": 7.8
+        },
+        {
+          "name": "Rooftop construction",
+          "duration": "1-2 months",
+          "start": 7.8,
+          "end": 9.3,
+          "long": true
+        },
+        {
+          "name": "Inspection + utility PTO",
+          "duration": "2-6 weeks",
+          "start": 9.3,
+          "end": 10.2
+        }
       ],
       "note": "Utility review, structural conditions and equipment lead times drive the schedule. Phases may overlap; dates are estimates, not commitments.",
       "after": "After PTO: monitoring and ongoing service are available."
@@ -138,20 +274,55 @@
       "accent": "For Facility Owners",
       "text": "We evaluate the economics of your facility before recommending a system, including expected energy production, utility rates and project cost.",
       "lists": [
-        {"title": "What You Provide", "items": ["The site address", "Twelve months of electric bills", "Roof age and type, or a site plan if it is a parking lot or land", "Who owns the building and who pays the electric bill"]},
-        {"title": "What We Evaluate", "items": ["Roof / site and electrical feasibility", "Preliminary system size and annual production", "Potential utility bill savings and economics", "Battery integration and available incentives"]}
+        {
+          "title": "What You Provide",
+          "items": [
+            "The site address",
+            "Twelve months of electric bills",
+            "Roof age and type, or a site plan if it is a parking lot or land",
+            "Who owns the building and who pays the electric bill"
+          ],
+          "icon": "fas fa-file-invoice-dollar"
+        },
+        {
+          "title": "What We Evaluate",
+          "items": [
+            "Roof / site and electrical feasibility",
+            "Preliminary system size and annual production",
+            "Potential utility bill savings and economics",
+            "Battery integration and available incentives"
+          ],
+          "icon": "fas fa-search-dollar"
+        }
       ],
-      "button": {"text": "Request a Solar Proposal", "url": "/contact-us/#book-appointment"}
+      "button": {
+        "text": "Request a Solar Proposal",
+        "url": "/contact-us/#book-appointment"
+      },
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/cd6aca5a-e690-4d38-a5e0-4c18952ef33f.jpg",
+      "panels": true
     },
     {
       "type": "faq",
       "title": "Commercial Solar",
       "accent": "Questions",
       "items": [
-        {"q": "Is my roof suitable for solar?", "a": "We consider roof type, age, structure, available space, shading and site access before developing a design."},
-        {"q": "How much can solar save my business?", "a": "Savings depend on energy use, utility rates, system production, project cost and applicable incentives."},
-        {"q": "Can solar reduce demand charges?", "a": "Potentially, when solar production coincides with peak demand. Battery storage may provide additional control."},
-        {"q": "Can I add battery storage to my solar system?", "a": "Yes, where equipment and electrical infrastructure are compatible. We can assess new or existing systems."}
+        {
+          "q": "Is my roof suitable for solar?",
+          "a": "We consider roof type, age, structure, available space, shading and site access before developing a design."
+        },
+        {
+          "q": "How much can solar save my business?",
+          "a": "Savings depend on energy use, utility rates, system production, project cost and applicable incentives."
+        },
+        {
+          "q": "Can solar reduce demand charges?",
+          "a": "Potentially, when solar production coincides with peak demand. Battery storage may provide additional control."
+        },
+        {
+          "q": "Can I add battery storage to my solar system?",
+          "a": "Yes, where equipment and electrical infrastructure are compatible. We can assess new or existing systems."
+        }
       ]
     },
     {
@@ -159,12 +330,24 @@
       "title": "Request A Proposal",
       "accent": "Or Project Bid",
       "text": "Planning a new system? Request a proposal. Have plans and a timeline? Submit a bid request.",
-      "button": {"text": "Request a Solar Proposal", "url": "/contact-us/#book-appointment"},
-      "button2": {"text": "Submit a Project for Bid", "url": "/contact-us/#book-appointment"},
+      "button": {
+        "text": "Request a Solar Proposal",
+        "url": "/contact-us/#book-appointment"
+      },
+      "button2": {
+        "text": "Submit a Project for Bid",
+        "url": "/contact-us/#book-appointment"
+      },
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/Hollis-Progress.webp",
       "facts": [
-        {"title": "Multi-State Operations", "text": "NH, ME, MA, VT &amp; VA"},
-        {"title": "20+ Years of Experience", "text": "Electrical infrastructure &amp; renewable energy"}
+        {
+          "title": "Multi-State Operations",
+          "text": "NH, ME, MA, VT &amp; VA"
+        },
+        {
+          "title": "20+ Years of Experience",
+          "text": "Electrical infrastructure &amp; renewable energy"
+        }
       ]
     }
   ]

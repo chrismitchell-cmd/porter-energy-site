@@ -12,7 +12,11 @@
       "title": "Commercial & Industrial",
       "accent": "Electrical Contracting",
       "text": "Electrical infrastructure, power distribution and renewable energy integration for commercial, industrial and large-scale projects across New England.",
-      "button": {"text": "Request a Proposal", "url": "/contact-us/#book-appointment", "style": "pes-btn-solid pes-align-center"},
+      "button": {
+        "text": "Request a Proposal",
+        "url": "/contact-us/#book-appointment",
+        "style": "pes-btn-solid pes-align-center"
+      },
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-ei-hero-facility.webp",
       "height": 600
     },
@@ -22,10 +26,26 @@
       "title": "Our",
       "accent": "Capabilities",
       "features": [
-        {"icon": "fas fa-bolt", "title": "Power Distribution", "text": "Switchgear, transformers, feeders and distribution equipment."},
-        {"icon": "fas fa-plug", "title": "Electrical Service Upgrades", "text": "New services, capacity upgrades, metering and utility coordination."},
-        {"icon": "fas fa-network-wired", "title": "Electrical Infrastructure", "text": "Underground conduit, raceways, conductors, grounding and bonding."},
-        {"icon": "fas fa-solar-panel", "title": "Renewable Energy Integration", "text": "Solar electrical balance of system, battery storage and utility interconnections."}
+        {
+          "icon": "fas fa-bolt",
+          "title": "Power Distribution",
+          "text": "Switchgear, transformers, feeders and distribution equipment."
+        },
+        {
+          "icon": "fas fa-plug",
+          "title": "Electrical Service Upgrades",
+          "text": "New services, capacity upgrades, metering and utility coordination."
+        },
+        {
+          "icon": "fas fa-network-wired",
+          "title": "Electrical Infrastructure",
+          "text": "Underground conduit, raceways, conductors, grounding and bonding."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Renewable Energy Integration",
+          "text": "Solar electrical balance of system, battery storage and utility interconnections."
+        }
       ],
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-ei-underground-conduit.webp",
       "alt": "Underground electrical conduit runs in an open trench at a solar construction site",
@@ -36,7 +56,15 @@
       "type": "industries",
       "title": "Industries",
       "accent": "We Serve",
-      "items": ["Industrial &amp; Manufacturing", "Commercial Facilities", "General Contractors &amp; EPCs", "Municipalities &amp; Government", "Renewable Energy Developers", "Schools &amp; Institutions"]
+      "items": [
+        "Industrial &amp; Manufacturing",
+        "Commercial Facilities",
+        "General Contractors &amp; EPCs",
+        "Municipalities &amp; Government",
+        "Renewable Energy Developers",
+        "Schools &amp; Institutions"
+      ],
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/d0c14d5c-bb31-4a1b-b7f2-5f8f86644795.jpg"
     },
     {
       "type": "stats",
@@ -44,10 +72,19 @@
       "title": "Experience You Can",
       "accent": "Build On",
       "text": "Master electrician-led. Experienced in complex commercial electrical installations and multi-megawatt renewable energy projects.",
-      "button": {"text": "View Our Projects", "url": "/projects/"},
+      "button": {
+        "text": "View Our Projects",
+        "url": "/projects/"
+      },
       "items": [
-        {"value": "~25", "label": "Years of electrical experience"},
-        {"value": "10+", "label": "Years of renewable energy experience"}
+        {
+          "value": "~25",
+          "label": "Years of electrical experience"
+        },
+        {
+          "value": "10+",
+          "label": "Years of renewable energy experience"
+        }
       ]
     },
     {
@@ -55,8 +92,14 @@
       "title": "Let's Build Your",
       "accent": "Next Project",
       "text": "Planning a facility expansion, electrical upgrade or renewable energy project? Send our team your requirements or project plans.",
-      "button": {"text": "Request a Proposal", "url": "/contact-us/#book-appointment"},
-      "button2": {"text": "Submit Project Plans", "url": "/contact-us/#book-appointment"},
+      "button": {
+        "text": "Request a Proposal",
+        "url": "/contact-us/#book-appointment"
+      },
+      "button2": {
+        "text": "Submit Project Plans",
+        "url": "/contact-us/#book-appointment"
+      },
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/Porter-Energy-Systems-Jobsite.png"
     }
   ]

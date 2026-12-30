@@ -13,7 +13,10 @@
       "accent": "Energy Storage",
       "tagline": "Reduce energy costs. Control your power.",
       "text": "Advanced battery energy storage systems (BESS) for peak demand reduction, lower energy costs and critical power reliability.",
-      "button": {"text": "Request an Energy Assessment", "url": "/contact-us/#book-appointment"},
+      "button": {
+        "text": "Request an Energy Assessment",
+        "url": "/contact-us/#book-appointment"
+      },
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
       "alt": "Commercial battery energy storage cabinet protected by yellow bollards",
       "bg": "https://porterenergysystems.com/wp-content/uploads/2026/12/Modern-Factory-and-Battery-Energy-Storage.png"
@@ -27,7 +30,10 @@
         "Battery storage does more than provide backup power. It can help businesses manage when they buy electricity, reduce demand-related costs and protect critical operations.",
         "We tailor storage to facility loads, utility rates and operating needs for commercial, industrial, institutional and municipal facilities throughout New England."
       ],
-      "button": {"text": "More About Us", "url": "/about-us/"}
+      "button": {
+        "text": "More About Us",
+        "url": "/about-us/"
+      }
     },
     {
       "type": "peak_chart",
@@ -51,13 +57,40 @@
       "text": "Maximize the value of your energy infrastructure with systems designed around financial and operational goals.",
       "per_row": 3,
       "cards": [
-        {"icon": "fas fa-chart-line", "title": "Peak Demand Shaving", "text": "Discharge stored energy during demand spikes to reduce billed peak demand where the tariff supports it."},
-        {"icon": "fas fa-hand-holding-usd", "title": "Utility Incentives &amp; Demand Response", "text": "Evaluate available programs and participation requirements for additional value."},
-        {"icon": "fas fa-clock", "title": "Energy Cost Optimization", "text": "Shift energy use to lower-cost periods where rates and storage economics make sense."},
-        {"icon": "fas fa-shield-alt", "title": "Critical Power &amp; Business Continuity", "text": "Support designated critical loads when backup capability and controls are engineered into the system."},
-        {"icon": "fas fa-solar-panel", "title": "Solar &amp; Microgrid Integration", "text": "Coordinate storage with new or existing solar, generators and other energy resources.", "url": "/commercial-solar/"},
-        {"icon": "fas fa-sliders-h", "title": "Intelligent Energy Management", "text": "Monitor loads, automate battery dispatch and manage system performance with integrated controls."}
-      ]
+        {
+          "icon": "fas fa-chart-line",
+          "title": "Peak Demand Shaving",
+          "text": "Discharge stored energy during demand spikes to reduce billed peak demand where the tariff supports it."
+        },
+        {
+          "icon": "fas fa-hand-holding-usd",
+          "title": "Utility Incentives &amp; Demand Response",
+          "text": "Evaluate available programs and participation requirements for additional value."
+        },
+        {
+          "icon": "fas fa-clock",
+          "title": "Energy Cost Optimization",
+          "text": "Shift energy use to lower-cost periods where rates and storage economics make sense."
+        },
+        {
+          "icon": "fas fa-shield-alt",
+          "title": "Critical Power &amp; Business Continuity",
+          "text": "Support designated critical loads when backup capability and controls are engineered into the system."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Solar &amp; Microgrid Integration",
+          "text": "Coordinate storage with new or existing solar, generators and other energy resources.",
+          "url": "/commercial-solar/"
+        },
+        {
+          "icon": "fas fa-sliders-h",
+          "title": "Intelligent Energy Management",
+          "text": "Monitor loads, automate battery dispatch and manage system performance with integrated controls."
+        }
+      ],
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/Modern-Factory-and-Battery-Energy-Storage.png",
+      "pop": true
     },
     {
       "type": "split",
@@ -65,9 +98,21 @@
       "title": "Storage Built Around",
       "accent": "Your Facility",
       "features": [
-        {"icon": "fas fa-car-battery", "title": "Standalone Battery Storage", "text": "Grid-charged storage for demand management. Solar is not required."},
-        {"icon": "fas fa-solar-panel", "title": "Solar + Battery Storage", "text": "Store solar energy for later use and coordinate it with facility demand."},
-        {"icon": "fas fa-project-diagram", "title": "Microgrids &amp; Critical Power", "text": "Integrate storage with generation and controls for designated outage backup when appropriately designed."}
+        {
+          "icon": "fas fa-car-battery",
+          "title": "Standalone Battery Storage",
+          "text": "Grid-charged storage for demand management. Solar is not required."
+        },
+        {
+          "icon": "fas fa-solar-panel",
+          "title": "Solar + Battery Storage",
+          "text": "Store solar energy for later use and coordinate it with facility demand."
+        },
+        {
+          "icon": "fas fa-project-diagram",
+          "title": "Microgrids &amp; Critical Power",
+          "text": "Integrate storage with generation and controls for designated outage backup when appropriately designed."
+        }
       ],
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-sol-ark-battery-rack.webp",
       "alt": "Rack of Sol-Ark commercial battery modules",
@@ -77,7 +122,15 @@
       "type": "industries",
       "title": "Industries",
       "accent": "We Serve",
-      "items": ["Manufacturing &amp; industrial", "Warehousing &amp; distribution", "Municipal &amp; government", "Schools &amp; universities", "Commercial property owners", "Energy-intensive businesses"]
+      "items": [
+        "Manufacturing &amp; industrial",
+        "Warehousing &amp; distribution",
+        "Municipal &amp; government",
+        "Schools &amp; universities",
+        "Commercial property owners",
+        "Energy-intensive businesses"
+      ],
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-inverter-row.jpg"
     },
     {
       "type": "process",
@@ -85,10 +138,26 @@
       "title": "<span>From Concept <span class=\"pes-accent\">To Commissioning</span></span>",
       "lead": "Comprehensive energy infrastructure delivery, from initial feasibility through long-term performance.",
       "steps": [
-        {"icon": "fas fa-search-dollar", "title": "Assessment &amp; Feasibility", "text": "Evaluate utility rates, demand, electrical infrastructure and project economics."},
-        {"icon": "fas fa-drafting-compass", "title": "Engineering &amp; Design", "text": "Develop and coordinate design around loads, capacity, performance and project requirements."},
-        {"icon": "fas fa-hard-hat", "title": "Construction &amp; Integration", "text": "Install electrical infrastructure, equipment and controls; coordinate utilities and inspections."},
-        {"icon": "fas fa-check-circle", "title": "Commissioning &amp; Support", "text": "Verify system performance, configure monitoring and provide ongoing O&amp;M as scoped."}
+        {
+          "icon": "fas fa-search-dollar",
+          "title": "Assessment &amp; Feasibility",
+          "text": "Evaluate utility rates, demand, electrical infrastructure and project economics."
+        },
+        {
+          "icon": "fas fa-drafting-compass",
+          "title": "Engineering &amp; Design",
+          "text": "Develop and coordinate design around loads, capacity, performance and project requirements."
+        },
+        {
+          "icon": "fas fa-hard-hat",
+          "title": "Construction &amp; Integration",
+          "text": "Install electrical infrastructure, equipment and controls; coordinate utilities and inspections."
+        },
+        {
+          "icon": "fas fa-check-circle",
+          "title": "Commissioning &amp; Support",
+          "text": "Verify system performance, configure monitoring and provide ongoing O&amp;M as scoped."
+        }
       ]
     },
     {
@@ -98,20 +167,55 @@
       "accent": "Energy Assessment",
       "text": "We analyze tariffs, interval demand and facility operations before recommending battery power (kW), storage capacity (kWh) and project economics.",
       "lists": [
-        {"title": "What You Provide", "items": ["12 months of utility bills", "15-minute interval usage data, if available", "Existing electrical / solar infrastructure", "Backup goals and project requirements"]},
-        {"title": "What We Evaluate", "items": ["Rate structures and demand-charge exposure", "Peak demand reduction and sizing options", "Utility incentives and control strategies", "Preliminary savings and financial feasibility"]}
+        {
+          "title": "What You Provide",
+          "items": [
+            "12 months of utility bills",
+            "15-minute interval usage data, if available",
+            "Existing electrical / solar infrastructure",
+            "Backup goals and project requirements"
+          ],
+          "icon": "fas fa-file-invoice-dollar"
+        },
+        {
+          "title": "What We Evaluate",
+          "items": [
+            "Rate structures and demand-charge exposure",
+            "Peak demand reduction and sizing options",
+            "Utility incentives and control strategies",
+            "Preliminary savings and financial feasibility"
+          ],
+          "icon": "fas fa-search-dollar"
+        }
       ],
-      "button": {"text": "Request an Energy Assessment", "url": "/contact-us/#book-appointment"}
+      "button": {
+        "text": "Request an Energy Assessment",
+        "url": "/contact-us/#book-appointment"
+      },
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-solar-farm-aerial.webp",
+      "panels": true
     },
     {
       "type": "faq",
       "title": "Commercial Storage",
       "accent": "Questions",
       "items": [
-        {"q": "Is solar required?", "a": "No. A grid-connected battery can operate as a standalone demand-management system, subject to utility rules."},
-        {"q": "How much can a battery save?", "a": "Savings depend on the rate structure, interval load profile, battery sizing, controls and costs."},
-        {"q": "Will a battery provide outage backup?", "a": "Only if the system includes suitable backup / islanding equipment and controls for designated loads."},
-        {"q": "What determines the right battery size?", "a": "Peak power (kW), peak duration, usable energy (kWh), recharge opportunities and operating objectives."}
+        {
+          "q": "Is solar required?",
+          "a": "No. A grid-connected battery can operate as a standalone demand-management system, subject to utility rules."
+        },
+        {
+          "q": "How much can a battery save?",
+          "a": "Savings depend on the rate structure, interval load profile, battery sizing, controls and costs."
+        },
+        {
+          "q": "Will a battery provide outage backup?",
+          "a": "Only if the system includes suitable backup / islanding equipment and controls for designated loads."
+        },
+        {
+          "q": "What determines the right battery size?",
+          "a": "Peak power (kW), peak duration, usable energy (kWh), recharge opportunities and operating objectives."
+        }
       ]
     },
     {
@@ -124,12 +228,24 @@
       "title": "Take Control",
       "accent": "Of Your Power",
       "text": "Share utility bills, interval data or project plans for a commercial energy assessment.",
-      "button": {"text": "Request an Energy Assessment", "url": "/contact-us/#book-appointment"},
-      "button2": {"text": "Submit Utility Data / Project Plans", "url": "/contact-us/#book-appointment"},
+      "button": {
+        "text": "Request an Energy Assessment",
+        "url": "/contact-us/#book-appointment"
+      },
+      "button2": {
+        "text": "Submit Utility Data / Project Plans",
+        "url": "/contact-us/#book-appointment"
+      },
       "image": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-cb-commercial-bess-cabinet.webp",
       "facts": [
-        {"title": "Multi-State Operations", "text": "NH, ME, MA, VT &amp; VA"},
-        {"title": "20+ Years of Experience", "text": "Electrical infrastructure &amp; renewable energy"}
+        {
+          "title": "Multi-State Operations",
+          "text": "NH, ME, MA, VT &amp; VA"
+        },
+        {
+          "title": "20+ Years of Experience",
+          "text": "Electrical infrastructure &amp; renewable energy"
+        }
       ]
     }
   ]

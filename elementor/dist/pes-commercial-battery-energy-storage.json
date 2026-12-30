@@ -401,7 +401,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-info",
+        "css_classes": "pes-section pes-info pes-info-pop pes-band pes-band-photo",
         "_title": "Reduce costs – benefits",
         "padding": {
           "unit": "px",
@@ -410,7 +410,17 @@
           "bottom": "100",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.86)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/Modern-Factory-and-Battery-Energy-Storage.png",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
@@ -838,7 +848,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-industries",
+        "css_classes": "pes-section pes-industries pes-band pes-band-photo",
         "_title": "Industries we serve",
         "padding": {
           "unit": "px",
@@ -847,7 +857,17 @@
           "bottom": "80",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.86)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-inverter-row.jpg",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
@@ -907,7 +927,7 @@
                             "_id": "4a2c686",
                             "text": "Manufacturing &amp; industrial",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -915,7 +935,7 @@
                             "_id": "471b9d6",
                             "text": "Schools &amp; universities",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
@@ -946,7 +966,7 @@
                             "_id": "0fbe3bc",
                             "text": "Warehousing &amp; distribution",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -954,7 +974,7 @@
                             "_id": "4df743a",
                             "text": "Commercial property owners",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
@@ -985,7 +1005,7 @@
                             "_id": "063b9c5",
                             "text": "Municipal &amp; government",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -993,7 +1013,7 @@
                             "_id": "ba29904",
                             "text": "Energy-intensive businesses",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
@@ -1276,7 +1296,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-lists-section",
+        "css_classes": "pes-section pes-lists-section pes-band pes-band-photo",
         "_title": "Start with an energy assessment",
         "padding": {
           "unit": "px",
@@ -1285,7 +1305,17 @@
           "bottom": "90",
           "left": "0",
           "isLinked": false
-        }
+        },
+        "background_overlay_background": "classic",
+        "background_overlay_color": "rgba(16,16,17,0.86)",
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-solar-farm-aerial.webp",
+          "id": "",
+          "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover"
       },
       "elements": [
         {
@@ -1342,18 +1372,27 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50
+                    "_inline_size": 50,
+                    "css_classes": "pes-list-panel"
                   },
                   "elements": [
                     {
                       "id": "3572a7b",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
-                        "title": "What You Provide",
-                        "header_size": "h3",
-                        "_css_classes": "pes-list-title"
+                        "selected_icon": {
+                          "value": "fas fa-file-invoice-dollar",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "What You Provide",
+                        "description_text": "",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-panel-head"
                       },
                       "elements": []
                     },
@@ -1368,7 +1407,7 @@
                             "_id": "14aae9e",
                             "text": "12 months of utility bills",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -1376,7 +1415,7 @@
                             "_id": "4d06674",
                             "text": "15-minute interval usage data, if available",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -1384,7 +1423,7 @@
                             "_id": "421ed52",
                             "text": "Existing electrical / solar infrastructure",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -1392,12 +1431,12 @@
                             "_id": "6adcbfd",
                             "text": "Backup goals and project requirements",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
                         ],
-                        "_css_classes": "pes-checklist pes-diamonds"
+                        "_css_classes": "pes-checklist"
                       },
                       "elements": []
                     }
@@ -1409,18 +1448,27 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50
+                    "_inline_size": 50,
+                    "css_classes": "pes-list-panel"
                   },
                   "elements": [
                     {
                       "id": "93566c7",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
-                        "title": "What We Evaluate",
-                        "header_size": "h3",
-                        "_css_classes": "pes-list-title"
+                        "selected_icon": {
+                          "value": "fas fa-search-dollar",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "What We Evaluate",
+                        "description_text": "",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-panel-head"
                       },
                       "elements": []
                     },
@@ -1435,7 +1483,7 @@
                             "_id": "15990b9",
                             "text": "Rate structures and demand-charge exposure",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -1443,7 +1491,7 @@
                             "_id": "056cd53",
                             "text": "Peak demand reduction and sizing options",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -1451,7 +1499,7 @@
                             "_id": "b1e76de",
                             "text": "Utility incentives and control strategies",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -1459,12 +1507,12 @@
                             "_id": "a5ee135",
                             "text": "Preliminary savings and financial feasibility",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
                         ],
-                        "_css_classes": "pes-checklist pes-diamonds"
+                        "_css_classes": "pes-checklist"
                       },
                       "elements": []
                     }

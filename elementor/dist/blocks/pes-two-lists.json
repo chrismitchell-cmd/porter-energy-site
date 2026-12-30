@@ -82,18 +82,27 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50
+                    "_inline_size": 50,
+                    "css_classes": "pes-list-panel"
                   },
                   "elements": [
                     {
                       "id": "4013a2d",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
-                        "title": "What You Provide",
-                        "header_size": "h3",
-                        "_css_classes": "pes-list-title"
+                        "selected_icon": {
+                          "value": "fas fa-file-invoice-dollar",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "What You Provide",
+                        "description_text": "",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-panel-head"
                       },
                       "elements": []
                     },
@@ -108,7 +117,7 @@
                             "_id": "6909a09",
                             "text": "12 months of utility bills",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -116,7 +125,7 @@
                             "_id": "c5f2369",
                             "text": "15-minute interval usage data, if available",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -124,7 +133,7 @@
                             "_id": "3540ec3",
                             "text": "Existing electrical / solar infrastructure",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -132,12 +141,12 @@
                             "_id": "4bec20d",
                             "text": "Backup goals and project requirements",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
                         ],
-                        "_css_classes": "pes-checklist pes-diamonds"
+                        "_css_classes": "pes-checklist"
                       },
                       "elements": []
                     }
@@ -149,18 +158,27 @@
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 50
+                    "_inline_size": 50,
+                    "css_classes": "pes-list-panel"
                   },
                   "elements": [
                     {
                       "id": "a7f1499",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "icon-box",
                       "isInner": false,
                       "settings": {
-                        "title": "What We Evaluate",
-                        "header_size": "h3",
-                        "_css_classes": "pes-list-title"
+                        "selected_icon": {
+                          "value": "fas fa-search-dollar",
+                          "library": "fa-solid"
+                        },
+                        "view": "default",
+                        "position": "left",
+                        "title_text": "What We Evaluate",
+                        "description_text": "",
+                        "title_size": "h3",
+                        "content_vertical_alignment": "middle",
+                        "_css_classes": "pes-panel-head"
                       },
                       "elements": []
                     },
@@ -175,7 +193,7 @@
                             "_id": "d7657db",
                             "text": "Rate structures and demand-charge exposure",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -183,7 +201,7 @@
                             "_id": "94b781e",
                             "text": "Peak demand reduction and sizing options",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -191,7 +209,7 @@
                             "_id": "3118fe6",
                             "text": "Utility incentives and control strategies",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           },
@@ -199,12 +217,12 @@
                             "_id": "07c2d99",
                             "text": "Preliminary savings and financial feasibility",
                             "selected_icon": {
-                              "value": "fas fa-square",
+                              "value": "fas fa-check",
                               "library": "fa-solid"
                             }
                           }
                         ],
-                        "_css_classes": "pes-checklist pes-diamonds"
+                        "_css_classes": "pes-checklist"
                       },
                       "elements": []
                     }

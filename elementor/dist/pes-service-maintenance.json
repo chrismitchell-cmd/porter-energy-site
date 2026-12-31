@@ -136,7 +136,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-jump",
+        "css_classes": "pes-section pes-jump pes-jump-pop",
         "_title": "Find the right service – jump links",
         "padding": {
           "unit": "px",
@@ -1314,7 +1314,7 @@
       ]
     },
     {
-      "id": "bcc0ef8",
+      "id": "caddfd8",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1325,7 +1325,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-info pes-info-pop pes-band pes-band-photo pes-divider",
+        "css_classes": "pes-section pes-info pes-info-pop pes-plans pes-band pes-band-photo pes-divider",
         "_title": "Solar service plans",
         "padding": {
           "unit": "px",
@@ -1349,7 +1349,7 @@
       },
       "elements": [
         {
-          "id": "9a6e883",
+          "id": "bcc0ef8",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1381,7 +1381,7 @@
               "elements": []
             },
             {
-              "id": "5b7a665",
+              "id": "9a6e883",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -1520,13 +1520,31 @@
                 "_css_classes": "pes-info-note pes-center"
               },
               "elements": []
+            },
+            {
+              "id": "5b7a665",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request Service",
+                "align": "center",
+                "link": {
+                  "url": "/contact-us/#book-appointment",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "_css_classes": "pes-btn-solid pes-align-center"
+              },
+              "elements": []
             }
           ]
         }
       ]
     },
     {
-      "id": "5204674",
+      "id": "b2ef6f4",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1560,7 +1578,7 @@
       },
       "elements": [
         {
-          "id": "49481f3",
+          "id": "d985577",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1570,7 +1588,7 @@
           },
           "elements": [
             {
-              "id": "caddfd8",
+              "id": "deea97f",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -1582,7 +1600,7 @@
               "elements": []
             },
             {
-              "id": "deea97f",
+              "id": "505895a",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -1593,7 +1611,7 @@
               "elements": []
             },
             {
-              "id": "505895a",
+              "id": "49481f3",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -1612,7 +1630,7 @@
           ]
         },
         {
-          "id": "dfb7d3a",
+          "id": "5204674",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1622,7 +1640,7 @@
           },
           "elements": [
             {
-              "id": "d985577",
+              "id": "dfb7d3a",
               "elType": "widget",
               "widgetType": "video",
               "isInner": false,
@@ -1648,7 +1666,7 @@
       ]
     },
     {
-      "id": "f4e703a",
+      "id": "25bec8d",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1682,7 +1700,7 @@
       },
       "elements": [
         {
-          "id": "8ee919b",
+          "id": "f4e703a",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1691,7 +1709,7 @@
           },
           "elements": [
             {
-              "id": "05facd8",
+              "id": "8ee919b",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -1703,7 +1721,7 @@
               "elements": []
             },
             {
-              "id": "3703bc0",
+              "id": "05facd8",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -1719,7 +1737,7 @@
               },
               "elements": [
                 {
-                  "id": "2ecaede",
+                  "id": "0bcaa80",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1737,7 +1755,7 @@
                   },
                   "elements": [
                     {
-                      "id": "b2ef6f4",
+                      "id": "27296de",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -1749,7 +1767,7 @@
                       "elements": []
                     },
                     {
-                      "id": "27296de",
+                      "id": "2ecaede",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
@@ -1762,7 +1780,7 @@
                   ]
                 },
                 {
-                  "id": "97dfe9a",
+                  "id": "9b29747",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1780,7 +1798,7 @@
                   },
                   "elements": [
                     {
-                      "id": "0bcaa80",
+                      "id": "5944a35",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -1792,7 +1810,7 @@
                       "elements": []
                     },
                     {
-                      "id": "5944a35",
+                      "id": "97dfe9a",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
@@ -1805,7 +1823,7 @@
                   ]
                 },
                 {
-                  "id": "1745ccb",
+                  "id": "dd32ef4",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1823,7 +1841,7 @@
                   },
                   "elements": [
                     {
-                      "id": "9b29747",
+                      "id": "d13f1c6",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -1835,7 +1853,7 @@
                       "elements": []
                     },
                     {
-                      "id": "d13f1c6",
+                      "id": "1745ccb",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
@@ -1848,7 +1866,7 @@
                   ]
                 },
                 {
-                  "id": "163c19f",
+                  "id": "664c1e2",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1866,7 +1884,7 @@
                   },
                   "elements": [
                     {
-                      "id": "dd32ef4",
+                      "id": "03d64fe",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -1878,7 +1896,7 @@
                       "elements": []
                     },
                     {
-                      "id": "03d64fe",
+                      "id": "163c19f",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
@@ -1891,7 +1909,7 @@
                   ]
                 },
                 {
-                  "id": "35e22a0",
+                  "id": "3703bc0",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -1909,7 +1927,7 @@
                   },
                   "elements": [
                     {
-                      "id": "664c1e2",
+                      "id": "3f7565a",
                       "elType": "widget",
                       "widgetType": "heading",
                       "isInner": false,
@@ -1921,7 +1939,7 @@
                       "elements": []
                     },
                     {
-                      "id": "3f7565a",
+                      "id": "35e22a0",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "isInner": false,
@@ -1940,7 +1958,7 @@
       ]
     },
     {
-      "id": "bf7421f",
+      "id": "ad01bfb",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -1975,7 +1993,7 @@
       },
       "elements": [
         {
-          "id": "4575b8e",
+          "id": "bf7421f",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -1985,7 +2003,7 @@
           },
           "elements": [
             {
-              "id": "661f832",
+              "id": "4575b8e",
               "elType": "widget",
               "widgetType": "image",
               "isInner": false,
@@ -2004,7 +2022,7 @@
           ]
         },
         {
-          "id": "cda1cfd",
+          "id": "661f832",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -2014,7 +2032,7 @@
           },
           "elements": [
             {
-              "id": "25bec8d",
+              "id": "f6834af",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2026,7 +2044,7 @@
               "elements": []
             },
             {
-              "id": "f6834af",
+              "id": "d111c1f",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2038,7 +2056,7 @@
               "elements": []
             },
             {
-              "id": "d111c1f",
+              "id": "617c0ad",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2050,7 +2068,7 @@
               "elements": []
             },
             {
-              "id": "617c0ad",
+              "id": "c616c57",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -2061,14 +2079,14 @@
               "elements": []
             },
             {
-              "id": "d4b9e33",
+              "id": "f1463ba",
               "elType": "widget",
               "widgetType": "icon-list",
               "isInner": false,
               "settings": {
                 "icon_list": [
                   {
-                    "_id": "c616c57",
+                    "_id": "5f353fb",
                     "text": "Scheduled preventive maintenance and inspections",
                     "selected_icon": {
                       "value": "fas fa-check",
@@ -2076,7 +2094,7 @@
                     }
                   },
                   {
-                    "_id": "5f353fb",
+                    "_id": "9f14dc5",
                     "text": "Production monitoring, fault review and reporting",
                     "selected_icon": {
                       "value": "fas fa-check",
@@ -2084,7 +2102,7 @@
                     }
                   },
                   {
-                    "_id": "9f14dc5",
+                    "_id": "d467886",
                     "text": "Corrective maintenance and electrical troubleshooting",
                     "selected_icon": {
                       "value": "fas fa-check",
@@ -2092,7 +2110,7 @@
                     }
                   },
                   {
-                    "_id": "d467886",
+                    "_id": "d4b9e33",
                     "text": "Custom commercial and utility-scale O&M plans",
                     "selected_icon": {
                       "value": "fas fa-check",
@@ -2105,7 +2123,7 @@
               "elements": []
             },
             {
-              "id": "f1463ba",
+              "id": "cda1cfd",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -2126,7 +2144,7 @@
       ]
     },
     {
-      "id": "aecb3cb",
+      "id": "68d0c6e",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -2171,7 +2189,7 @@
       },
       "elements": [
         {
-          "id": "800dadd",
+          "id": "2ca30f0",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -2181,7 +2199,7 @@
           },
           "elements": [
             {
-              "id": "ad01bfb",
+              "id": "0e4f16e",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2193,7 +2211,7 @@
               "elements": []
             },
             {
-              "id": "0e4f16e",
+              "id": "63a09e8",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2205,7 +2223,7 @@
               "elements": []
             },
             {
-              "id": "63a09e8",
+              "id": "3a75b13",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2217,7 +2235,7 @@
               "elements": []
             },
             {
-              "id": "3a75b13",
+              "id": "5dcbd7d",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -2228,14 +2246,14 @@
               "elements": []
             },
             {
-              "id": "a342433",
+              "id": "e584e32",
               "elType": "widget",
               "widgetType": "icon-list",
               "isInner": false,
               "settings": {
                 "icon_list": [
                   {
-                    "_id": "5dcbd7d",
+                    "_id": "a787c08",
                     "text": "Inverter, microinverter and optimizer fault diagnosis",
                     "selected_icon": {
                       "value": "fas fa-check",
@@ -2243,7 +2261,7 @@
                     }
                   },
                   {
-                    "_id": "a787c08",
+                    "_id": "d17569c",
                     "text": "Battery faults, backup issues and system communication",
                     "selected_icon": {
                       "value": "fas fa-check",
@@ -2251,7 +2269,7 @@
                     }
                   },
                   {
-                    "_id": "d17569c",
+                    "_id": "ee40163",
                     "text": "Electrical wiring, protection and connection repairs",
                     "selected_icon": {
                       "value": "fas fa-check",
@@ -2259,7 +2277,7 @@
                     }
                   },
                   {
-                    "_id": "ee40163",
+                    "_id": "a342433",
                     "text": "Equipment replacement and warranty coordination where applicable",
                     "selected_icon": {
                       "value": "fas fa-check",
@@ -2272,7 +2290,7 @@
               "elements": []
             },
             {
-              "id": "e584e32",
+              "id": "800dadd",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -2291,7 +2309,7 @@
           ]
         },
         {
-          "id": "cf34c18",
+          "id": "aecb3cb",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -2301,7 +2319,7 @@
           },
           "elements": [
             {
-              "id": "2ca30f0",
+              "id": "cf34c18",
               "elType": "widget",
               "widgetType": "image",
               "isInner": false,
@@ -2322,7 +2340,7 @@
       ]
     },
     {
-      "id": "7062129",
+      "id": "be73a1b",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -2333,7 +2351,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-gallery-section",
+        "css_classes": "pes-section pes-gallery-section pes-gallery-pop",
         "_title": "Gallery – Real Solar",
         "padding": {
           "unit": "px",
@@ -2347,7 +2365,7 @@
       },
       "elements": [
         {
-          "id": "f8308e1",
+          "id": "e334a73",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -2356,7 +2374,7 @@
           },
           "elements": [
             {
-              "id": "539ecc9",
+              "id": "b8129f7",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2368,7 +2386,7 @@
               "elements": []
             },
             {
-              "id": "b8129f7",
+              "id": "70284ef",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -2379,7 +2397,7 @@
               "elements": []
             },
             {
-              "id": "70284ef",
+              "id": "f8308e1",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -2391,22 +2409,22 @@
                   "sizes": []
                 },
                 "css_classes": "pes-gallery",
-                "structure": "50"
+                "structure": "30"
               },
               "elements": [
                 {
-                  "id": "2f4158c",
+                  "id": "6448853",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-gallery-item",
-                    "_inline_size_mobile": 50
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-gallery-item pes-gallery-card",
+                    "_inline_size_mobile": 100
                   },
                   "elements": [
                     {
-                      "id": "68d0c6e",
+                      "id": "7737031",
                       "elType": "widget",
                       "widgetType": "image",
                       "isInner": false,
@@ -2418,37 +2436,36 @@
                           "alt": "Melted solar connector",
                           "source": "library"
                         },
-                        "_css_classes": "pes-frame pes-gallery-img"
+                        "_css_classes": "pes-gallery-img"
                       },
                       "elements": []
                     },
                     {
-                      "id": "7737031",
+                      "id": "2f4158c",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "title": "Melted solar connector",
-                        "header_size": "p",
-                        "_css_classes": "pes-gallery-cap"
+                        "html": "<div class=\"pes-gallery-bar-in\"><span class=\"pes-gallery-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 384 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M320,32a32,32,0,0,0-64,0v96h64Zm48,128H16A16,16,0,0,0,0,176v32a16,16,0,0,0,16,16H32v32A160.07,160.07,0,0,0,160,412.8V512h64V412.8A160.07,160.07,0,0,0,352,256V224h16a16,16,0,0,0,16-16V176A16,16,0,0,0,368,160ZM128,32a32,32,0,0,0-64,0v96h64Z\"/></svg></span><span class=\"pes-gallery-bar-txt\">Melted solar connector</span></div>",
+                        "_css_classes": "pes-gallery-bar"
                       },
                       "elements": []
                     }
                   ]
                 },
                 {
-                  "id": "ac7dbf4",
+                  "id": "93465ad",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-gallery-item",
-                    "_inline_size_mobile": 50
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-gallery-item pes-gallery-card",
+                    "_inline_size_mobile": 100
                   },
                   "elements": [
                     {
-                      "id": "6448853",
+                      "id": "e04323e",
                       "elType": "widget",
                       "widgetType": "image",
                       "isInner": false,
@@ -2460,37 +2477,36 @@
                           "alt": "Burnt PV connections",
                           "source": "library"
                         },
-                        "_css_classes": "pes-frame pes-gallery-img"
+                        "_css_classes": "pes-gallery-img"
                       },
                       "elements": []
                     },
                     {
-                      "id": "e04323e",
+                      "id": "ac7dbf4",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "title": "Burnt PV connections",
-                        "header_size": "p",
-                        "_css_classes": "pes-gallery-cap"
+                        "html": "<div class=\"pes-gallery-bar-in\"><span class=\"pes-gallery-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 384 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M216 23.86c0-23.8-30.65-32.77-44.15-13.04C48 191.85 224 200 224 288c0 35.63-29.11 64.46-64.85 63.99-35.17-.45-63.15-29.77-63.15-64.94v-85.51c0-21.7-26.47-32.23-41.43-16.5C27.8 213.16 0 261.33 0 320c0 105.87 86.13 192 192 192s192-86.13 192-192c0-170.29-168-193-168-296.14z\"/></svg></span><span class=\"pes-gallery-bar-txt\">Burnt PV connections</span></div>",
+                        "_css_classes": "pes-gallery-bar"
                       },
                       "elements": []
                     }
                   ]
                 },
                 {
-                  "id": "9910862",
+                  "id": "50ca6c1",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-gallery-item",
-                    "_inline_size_mobile": 50
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-gallery-item pes-gallery-card",
+                    "_inline_size_mobile": 100
                   },
                   "elements": [
                     {
-                      "id": "93465ad",
+                      "id": "b248a48",
                       "elType": "widget",
                       "widgetType": "image",
                       "isInner": false,
@@ -2502,37 +2518,54 @@
                           "alt": "Missing optimizer (33 of 34)",
                           "source": "library"
                         },
-                        "_css_classes": "pes-frame pes-gallery-img"
+                        "_css_classes": "pes-gallery-img"
                       },
                       "elements": []
                     },
                     {
-                      "id": "b248a48",
+                      "id": "9910862",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "title": "Missing optimizer (33 of 34)",
-                        "header_size": "p",
-                        "_css_classes": "pes-gallery-cap"
+                        "html": "<div class=\"pes-gallery-bar-in\"><span class=\"pes-gallery-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 512 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z\"/></svg></span><span class=\"pes-gallery-bar-txt\">Missing optimizer (33 of 34)</span></div>",
+                        "_css_classes": "pes-gallery-bar"
                       },
                       "elements": []
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "id": "7062129",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "layout": "boxed",
+                "gap": "narrow",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1140,
+                  "sizes": []
                 },
+                "css_classes": "pes-gallery pes-gallery-row-short",
+                "structure": "20"
+              },
+              "elements": [
                 {
-                  "id": "8a4c830",
+                  "id": "3303ee1",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-gallery-item",
-                    "_inline_size_mobile": 50
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-gallery-item pes-gallery-card",
+                    "_inline_size_mobile": 100
                   },
                   "elements": [
                     {
-                      "id": "50ca6c1",
+                      "id": "ecf6259",
                       "elType": "widget",
                       "widgetType": "image",
                       "isInner": false,
@@ -2544,37 +2577,36 @@
                           "alt": "Solar optimizer replacement",
                           "source": "library"
                         },
-                        "_css_classes": "pes-frame pes-gallery-img"
+                        "_css_classes": "pes-gallery-img"
                       },
                       "elements": []
                     },
                     {
-                      "id": "ecf6259",
+                      "id": "8a4c830",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "title": "Solar optimizer replacement",
-                        "header_size": "p",
-                        "_css_classes": "pes-gallery-cap"
+                        "html": "<div class=\"pes-gallery-bar-in\"><span class=\"pes-gallery-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 512 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M0 168v-16c0-13.255 10.745-24 24-24h360V80c0-21.367 25.899-32.042 40.971-16.971l80 80c9.372 9.373 9.372 24.569 0 33.941l-80 80C409.956 271.982 384 261.456 384 240v-48H24c-13.255 0-24-10.745-24-24zm488 152H128v-48c0-21.314-25.862-32.08-40.971-16.971l-80 80c-9.372 9.373-9.372 24.569 0 33.941l80 80C102.057 463.997 128 453.437 128 432v-48h360c13.255 0 24-10.745 24-24v-16c0-13.255-10.745-24-24-24z\"/></svg></span><span class=\"pes-gallery-bar-txt\">Solar optimizer replacement</span></div>",
+                        "_css_classes": "pes-gallery-bar"
                       },
                       "elements": []
                     }
                   ]
                 },
                 {
-                  "id": "9cb4a09",
+                  "id": "539ecc9",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
                     "_column_size": 50,
-                    "_inline_size": 20.0,
-                    "css_classes": "pes-gallery-item",
-                    "_inline_size_mobile": 50
+                    "_inline_size": 33.333,
+                    "css_classes": "pes-gallery-item pes-gallery-card",
+                    "_inline_size_mobile": 100
                   },
                   "elements": [
                     {
-                      "id": "3303ee1",
+                      "id": "19d2933",
                       "elType": "widget",
                       "widgetType": "image",
                       "isInner": false,
@@ -2586,19 +2618,18 @@
                           "alt": "Corrected inverter display",
                           "source": "library"
                         },
-                        "_css_classes": "pes-frame pes-gallery-img"
+                        "_css_classes": "pes-gallery-img"
                       },
                       "elements": []
                     },
                     {
-                      "id": "19d2933",
+                      "id": "9cb4a09",
                       "elType": "widget",
-                      "widgetType": "heading",
+                      "widgetType": "html",
                       "isInner": false,
                       "settings": {
-                        "title": "Corrected inverter display",
-                        "header_size": "p",
-                        "_css_classes": "pes-gallery-cap"
+                        "html": "<div class=\"pes-gallery-bar-in\"><span class=\"pes-gallery-ico\"><svg class=\"pes-ico\" viewBox=\"0 0 512 512\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\"/></svg></span><span class=\"pes-gallery-bar-txt\">Corrected inverter display</span></div>",
+                        "_css_classes": "pes-gallery-bar"
                       },
                       "elements": []
                     }
@@ -2611,7 +2642,7 @@
       ]
     },
     {
-      "id": "a4ae91f",
+      "id": "3d293eb",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -2646,7 +2677,7 @@
       },
       "elements": [
         {
-          "id": "fe5f47a",
+          "id": "cca80b8",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -2655,7 +2686,7 @@
           },
           "elements": [
             {
-              "id": "21da4ec",
+              "id": "675d387",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2667,7 +2698,7 @@
               "elements": []
             },
             {
-              "id": "f80858a",
+              "id": "7de8839",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -2678,7 +2709,7 @@
               "elements": []
             },
             {
-              "id": "7de8839",
+              "id": "a4ae91f",
               "elType": "section",
               "isInner": true,
               "settings": {
@@ -2694,7 +2725,7 @@
               },
               "elements": [
                 {
-                  "id": "be73a1b",
+                  "id": "31f3976",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -2703,7 +2734,7 @@
                   },
                   "elements": [
                     {
-                      "id": "e334a73",
+                      "id": "1d9d1d2",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -2731,7 +2762,7 @@
                   ]
                 },
                 {
-                  "id": "31f3976",
+                  "id": "f80858a",
                   "elType": "column",
                   "isInner": true,
                   "settings": {
@@ -2740,7 +2771,7 @@
                   },
                   "elements": [
                     {
-                      "id": "1d9d1d2",
+                      "id": "21da4ec",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "isInner": false,
@@ -2770,7 +2801,7 @@
               ]
             },
             {
-              "id": "675d387",
+              "id": "fe5f47a",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,
@@ -2792,7 +2823,7 @@
       ]
     },
     {
-      "id": "34e6f46",
+      "id": "c5ee4c2",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -2816,7 +2847,7 @@
       },
       "elements": [
         {
-          "id": "7e92179",
+          "id": "35d412c",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -2825,7 +2856,7 @@
           },
           "elements": [
             {
-              "id": "cca80b8",
+              "id": "6ec0ecb",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2837,7 +2868,7 @@
               "elements": []
             },
             {
-              "id": "3d293eb",
+              "id": "7e92179",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2849,7 +2880,7 @@
               "elements": []
             },
             {
-              "id": "6ec0ecb",
+              "id": "34e6f46",
               "elType": "widget",
               "widgetType": "shortcode",
               "isInner": false,
@@ -2864,7 +2895,7 @@
       ]
     },
     {
-      "id": "f97daef",
+      "id": "75af06b",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -2888,7 +2919,7 @@
       },
       "elements": [
         {
-          "id": "c3d1f0a",
+          "id": "233a3fa",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -2897,7 +2928,7 @@
           },
           "elements": [
             {
-              "id": "35d412c",
+              "id": "4e84f9e",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2909,7 +2940,7 @@
               "elements": []
             },
             {
-              "id": "c5ee4c2",
+              "id": "94ffa59",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -2921,39 +2952,39 @@
               "elements": []
             },
             {
-              "id": "fa3a0ea",
+              "id": "f97daef",
               "elType": "widget",
               "widgetType": "accordion",
               "isInner": false,
               "settings": {
                 "tabs": [
                   {
-                    "_id": "4e84f9e",
+                    "_id": "bc85228",
                     "tab_title": "What does orphaned solar system support involve?",
                     "tab_content": "<p>We help establish a path forward when your original installer is no longer available, starting with equipment and system information.</p>"
                   },
                   {
-                    "_id": "94ffa59",
+                    "_id": "9d187b2",
                     "tab_title": "Can this be designed for a larger facility?",
                     "tab_content": "<p>Porter works on residential and large-scale commercial renewable energy installations. Our role depends on project scope and technical requirements.</p>"
                   },
                   {
-                    "_id": "bc85228",
+                    "_id": "2fc04ef",
                     "tab_title": "How do we know whether this is right for our property or project?",
                     "tab_content": "<p>We review your goals, existing infrastructure, site conditions and technical information before recommending a scope.</p>"
                   },
                   {
-                    "_id": "9d187b2",
+                    "_id": "3fcd64f",
                     "tab_title": "Can this work with existing equipment?",
                     "tab_content": "<p>Sometimes. Compatibility, capacity, equipment condition and applicable codes must be assessed first.</p>"
                   },
                   {
-                    "_id": "2fc04ef",
+                    "_id": "fa3a0ea",
                     "tab_title": "What affects project cost and schedule?",
                     "tab_content": "<p>Scope, access, electrical capacity, equipment availability, permitting, utility coordination and commissioning requirements can affect cost and timeline.</p>"
                   },
                   {
-                    "_id": "3fcd64f",
+                    "_id": "c3d1f0a",
                     "tab_title": "Can you service a system installed by someone else?",
                     "tab_content": "<p>Yes, subject to equipment eligibility, documentation, system condition, monitoring access and manufacturer requirements.</p>"
                   }
@@ -2978,7 +3009,7 @@
       ]
     },
     {
-      "id": "e2e6d0a",
+      "id": "6471640",
       "elType": "section",
       "isInner": false,
       "settings": {
@@ -3021,7 +3052,7 @@
       },
       "elements": [
         {
-          "id": "3ae0e36",
+          "id": "8f76c4f",
           "elType": "column",
           "isInner": false,
           "settings": {
@@ -3030,7 +3061,7 @@
           },
           "elements": [
             {
-              "id": "233a3fa",
+              "id": "eeff199",
               "elType": "widget",
               "widgetType": "heading",
               "isInner": false,
@@ -3042,7 +3073,7 @@
               "elements": []
             },
             {
-              "id": "75af06b",
+              "id": "3ae0e36",
               "elType": "widget",
               "widgetType": "text-editor",
               "isInner": false,
@@ -3053,7 +3084,7 @@
               "elements": []
             },
             {
-              "id": "eeff199",
+              "id": "e2e6d0a",
               "elType": "widget",
               "widgetType": "button",
               "isInner": false,

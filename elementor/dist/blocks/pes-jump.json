@@ -16,7 +16,7 @@
           "size": 1140,
           "sizes": []
         },
-        "css_classes": "pes-section pes-jump",
+        "css_classes": "pes-section pes-jump pes-jump-pop",
         "_title": "Find the right service – jump links",
         "padding": {
           "unit": "px",

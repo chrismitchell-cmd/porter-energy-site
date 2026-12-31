@@ -1006,7 +1006,8 @@ def block_jump(ids, b):
     return section(ids, [column(ids, 100, [
         heading(ids, f'<span>{two_tone(b["title"], b.get("accent"))}</span>', "h2", "pes-title-circuit"),
         card_grid(ids, cols),
-    ])], "pes-section pes-jump", title="Find the right service – jump links", padding=box(80, 0, 90, 0))
+    ])], "pes-section pes-jump" + (" pes-jump-pop" if b.get("pop") else ""),
+        title="Find the right service – jump links", padding=box(80, 0, 90, 0))
 
 
 def block_service(ids, b):
@@ -1097,6 +1098,7 @@ def block_checklist_split(ids, b):
 def block_gallery(ids, b):
     """Photo gallery – framed photos with captions, one row (two per row on phones)."""
     n = len(b["photos"])
+    per = b.get("per_row", n)
     pop = b.get("pop")
     cols = []
     for ph in b["photos"]:
@@ -1110,12 +1112,12 @@ def block_gallery(ids, b):
             body = [image(ids, ph["url"], "pes-frame pes-gallery-img", ph["caption"]),
                     heading(ids, ph["caption"], "p", "pes-gallery-cap")]
             cls = "pes-gallery-item"
-        cols.append(column(ids, round(100 / n, 3), body, cls, _inline_size_mobile=100 if pop else 50))
+        cols.append(column(ids, round(100 / per, 3), body, cls, _inline_size_mobile=100 if pop else 50))
     return section(ids, [column(ids, 100, [
         heading(ids, f'<span>{two_tone(b["title"], b.get("accent"))}</span>', "h2", "pes-title-circuit"),
         text(ids, b["text"], "pes-lead pes-center"),
-        section(ids, cols, "pes-gallery", inner=True, gap="narrow", structure=f"{n}0"),
-    ] + ([button(ids, b["button"], "pes-btn pes-btn-more pes-align-center")] if b.get("button") else []))],
+    ] + [section(ids, cols[i:i + per], "pes-gallery" + (" pes-gallery-row-short" if len(cols[i:i + per]) < per else ""),
+                 inner=True, gap="narrow", structure=f"{len(cols[i:i + per])}0") for i in range(0, n, per)] + ([button(ids, b["button"], "pes-btn pes-btn-more pes-align-center")] if b.get("button") else []))],
         "pes-section pes-gallery-section" + (" pes-gallery-pop" if pop else ""), title="Gallery – " + b["title"],
         padding=box(100, 0, 110, 0), **anchor(b))
 

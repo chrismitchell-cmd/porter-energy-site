@@ -347,14 +347,6 @@ html:has(.pes-jump) { scroll-behavior: smooth; }
 .elementor .pes-gallery-img img { width: 100%; min-height: 0; aspect-ratio: 3 / 4; object-fit: cover; }
 .elementor .pes-gallery-img img { transition: transform 0.35s ease, filter 0.35s ease; }
 .elementor .pes-gallery-item:hover .pes-gallery-img img { transform: scale(1.04); filter: brightness(1.08); }
-.elementor .pes-gallery-cap { margin-top: 12px; }
-.elementor .pes-gallery-cap .elementor-heading-title {
-  font-family: var(--pes-font-ui);
-  font-size: 14px;
-  font-weight: 700;
-  text-align: center;
-  color: var(--pes-amber) !important;
-}
 @media (max-width: 767px) {
   .elementor .pes-svc-num .elementor-heading-title { font-size: 76px; }
   .elementor .pes-jump-col { margin-bottom: 28px; }
@@ -934,6 +926,117 @@ html:has(.pes-jump) { scroll-behavior: smooth; }
 }
 .elementor .pes-gallery-bar-txt { font: 700 19px/1.25 var(--pes-font-head); color: var(--pes-white); }
 .elementor .pes-gallery-pop .pes-btn-more { margin-top: 40px; }
+.elementor .pes-jump-pop .pes-jump-card.elementor-widget {
+  background: linear-gradient(160deg, #2a2626, #1c1b1b);
+  transition: transform 0.35s, box-shadow 0.35s, background 0.35s;
+}
+.elementor .pes-jump-pop .pes-jump-card.elementor-widget::before {
+  content: "";
+  position: absolute;
+  left: var(--pes-cut);
+  right: 0;
+  top: 0;
+  height: 4px;
+  background: var(--pes-gradient);
+  z-index: 1;
+}
+.elementor .pes-jump-pop .pes-jump-col:hover .pes-jump-card.elementor-widget {
+  transform: translateY(-8px);
+  background: linear-gradient(160deg, #352d2a, #201e1e);
+  box-shadow: 0 0 44px rgba(234, 162, 78, 0.28);
+}
+.elementor .pes-jump-pop .pes-jump-card .elementor-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: var(--pes-gradient);
+  color: #1a1818 !important;
+  font-size: 26px !important;
+  box-shadow: 0 0 26px rgba(234, 162, 78, 0.4);
+  transition: transform 0.35s;
+}
+.elementor .pes-jump-pop .pes-jump-card .elementor-icon i { color: #1a1818 !important; }
+.elementor .pes-jump-pop .pes-jump-card .elementor-icon svg { fill: #1a1818 !important; width: 1em; height: 1em; }
+.elementor .pes-jump-pop .pes-jump-col:hover .pes-jump-card .elementor-icon { transform: scale(1.1); }
+.elementor .pes-jump-pop .pes-jump-num { top: -34px; }
+.elementor .pes-jump-pop .pes-jump-num .elementor-heading-title {
+  font-size: 76px;
+  -webkit-text-stroke: 0;
+  background: var(--pes-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  opacity: 0.9;
+  text-shadow: none;
+  filter: drop-shadow(0 0 18px rgba(234, 162, 78, 0.35));
+}
+.elementor .pes-jump-pop .pes-jump-card.elementor-widget-icon-box .elementor-icon-box-description::after {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 9px 16px;
+  border: 1px solid rgba(234, 162, 78, 0.6);
+  color: var(--pes-white);
+  transition: background 0.3s, color 0.3s;
+}
+.elementor .pes-jump-pop .pes-jump-col:hover .pes-jump-card.elementor-widget-icon-box .elementor-icon-box-description::after {
+  background: var(--pes-gradient);
+  color: #1a1818;
+  border-color: transparent;
+}
+.elementor .pes-plans .pes-info-card.elementor-widget { padding: 40px 30px 34px; }
+.elementor .pes-plans .pes-info-card.elementor-widget::before {
+  content: "";
+  position: absolute;
+  left: var(--pes-cut);
+  right: 0;
+  top: 0;
+  height: 4px;
+  background: var(--pes-gradient);
+  z-index: 1;
+}
+.elementor .pes-plans .pes-info-card.elementor-widget:hover { box-shadow: 0 0 44px rgba(234, 162, 78, 0.28); }
+.elementor .pes-plans .pes-info-card .elementor-icon-box-wrapper { text-align: center; }
+.elementor .pes-plans .pes-info-card .elementor-icon {
+  width: 78px;
+  height: 78px;
+  font-size: 32px !important;
+  box-shadow: 0 0 0 8px rgba(234, 162, 78, 0.12), 0 0 34px rgba(234, 162, 78, 0.45);
+}
+.elementor .pes-plans .pes-info-card .elementor-icon-box-icon { margin-bottom: 24px; }
+.elementor .pes-plans .pes-info-card.elementor-widget-icon-box .elementor-icon-box-title {
+  font-size: 26px;
+  color: var(--pes-white) !important;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  position: relative;
+}
+.elementor .pes-plans .pes-info-card.elementor-widget-icon-box .elementor-icon-box-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 46px;
+  height: 3px;
+  margin-left: -23px;
+  background: var(--pes-gradient);
+  transition: width 0.35s, margin-left 0.35s;
+}
+.elementor .pes-plans .pes-info-card:hover .elementor-icon-box-title::after { width: 90px; margin-left: -45px; }
+.elementor .pes-plans .pes-info-card:hover .elementor-icon-box-title { color: var(--pes-gold) !important; }
+.elementor .pes-plans .pes-info-card.elementor-widget-icon-box .elementor-icon-box-description::after {
+  content: "Ask about this plan \2192";
+  display: block;
+  margin-top: 18px;
+  font: 700 13px/1 var(--pes-font-ui);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pes-amber);
+}
+.elementor .pes-plans .pes-info-note .elementor-heading-title { font-size: 17px; color: var(--pes-gold) !important; }
+.elementor .pes-gallery-row-short > .elementor-container { justify-content: center; }
+.elementor .pes-gallery-pop .pes-gallery + .pes-gallery { margin-top: 22px; }
 .elementor .pes-flow-section .pes-flow-box {
   position: relative;
   border: 0 !important;

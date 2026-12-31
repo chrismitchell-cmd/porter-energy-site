@@ -47,7 +47,8 @@
           "audience": "Residential &amp; commercial",
           "text": "Troubleshooting, fault diagnosis and repair."
         }
-      ]
+      ],
+      "pop": true
     },
     {
       "type": "service",
@@ -201,7 +202,12 @@
       "note": "Ask about service plan options and customized O&M proposals.",
       "divider": true,
       "pop": true,
-      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/PORTERVIDEO-mp4-image.jpg"
+      "band": "https://porterenergysystems.com/wp-content/uploads/2026/12/PORTERVIDEO-mp4-image.jpg",
+      "classes": "pes-plans",
+      "button": {
+        "text": "Request Service",
+        "url": "/contact-us/#book-appointment"
+      }
     },
     {
       "type": "media",
@@ -305,25 +311,32 @@
       "photos": [
         {
           "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-melted-solar-connector.webp",
-          "caption": "Melted solar connector"
+          "caption": "Melted solar connector",
+          "icon": "fas fa-plug"
         },
         {
           "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-burnt-pv-connections.webp",
-          "caption": "Burnt PV connections"
+          "caption": "Burnt PV connections",
+          "icon": "fas fa-fire"
         },
         {
           "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-missing-optimizer.webp",
-          "caption": "Missing optimizer (33 of 34)"
+          "caption": "Missing optimizer (33 of 34)",
+          "icon": "fas fa-search"
         },
         {
           "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-optimizer-replacement.webp",
-          "caption": "Solar optimizer replacement"
+          "caption": "Solar optimizer replacement",
+          "icon": "fas fa-exchange-alt"
         },
         {
           "url": "https://porterenergysystems.com/wp-content/uploads/2026/12/pes-svc-corrected-inverter-display.webp",
-          "caption": "Corrected inverter display"
+          "caption": "Corrected inverter display",
+          "icon": "fas fa-check-circle"
         }
-      ]
+      ],
+      "pop": true,
+      "per_row": 3
     },
     {
       "type": "info_cards",
